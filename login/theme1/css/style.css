@@ -1,0 +1,271 @@
+/* reset css */
+@import url(reset.css);
+/* reset css */
+
+/* width 100% */
+.w-100 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* width 100% */
+
+/* font */
+* {
+    font-family: Arial;
+}
+
+/* font */
+
+/* max width */
+.mx-width {
+    max-width: 1336px;
+}
+
+/* max width */
+
+/* start about us */
+.about-us-sign-in {
+    width: 100%;
+    display: flex;
+    min-height: 100vh;
+}
+
+.about-us {
+    width: 50%;
+    background-image: url(../img/background.png);
+    background-size: 100%;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+    padding: 28px;
+    padding-top: 80px;
+    box-sizing: border-box;
+}
+
+.about-us__logo {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.about-us__logo div {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+.about-us__text {
+    width: 100%;
+}
+
+.about-us__text h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.about-us__text p {
+    line-height: 30px;
+    font-size: 20px;
+    max-width: 450px;
+}
+
+/* end about us */
+
+/* start sign in */
+.sign-in {
+    width: 50%;
+    padding: 28px;
+    box-sizing: border-box;
+}
+
+.sign-in__sign-up-1 {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.sign-in__sign-up-1 p {
+    color: #333333;
+}
+
+.sign-in__sign-up-1 p a {
+    text-decoration: underline;
+    color: #000;
+}
+
+.logo-mobile {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #C4C4C4;
+    cursor: pointer;
+    display: none;
+}
+
+.sign-in__title {
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+.sign-in__quick {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.sign-in__quick a {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 1px solid #333333;
+    border-radius: 30px;
+    color: #333333;
+    font-size: 20px;
+}
+
+.sign-in__separator {
+    width: 100%;
+    text-align: center;
+    position: relative;
+    margin-bottom: 60px;
+}
+
+.sign-in__separator::before,
+.sign-in__separator::after {
+    content: '';
+    width: 42%;
+    position: absolute;
+    top: 9px;
+    left: 0;
+    border-bottom: 2px solid #D8D8D8;
+}
+
+.sign-in__separator::after {
+    left: 58%;
+}
+
+.sign-in__form {
+    display: flex;
+    flex-direction: column;
+}
+
+.sign-in__form>div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.sign-in__form div label {
+    margin-bottom: 10px;
+    color: #666666;
+    display: flex;
+    align-items: center;
+}
+
+.sign-in__form div input[type=text] {
+    width: 100%;
+    height: 50px;
+    border: 1px solid #CACACA;
+    border-radius: 10px;
+}
+
+.sign-in__form>div>div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.sign-in__form div div div {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    color: #858585;
+    gap: 10px;
+    margin-bottom: 5px;
+}
+
+.sign-in__form div div div img {
+    cursor: pointer;
+}
+
+.sign-in__form--f-pass {
+    width: 100%;
+    display: flex;
+    align-items: end;
+    text-decoration: underline;
+}
+
+.sign-in__send {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.sign-in__send button {
+    height: 50px;
+    width: 50%;
+    background-color: #C3C3C3;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.sign-in__sign-up-2 p {
+    color: #333333;
+}
+
+.sign-in__sign-up-2 p a {
+    text-decoration: underline;
+    color: #000;
+}
+
+/* end sign in */
+
+/* start responsive */
+/* start sign up responsive */
+@media only screen and (max-width:850px) {
+    .sign-in__send button {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:720px) {
+    .about-us {
+        display: none;
+    }
+
+    .sign-in {
+        width: 100%;
+    }
+
+    .sign-in__sign-up-1 {
+        justify-content: space-between;
+    }
+
+    .logo-mobile {
+        display: block;
+    }
+}
+
+@media only screen and (max-width:400px) {
+    .sign-in {
+        padding: 28px 15px;
+    }
+}
+
+/* end sign in responsive */
+/* end responsive */

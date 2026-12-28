@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="color-white background-1">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" type="text/css" href="css/main.css">
+  <link rel="stylesheet" type="text/css" href="css/back.css">
+  <link rel="stylesheet" type="text/css" href="css/header-sticky.css">
+  <link rel="stylesheet" type="text/css" href="css/header.css">
+  <link rel="stylesheet" type="text/css" href="css/home.css">
+  <link rel="stylesheet" type="text/css" href="css/footer.css">
+  <link rel="icon" type="image/svg-icon" href="img/tab-logo.svg">
+  <title>html</title>
+</head>
+
+<body>
+  <div class="continer">
+    <!-- start header sticky -->
+    <div class="header-sticky w-100 d-flex j-content-cen" id="header-sticky">
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen" style="padding: 0 15px;">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="فارسی تم">
+          </a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="color-white">im.abolfazl.abbasi.front@gmail.com</a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li>
+              <a href="index.html#servies">خدمات</a>
+            </li>
+            <li>
+              <a href="index.html#recently-projects">نمونه کار</a>
+            </li>
+            <li>
+              <a href="index.html#resume">رزومه</a>
+            </li>
+            <li>
+              <a href="index.html#skills">مهارت ها</a>
+            </li>
+            <li>
+              <a href="index.html#clients">مشتریان</a>
+            </li>
+            <li>
+              <a href="index.html#cooperate-us">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>fa</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>fa</b>
+              <p>en</p>
+            </div>
+          </div>
+          <a href="tel:+989017744585">تماس با من</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+        </button>
+      </header>
+    </div>
+    <!-- end header sticky -->
+
+    <!-- start header -->
+    <div class="w-100 d-flex j-content-cen">
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="فارسی تم">
+          </a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="color-white">im.abolfazl.abbasi.front@gmail.com</a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li>
+              <a href="index.html#servies">خدمات</a>
+            </li>
+            <li>
+              <a href="index.html#recently-projects">نمونه کار</a>
+            </li>
+            <li>
+              <a href="index.html#resume">رزومه</a>
+            </li>
+            <li>
+              <a href="index.html#skills">مهارت ها</a>
+            </li>
+            <li>
+              <a href="index.html#clients">مشتریان</a>
+            </li>
+            <li>
+              <a href="index.html#cooperate-us">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>fa</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>fa</b>
+              <p>en</p>
+            </div>
+          </div>
+          <a href="tel:+989017744585">تماس با من</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+    </div>
+    <!-- end header -->
+
+    <!-- start blog -->
+    <div class="w-100 background-2 d-flex j-content-cen">
+      <div class="blog mx-width w-100 normal-padding">
+        <div class="blog__title title title" style="border-bottom: 1px solid var(--tj-theme-primary);">
+          <h2 style="text-align: right; width: fit-content;">وبلاگ های HTML</h2>
+        </div>
+        <div class="blog__blogs d-flex">
+          <div class="blogs__single-blog--parent">
+            <div class="single-blog__category">
+              <a href="#">HTML</a>
+            </div>
+            <a href="#" class="blogs__single-blog">
+              <img src="img/blog1.jpg" alt="">
+              <div class="single-blog__blog-content">
+                <div class="blog-content__date">
+                  <i class="fa-light fa-calendar-days"></i>
+                  <p>دی ماه ، 1403</p>
+                </div>
+                <div class="blog-content__comments">
+                  <i class="fa-light fa-comments"></i>
+                  <p>نظرات(0)</p>
+                </div>
+                <h2>لایه بندی اصولی HTML</h2>
+              </div>
+            </a>
+          </div>
+          <div class="blogs__single-blog--parent">
+            <div class="single-blog__category">
+              <a href="#">CSS</a>
+            </div>
+            <a href="#" class="blogs__single-blog">
+              <img src="img/blog2.jpg" alt="">
+              <div class="single-blog__blog-content">
+                <div class="blog-content__date">
+                  <i class="fa-light fa-calendar-days"></i>
+                  <p>دی ماه ، 1403</p>
+                </div>
+                <div class="blog-content__comments">
+                  <i class="fa-light fa-comments"></i>
+                  <p>نظرات(0)</p>
+                </div>
+                <h2>دارک مود فقط با CSS</h2>
+              </div>
+            </a>
+          </div>
+          <div class="blogs__single-blog--parent">
+            <div class="single-blog__category">
+              <a href="#">JS</a>
+            </div>
+            <a href="#" class="blogs__single-blog">
+              <img src="img/blog3.jpg" alt="">
+              <div class="single-blog__blog-content">
+                <div class="blog-content__date">
+                  <i class="fa-light fa-calendar-days"></i>
+                  <p>خردادماه ، 1404 </p>
+                </div>
+                <div class="blog-content__comments">
+                  <i class="fa-light fa-comments"></i>
+                  <p>نظرات(0)</p>
+                </div>
+                <h2>replace چه کاری انجام میدهد</h2>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end blog -->
+
+    <!-- svg to back top-->
+    <div class="back-top" id="back-top">
+      <svg width="100%" height="100%" viewBox="-1 -1 102 102" id="svg-back">
+        <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+          style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919px, 307.919px; stroke-dashoffset:307.919px;"
+          id="path-back">
+        </path>
+      </svg>
+    </div>
+    <!-- svg to back top-->
+
+    <!-- loading -->
+    <div class="loading-parent w-100" id="loading-parent">
+      <div class="loading">
+        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+          <path d="M0,1005 Q300,950 500,950 Q700,950 1000,1005 V0H0Z"></path>
+        </svg>
+        <div class="loading__text d-flex j-content-cen a-items-cen">
+          <span>فارسی تم</span>
+        </div>
+      </div>
+    </div>
+    <!-- loading -->
+
+    <!-- start footer -->
+    <div class="w-100 background-1 d-flex j-content-cen">
+      <footer class="mx-width w-100 d-flex column a-items-cen g-30 normal-padding" style="padding: 50px 15px;">
+        <a href="#" class="logo">
+          <img src="img/logo.svg" alt="" class="w-100">
+        </a>
+        <nav>
+          <ul class="d-flex g-30 w-100">
+            <li>
+              <a href="#servies">خدمات</a>
+            </li>
+            <li>
+              <a href="#recently-projects">نمونه کار</a>
+            </li>
+            <li>
+              <a href="#resume">رزومه</a>
+            </li>
+            <li>
+              <a href="#skills">مهارت ها</a>
+            </li>
+            <li>
+              <a href="#clients">مشتریان</a>
+            </li>
+            <li>
+              <a href="#cooperate-us">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="copy-right">
+          <p>&copy;تمامی حقوق این سایت متعلق به سایت <a href="#">فارسی تم</a> است.</p>
+        </div>
+      </footer>
+    </div>
+    <!-- end footer -->
+
+  </div>
+  <script src="js/loading.js" defer></script>
+  <script src="js/back-arrow.js"></script>
+  <script src="js/header.js"></script>
+</body>
+
+</html>

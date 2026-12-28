@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/main.css" rel="preload">
+    <link rel="stylesheet" type="text/css" href="css/inbox.css">
+    <title>single email</title>
+    <style>
+        .email {
+            padding: 20px;
+        }
+
+        .inbox__item--txt {
+            position: relative;
+        }
+
+        .email__toolbar>div {
+            cursor: pointer;
+        }
+
+        .item--txt__title>div {
+            display: none;
+        }
+
+        .item--txt__title--print {
+            display: none;
+        }
+
+        .item--txt__user>div:last-child>i {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="background-1 color-white">
+    <div class="continer">
+
+        <!-- start toolbar -->
+        <div class="w-100 d-flex j-content-cen a-items-cen">
+            <div class="email mx-width w-100">
+                <div class="email__toolbar d-flex g-30 normal-padding">
+                    <div id="email__toolbar--del">
+                        <img src="img/bin.svg" alt="حذف کردن">
+                    </div>
+                    <div id="email__toolbar--unread">
+                        <img src="img/unread.svg" alt="علامت زدن به عنوان خوانده نشده">
+                    </div>
+                </div>
+                <div class="email__show" id="email__show"></div>
+            </div>
+        </div>
+        <!-- end toolbar -->
+
+
+        <!-- start warning message -->
+        <div class="w-100 normal-padding"
+            style="justify-content: end; position: fixed; bottom: 40px;animation: open-div 0.3s ease; display: none;"
+            id="warning-message">
+            <div class="warning-message d-flex g-30 box-background a-items-cen normal-padding">
+                <p id="warning-txt"></p>
+                <button id="undo">
+                    <span>بازگشت</span>
+                </button>
+                <button id="close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+        </div>
+        <!-- end warning message -->
+
+    </div>
+    <script src="js/single-email.js" type="module" defer></script>
+    <script src="js/close-warning.js" type="module" defer></script>
+    <script src="js/show-info.js" defer></script>
+</body>
+
+</html>

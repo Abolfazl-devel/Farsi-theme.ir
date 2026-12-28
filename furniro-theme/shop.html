@@ -1,0 +1,3037 @@
+<!DOCTYPE html>
+
+<html>
+
+
+
+<head>
+
+  <title> Shop </title>
+
+  <link rel="stylesheet" type="text/css" href="css/main.css">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/x-icon" href="img/logo.svg">
+
+</head>
+
+
+
+<body>
+
+  <div class="continer">
+
+
+
+    <!-- start header -->
+
+    <div class="w-100">
+
+      <div class="w-100 headerParent" id="headerParent" style="background-color: #fff;">
+
+        <header class="header mx-width">
+
+          <button class="header__mobile-menu-img" id="header__mobile-menu-img">
+
+            <img src="img/menu.svg">
+
+          </button>
+
+          <div class="header__logo">
+
+            <a href="index.html">
+
+              <img src="img/logo.svg">
+
+              <h1> Furniro </h1>
+
+            </a>
+
+          </div>
+
+          <nav class="header__menu" id="header__menu" style="left: -521px; z-index: 2;">
+
+            <div class="header__menu--close w-100">
+              <img src="img/close3.svg" id="header__menu--close">
+            </div>
+
+            <ul class="w-100">
+              <li>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <a href="shop.html">Shop</a>
+              </li>
+              <li>
+                <a href="contact.html">About</a>
+              </li>
+              <li>
+                <a href="content.html">Contact</a>
+              </li>
+              <li>
+                <a href="#">Profile</a>
+              </li>
+              <li>
+                <a href="#">Favorite</a>
+              </li>
+            </ul>
+
+          </nav>
+
+          <div class="header__icon-menu">
+
+            <div id="profileButton">
+
+              <img src="img/user.svg">
+
+              <div class="header__icon-menu--profile" style="display: none;" id="profile">
+                <div class="icon-menu--profile__close">
+                  <img src="img/close3.svg" alt="close3" id="icon-menu--profile__close">
+                </div>
+                <div class="icon-menu--profile__info">
+                  <img src="img/user2.svg" alt="Your image">
+                  <div>
+                    <p> Ameli Syuzi </p>
+                    <p>depese7006@exitbit.com</p>
+                  </div>
+                </div>
+                <div class="icon-menu--profile__buttons">
+                  <button>Setting</button>
+                  <button>Orders</button>
+                  <button>Log out</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="searchPopupButton">
+              <img src="img/search.svg">
+            </div>
+
+            <div id="wishlist">
+
+              <img src="img/heart.svg">
+
+              <div class="header__icon-menu--wishlist" id="header__icon-menu--wishlist" style="display: none;">
+                <div>
+                  <img src="img/close3.svg" alt="" style="margin-bottom: 40px;" id="icon-menu--wishlist__close">
+                  <p id="icon-menu--wishlist__write-num">3 items in wishlist</p>
+                </div>
+                <div style="margin-bottom: 50px;">
+                  <div>
+                    <img src="img/close3.svg" alt="">
+                    <img src="img/product1.webp" alt="" class="icon-menu--wishlist__img">
+                    <div>
+                      <div>
+                        <span class="icon-menu--wishlist__name">Syltherine</span>
+                      </div>
+                      <div>
+                        <span class="icon-menu--wishlist__number">1 x</span>
+                        <del>Rp 3.500.000</del>
+                        <span class="icon-menu--wishlist__price">Rp 2.500.000</span>
+                      </div>
+                      <div>
+                        <span>In: </span>
+                        <span>Wishlist</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <img src="img/close3.svg" alt="">
+                    <img src="img/product2.webp" alt="" class="icon-menu--wishlist__img">
+                    <div>
+                      <div>
+                        <span class="icon-menu--wishlist__name">Leviosa</span>
+                      </div>
+                      <div>
+                        <span class="icon-menu--wishlist__number">1 x</span>
+                        <span class="icon-menu--wishlist__price">Rp 2.500.000</span>
+                      </div>
+                      <div>
+                        <span>In: </span>
+                        <span>Wishlist</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <img src="img/close3.svg" alt="">
+                    <img src="img/product3.webp" alt="" class="icon-menu--wishlist__img">
+                    <div>
+                      <div>
+                        <span class="icon-menu--wishlist__name">Lolito</span>
+                      </div>
+                      <div>
+                        <span class="icon-menu--wishlist__number">1 x</span>
+                        <span class="icon-menu--wishlist__price">Rp 7.000.000</span>
+                      </div>
+                      <div>
+                        <span>In: </span>
+                        <span>Wishlist</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div style="margin-bottom: 30px;">
+                  <a href="#">
+                    View your wishlist
+                    <span>&rsaquo;</span>
+                  </a>
+                </div>
+                <button id="icon-menu--wishlist__add-cart">ADD ALL TO CARD</button>
+                <div class="header__shop-menu--empty" id="wishlistEmpty" style="display: none;">
+                  <img src="img/shop.svg" alt="">
+                  <p>Your wishlist is empty! </p>
+                  <a href="shop.html">Click here to see products</a>
+                </div>
+              </div>
+
+            </div>
+
+            <div id="shopCardButton">
+
+              <img src="img/shop.svg">
+
+              <div class="header__shop-menu" id="header__shop-menu" style="right: -573px;">
+
+                <div class="header__shop-menu--title">
+
+                  <h6> Shopping Cart </h6>
+
+                  <div id="shop-menu--title__close" style="cursor: pointer;">
+
+                    <img src="img/Close.svg">
+
+                  </div>
+
+                </div>
+
+                <div class="header__shop-menu--products" id="header__shop-menu--products">
+
+                  <div>
+
+                    <div>
+
+                      <img src="img/sofa5-small.webp" class="shop-menu--products__img">
+
+                    </div>
+
+                    <div>
+
+                      <div>
+
+                        <p class="shop-menu--products__name"> Asgaard sofa </p>
+
+                      </div>
+
+                      <div>
+
+                        <p class="shop-menu--products__number"> 1 </p>
+
+                        <p> x </p>
+
+                        <span class="shop-menu--products__price"> Rs.250,000.00 </span>
+
+                      </div>
+
+                    </div>
+
+                    <div class="shop-menu--products__close">
+
+                      <img src="img/Close2.svg">
+
+                    </div>
+
+                  </div>
+
+                  <div>
+
+                    <div>
+
+                      <img src="img/sofa8.webp" class="shop-menu--products__img">
+
+                    </div>
+
+                    <div>
+
+                      <div>
+
+                        <p class="shop-menu--products__name"> Casaliving Wood </p>
+
+                      </div>
+
+                      <div>
+
+                        <p class="shop-menu--products__number"> 1 </p>
+
+                        <p> x </p>
+
+                        <span class="shop-menu--products__price"> Rs. 270,000.00 </span>
+
+                      </div>
+
+                    </div>
+
+                    <div class="shop-menu--products__close">
+
+                      <img src="img/Close2.svg">
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+                <div class="header__shop-menu--total" id="header__shop-menu--total">
+
+                  <p> Subtotal </p>
+
+                  <span id="total"> Rs.520,000.00 </span>
+
+                </div>
+
+                <div class="header__shop-menu--empty" id="header__shop-menu--empty" style="display: none;">
+                  <img src="img/shop.svg" alt="">
+                  <p>Your cart is empty! </p>
+                  <a href="shop.html">Click here to see products</a>
+                </div>
+
+                <div class="header__shop-menu--button">
+
+                  <button id="cart"> Cart </button>
+
+                  <button id="checkout"> Checkout </button>
+
+                  <a href="product-comparison.html">
+
+                    <button> Comparison </button>
+
+                  </a>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </header>
+
+      </div>
+    </div>
+
+    <!-- end header -->
+
+    <!-- search box -->
+    <form class="search-box" id="search-box" style="top: -658px;">
+      <div class="w-100" style="border: none;">
+        <input type="search" placeholder="Product name / Product type:example sofa" id="searchInput" type="search"
+          autocomplete="search">
+        <button>
+          <input type="submit" value="">
+          <img src="img/search.svg" alt="">
+        </button>
+      </div>
+      <div class="search-box__results">
+        <a href="single-product.html">
+          <img src="img/product1.webp" alt="">
+          <div>
+            <p>Syltherine</p>
+            <p>Stylish cafe chair</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product2.webp" alt="">
+          <div>
+            <p>Leviosa</p>
+            <p> Stylish cafe chair </p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product3.webp" alt="">
+          <div>
+            <p>Lolito</p>
+            <p>Luxury big sofa</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product4.webp" alt="">
+          <div>
+            <p>Respira</p>
+            <p>Outdoor bar table and stool</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product5.webp" alt="">
+          <div>
+            <p>Grifo</p>
+            <p>Night lamp</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product6.webp" alt="">
+          <div>
+            <p>Muggo</p>
+            <p>Small Mug</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product7.webp" alt="">
+          <div>
+            <p>Pingky</p>
+            <p>Cute bed set</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product8.webp" alt="">
+          <div>
+            <p>Potty</p>
+            <p>Minimalist flower pot</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/sofa8.webp" alt="">
+          <div>
+            <p>Asgaard sofa</p>
+            <p></p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <div class="search-box__results--img">
+            <img src="img/sofa5-small.webp" alt="">
+          </div>
+          <div>
+            <p>Casaliving Wood</p>
+            <p></p>
+          </div>
+        </a>
+      </div>
+    </form>
+    <!-- search box -->
+
+    <!-- start backdrop -->
+    <div class="backdrop w-100" style="display: none;" id="backdrop"></div>
+    <!-- end backdrop -->
+
+
+
+    <!-- start baner -->
+
+    <div class="w-100 w-100-baner">
+
+      <div class="baner mx-width">
+
+        <div class="baner__title">
+
+          <a href="shop.html">
+
+            <h4 id="pageTitle"> Shop </h4>
+
+          </a>
+
+        </div>
+
+        <div class="baner__indicating">
+
+          <a href="home.html">
+
+            <span> Home </span>
+
+          </a>
+
+          <img src="img/right-arrow2.svg">
+
+          <a href="shop.html">
+
+            <span id="pagePath"> Shop </span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- end baner -->
+
+
+
+    <!-- start filter -->
+
+    <div class="w-100 w-100-filter">
+
+      <div class="filter mx-width" id="filter">
+
+        <div class="filter__icon-description">
+
+          <div class="filter__icon">
+
+            <img src="img/filter.svg">
+
+            <span> Filter </span>
+
+            <button id="networkShow">
+
+              <img src="img/network.svg"
+                style="filter: brightness(0) saturate(100%) invert(45%) sepia(0%) saturate(1074%) hue-rotate(254deg) brightness(97%) contrast(83%);">
+
+            </button>
+
+            <button id="listShow">
+
+              <img src="img/list.svg">
+
+            </button>
+
+          </div>
+
+          <div class="filter__description">
+
+            <span id="filter__description"> Showing 1-16 of 32 results </span>
+
+          </div>
+
+        </div>
+
+        <div class="filter__filters">
+
+          <div>
+
+            <span> Show </span>
+
+            <div>
+
+              <span id="setNumberOfShow"> 16 </span>
+
+              <div id="showNumberBox" style="display: none;">
+
+                <span> 16 </span>
+
+                <span class="NumberFilterOption"> 12 </span>
+
+                <span class="NumberFilterOption"> 8 </span>
+
+                <span class="NumberFilterOption"> 4 </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div>
+
+            <span> Sort by </span>
+
+            <div>
+
+              <span id="FilterEverything"> Default </span>
+
+              <div id="mainFilterBox" style="display: none;">
+
+                <span> Default </span>
+
+                <span class="mainFilterItem"> Popular </span>
+
+                <span class="mainFilterItem"> Score </span>
+
+                <span class="mainFilterItem"> Newest </span>
+
+                <span class="mainFilterItem"> Cheapest </span>
+
+                <span class="mainFilterItem"> The most expensive</span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- end filter -->
+
+
+    <div class="productsPartParent">
+
+      <!-- Loading -->
+      <img src="img/loading.gif" style="width: 50px;height: 50px;display: none;padding-top: 37px;" id="fileLoading">
+      <!-- Loading -->
+
+      <div id="productsBoxParent" style="width: 100%;">
+        <!-- start product box list -->
+        <div class="w-100">
+
+          <div class="product-box-network mx-width" id="product-box-network">
+
+            <div class="product-box-network__products" id="secoundProductsParent">
+
+              <div class="products__product">
+
+                <img src="img/product1.webp">
+
+                <div class="product__discount">
+
+                  <p> -30% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Syltherine </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 2.500.000 </h6>
+
+                    <del> Rp 3.500.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product2.webp">
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Leviosa </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <h6> Rp 2.500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product3.webp">
+
+                <div class="product__discount">
+
+                  <p> -50% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Lolito </h5>
+
+                  <p class="product__caption--name"> Luxury big sofa </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 7.000.000 </h6>
+
+                    <del> Rp 14.000.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product4.webp">
+
+                <div class="product__marker">
+
+                  <p> New </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Respira </h5>
+
+                  <p class="product__caption--name"> Outdoor bar table and stool </p>
+
+                  <h6> Rp 500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product1.webp">
+
+                <div class="product__discount">
+
+                  <p> -30% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Syltherine </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 2.500.000 </h6>
+
+                    <del> Rp 3.500.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product2.webp">
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Leviosa </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <h6> Rp 2.500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product3.webp">
+
+                <div class="product__discount">
+
+                  <p> -50% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Lolito </h5>
+
+                  <p class="product__caption--name"> Luxury big sofa </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 7.000.000 </h6>
+
+                    <del> Rp 14.000.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product4.webp">
+
+                <div class="product__marker">
+
+                  <p> New </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Respira </h5>
+
+                  <p class="product__caption--name"> Outdoor bar table and stool </p>
+
+                  <h6> Rp 500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product1.webp">
+
+                <div class="product__discount">
+
+                  <p> -30% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Syltherine </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 2.500.000 </h6>
+
+                    <del> Rp 3.500.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product2.webp">
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Leviosa </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <h6> Rp 2.500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product3.webp">
+
+                <div class="product__discount">
+
+                  <p> -50% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Lolito </h5>
+
+                  <p class="product__caption--name"> Luxury big sofa </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 7.000.000 </h6>
+
+                    <del> Rp 14.000.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product4.webp">
+
+                <div class="product__marker">
+
+                  <p> New </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Respira </h5>
+
+                  <p class="product__caption--name"> Outdoor bar table and stool </p>
+
+                  <h6> Rp 500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product1.webp">
+
+                <div class="product__discount">
+
+                  <p> -30% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Syltherine </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 2.500.000 </h6>
+
+                    <del> Rp 3.500.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product2.webp">
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Leviosa </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <h6> Rp 2.500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product3.webp">
+
+                <div class="product__discount">
+
+                  <p> -50% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Lolito </h5>
+
+                  <p class="product__caption--name"> Luxury big sofa </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 7.000.000 </h6>
+
+                    <del> Rp 14.000.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product4.webp">
+
+                <div class="product__marker">
+
+                  <p> New </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Respira </h5>
+
+                  <p class="product__caption--name"> Outdoor bar table and stool </p>
+
+                  <h6> Rp 500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- end product box network-->
+
+
+
+        <!-- start product box list -->
+
+        <div class="w-100">
+
+          <div class="product-box-list mx-width" id="product-box-list">
+
+            <div class="product-box-list__products" id="secoundProductsParentList">
+
+              <div class="products__product">
+
+                <img src="img/product1.webp">
+
+                <div class="product__discount">
+
+                  <p> -30% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Syltherine </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 2.500.000 </h6>
+
+                    <del> Rp 3.500.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product2.webp">
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Leviosa </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <h6> Rp 2.500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product3.webp">
+
+                <div class="product__discount">
+
+                  <p> -50% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Lolito </h5>
+
+                  <p class="product__caption--name"> Luxury big sofa </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 7.000.000 </h6>
+
+                    <del> Rp 14.000.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product4.webp">
+
+                <div class="product__marker">
+
+                  <p> New </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Respira </h5>
+
+                  <p class="product__caption--name"> Outdoor bar table and stool </p>
+
+                  <h6> Rp 500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product1.webp">
+
+                <div class="product__discount">
+
+                  <p> -30% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Syltherine </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 2.500.000 </h6>
+
+                    <del> Rp 3.500.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product2.webp">
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Leviosa </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <h6> Rp 2.500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product3.webp">
+
+                <div class="product__discount">
+
+                  <p> -50% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Lolito </h5>
+
+                  <p class="product__caption--name"> Luxury big sofa </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 7.000.000 </h6>
+
+                    <del> Rp 14.000.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product4.webp">
+
+                <div class="product__marker">
+
+                  <p> New </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Respira </h5>
+
+                  <p class="product__caption--name"> Outdoor bar table and stool </p>
+
+                  <h6> Rp 500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product1.webp">
+
+                <div class="product__discount">
+
+                  <p> -30% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Syltherine </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 2.500.000 </h6>
+
+                    <del> Rp 3.500.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product2.webp">
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Leviosa </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <h6> Rp 2.500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product3.webp">
+
+                <div class="product__discount">
+
+                  <p> -50% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Lolito </h5>
+
+                  <p class="product__caption--name"> Luxury big sofa </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 7.000.000 </h6>
+
+                    <del> Rp 14.000.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product4.webp">
+
+                <div class="product__marker">
+
+                  <p> New </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Respira </h5>
+
+                  <p class="product__caption--name"> Outdoor bar table and stool </p>
+
+                  <h6> Rp 500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product1.webp">
+
+                <div class="product__discount">
+
+                  <p> -30% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Syltherine </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 2.500.000 </h6>
+
+                    <del> Rp 3.500.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product2.webp">
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Leviosa </h5>
+
+                  <p class="product__caption--name"> Stylish cafe chair </p>
+
+                  <h6> Rp 2.500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product3.webp">
+
+                <div class="product__discount">
+
+                  <p> -50% </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Lolito </h5>
+
+                  <p class="product__caption--name"> Luxury big sofa </p>
+
+                  <div class="product__price">
+
+                    <h6> Rp 7.000.000 </h6>
+
+                    <del> Rp 14.000.000 </del>
+
+                  </div>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+              <div class="products__product">
+
+                <img src="img/product4.webp">
+
+                <div class="product__marker">
+
+                  <p> New </p>
+
+                </div>
+
+                <div class="product__caption">
+
+                  <h5 class="product__caption--name"> Respira </h5>
+
+                  <p class="product__caption--name"> Outdoor bar table and stool </p>
+
+                  <h6> Rp 500.000 </h6>
+
+                </div>
+
+                <div class="product__hover">
+
+                  <div class="product__hover-content">
+
+                    <div class="product__hover-content--button">
+
+                      <button> Add to card </button>
+
+                    </div>
+
+                    <div class="product__hover--img">
+
+                      <div>
+
+                        <img src="img/share.svg">
+
+                        <span> Share </span>
+
+                      </div>
+
+                      <div>
+
+                        <a href="product-comparison.html">
+
+                          <img src="img/compare.svg">
+
+                          <span> Compare </span>
+
+                        </a>
+
+                      </div>
+
+                      <div>
+
+                        <img src="img/heart1.svg">
+
+                        <span> Like </span>
+
+                      </div>
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+
+          </div>
+
+        </div>
+
+        <!-- end product box list-->
+
+        <!-- start indicating-->
+        <div class="product-box__indicating" id="product-box__indicating">
+
+          <button style="display: none;"> Previous </button>
+
+          <button class="product-box__indicating--active"> 1 </button>
+
+          <button> 2 </button>
+
+          <button> 3 </button>
+
+          <button> Next </button>
+
+
+        </div>
+        <!-- end indicating-->
+
+      </div>
+    </div>
+    <!-- start introduction-->
+
+    <div class="w-100 w-100-introduction">
+
+      <div class="introduction mx-width">
+
+        <div>
+
+          <div>
+
+            <img src="img/cup.svg">
+
+          </div>
+
+          <div>
+
+            <h6> High Quality </h6>
+
+            <p> Crafted from top materials </p>
+
+          </div>
+
+        </div>
+
+        <div>
+
+          <div>
+
+            <img src="img/trust.svg">
+
+          </div>
+
+          <div>
+
+            <h6>Warranty Protection </h6>
+
+            <p> Over 2 years </p>
+
+          </div>
+
+        </div>
+
+        <div>
+
+          <div>
+
+            <img src="img/home-delivery.svg">
+
+          </div>
+
+          <div>
+
+            <h6> Free Shipping </h6>
+
+            <p> Order over 150 $ </p>
+
+          </div>
+
+        </div>
+
+        <div>
+
+          <div>
+
+            <img src="img/support.svg">
+
+          </div>
+
+          <div>
+
+            <h6> 24 / 7 Support </h6>
+
+            <p> Dedicated support </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- end introduction-->
+
+
+
+    <!-- start footer -->
+
+    <div class="w-100 w-100-footer">
+
+      <footer class="footer mx-width">
+
+        <div class="footer__our-about">
+
+          <div class="footer__our-about--title">
+
+            <h6>Furniro. </h6>
+
+          </div>
+
+          <div class="footer__our-about--caption">
+
+            <p> 400 University Drive Suite 200 Coral Gables, </p>
+
+            <p> FL 33134 USA </p>
+
+          </div>
+
+        </div>
+
+        <div class="footer__our-links-help">
+
+          <p> Links </p>
+
+          <a href="home.html">
+
+            <p> Home </p>
+
+          </a>
+
+          <a href="shop.html">
+
+            <p> Shop </p>
+
+          </a>
+
+          <p> About </p>
+
+          <a href="content.html">
+
+            <p> Content </p>
+
+          </a>
+
+        </div>
+
+        <div class="footer__our-links-help">
+
+          <div class="footer__our-links-help">
+
+            <p> Help </p>
+
+            <a href="#"> Payment Options </a>
+
+            <a href="#"> Returns </a>
+
+            <a href="#"> Privacy Policies </a>
+
+          </div>
+
+        </div>
+
+        <div class="footer__our-links-help">
+
+          <p> Newsletter </p>
+
+          <input type="email" placeholder="Enter Your Email Address">
+
+          <input type="submit" value="SUBSCRIBE">
+
+        </div>
+
+      </footer>
+
+    </div>
+
+    <!-- end footer-->
+
+
+
+    <!-- start designer about-->
+
+    <div class="w-100">
+
+      <div class="designer-about">
+
+        <p> 2024 furino. All rights reverved </p>
+
+      </div>
+
+    </div>
+
+    <!-- end designer about -->
+
+
+
+  </div>
+  <script src="js/header.js" type="module"></script>
+  <script src="js/script.js"></script>
+  <script src="js/shop.js" type="module"></script>
+</body>
+
+
+
+</html>

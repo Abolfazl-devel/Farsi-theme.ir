@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="color-white">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" type="text/css" href="css/main.css">
+  <link rel="stylesheet" type="text/css" href="css/back.css">
+  <link rel="stylesheet" type="text/css" href="css/header-sticky.css">
+  <link rel="stylesheet" type="text/css" href="css/header.css">
+  <link rel="stylesheet" type="text/css" href="css/loading.css">
+  <link rel="stylesheet" type="text/css" href="css/blog.css">
+  <link rel="stylesheet" type="text/css" href="css/fetch-resualt.css">
+  <link rel="stylesheet" type="text/css" href="css/footer.css">
+  <link rel="icon" type="image/svg-icon" href="img/tab-logo.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>وبلاگ</title>
+</head>
+
+<body>
+  <div class="continer">
+
+    <!-- start header sticky -->
+    <div class="header-sticky w-100 d-flex j-content-cen" id="header-sticky">
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen" style="padding: 0 15px;">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="فارسی تم">
+          </a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="color-white">im.abolfazl.abbasi.front@gmail.com</a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li class="page-links not-active-links">
+              <a href="index.html#servies">خدمات</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#recently-projects">نمونه کار</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#resume">رزومه</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#skills">مهارت ها</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#clients">مشتریان</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#cooperate-us">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>fa</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>fa</b>
+              <p>en</p>
+            </div>
+          </div>
+          <a href="tel:+989017744585">تماس با من</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+        </button>
+      </header>
+    </div>
+    <!-- end header sticky -->
+
+    <div class="w-100 d-flex f-dir-col a-items-cen" style="background-color: rgb(20, 12, 28); padding-bottom: 150px;">
+
+      <!-- start header -->
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="فارسی تم">
+          </a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="color-white">im.abolfazl.abbasi.front@gmail.com</a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li>
+              <a href="index.html#servies">خدمات</a>
+            </li>
+            <li>
+              <a href="index.html#recently-projects">نمونه کار</a>
+            </li>
+            <li>
+              <a href="index.html#resume">رزومه</a>
+            </li>
+            <li>
+              <a href="index.html#skills">مهارت ها</a>
+            </li>
+            <li>
+              <a href="index.html#clients">مشتریان</a>
+            </li>
+            <li>
+              <a href="index.html#cooperate-us">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>fa</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>fa</b>
+              <p>en</p>
+            </div>
+          </div>
+          <a href="tel:+989017744585">تماس با من</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <!-- end header -->
+
+      <!-- start showing page path -->
+      <div class="page mx-width w-100 d-flex column a-items-cen" style="margin-top: 100px;">
+        <h2 style="font-size: 50px;">وبلاگ</h2>
+        <div class="d-flex a-items-cen" style="gap: 8px;">
+          <a href="index.html">خانه</a>
+          <i class="far fa-long-arrow-left"></i>
+          <span>وبلاگ</span>
+        </div>
+      </div>
+      <!-- end showing page path -->
+
+    </div>
+
+    <!-- start blog -->
+    <div class="w-100 d-flex a-items-cen j-content-cen background-2">
+      <div class="blog mx-width d-flex g-30 j-content-space-bet" style="padding: 70px 15px 150px 15px;">
+        <div class="blog__details">
+          <div class="blog__details--img-cat w-100">
+            <img src="img/blog-2-large.jpg" alt="" class="w-100">
+            <a href="#" class="box-background">HTML</a>
+          </div>
+          <div class="blog__details--details d-flex g-30">
+            <div>
+              <i class="fa-light fa-user"></i>
+              <a href="introduct-Ramin-Agamohammdi.html">توسط ادمین</a>
+            </div>
+            <div>
+              <i class="fa-light fa-calendar-days"></i>
+              <span>آبان ماه،1404</span>
+            </div>
+            <div>
+              <i class="fa-light fa-comments"></i>
+              <a href="#blog__details--commentes">نظرات (3)</a>
+            </div>
+          </div>
+          <h1>لایه بندی HTML</h1>
+          <div class="blog__details--txt">
+            <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و
+              متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و
+              کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد </p>
+            <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و
+              متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و
+              کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته حال و آینده،
+              شناخت فراوان جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی
+              الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این صورت می توان امید داشت که تمام و دشواری
+              موجود در ارائه راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل حروفچینی دستاوردهای اصلی، و
+              جوابگوی سوالات پیوسته اهل دنیای موجود طراحی اساسا مورد استفاده قرار گیرد. </p>
+            <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و
+              متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است</p>
+          </div>
+          <div class="blog__details--quote">
+            <div>
+              <i class="fa-solid fa-quote-right"></i>
+            </div>
+            <p>“لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و
+              متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است، و برای شرایط فعلی تکنولوژی مورد نیاز، و
+              کاربردهای متنوع با هدف بهبود ابزارهای کاربردی می باشد، کتابهای زیادی در شصت و سه درصد گذشته حال و آینده،
+              شناخت فراوان جامعه و متخصصان را می طلبد، تا با نرم افزارها شناخت بیشتری را برای طراحان رایانه ای علی
+              الخصوص طراحان خلاقی، و فرهنگ پیشرو در زبان فارسی ایجاد کرد، در این صورت می توان امید داشت که تمام و دشواری
+              موجود در ارائه راهکارها، و شرایط سخت تایپ به پایان رسد و زمان مورد نیاز شامل حروفچینی دستاوردهای اصلی، و
+              جوابگوی سوالات پیوسته اهل دنیای موجود طراحی اساسا مورد استفاده قرار گیرد. </p>
+            <div class="d-flex a-items-cen">
+              <i class="fas fa-minus"></i>
+              <cite> میهن وردپرس</cite>
+            </div>
+          </div>
+          <h3>لایه بندی HTML</h3>
+          <div class="blog__details--txt">
+            <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و
+              متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است </p>
+            <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و
+              متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم استلورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از
+              صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و متون بلکه روزنامه و مجله در ستون و سطرآنچنان که
+              لازم است </p>
+            <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و
+              متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است</p>
+            <p>لورم ایپسوم متن ساختگی با تولید سادگی نامفهوم از صنعت چاپ، و با استفاده از طراحان گرافیک است، چاپگرها و
+              متون بلکه روزنامه و مجله در ستون و سطرآنچنان که لازم است</p>
+          </div>
+          <div class="blog__details--summary">
+            <ul>
+              <li>جمع بندی</li>
+              <ul>
+                <li>
+                  <i class="fas fa-circle-check"></i>
+                  یه div continer
+                </li>
+                <li>
+                  <i class="fas fa-circle-check"></i>
+                  div continer دارای عرض کل دستگاه
+                </li>
+                <li>
+                  <i class="fas fa-circle-check"></i>
+                  یه div continer دیگه داخل continer اول
+                </li>
+                <li>
+                  <i class="fas fa-circle-check"></i>
+                  continer داخلی دارای max width
+                </li>
+              </ul>
+            </ul>
+          </div>
+          <div class="blog__details--conclusion">
+            <p>خلاصه</p>
+            <p>در اولین لایه باید یه continer زده بشه که عرض آن کل دستگاه رو بگیره. این کار باعث این میشه در دستگاه
+              بزرگتر مثل تلویزیون زیبایی سایت شما حفط بشه</p>
+            <p> بعد از اون ما به ه continer داخلی نیازمندیم با max-width مشخص شده. این کار باعث این میشه که المنت ها
+              استایل و جابگاه خودشان را در برابر حالت واکنش گرا حفظ کند</p>
+          </div>
+          <div class="blog__details--tags d-flex g-30">
+            <div class="d-flex g-30 a-items-cen">
+              <div class="details--tags__title">
+                <p>هشتگ ها:</p>
+              </div>
+              <div class="d-flex details--tags__links a-items-cen">
+                <a href="hashtag-html.html">HTML</a>
+                <a href="hashtag-html.html">Continer</a>
+                <a href="hashtag-html.html">Responsive</a>
+                <a href="hashtag-html.html">Tric</a>
+                <a href="hashtag-html.html">Site</a>
+                <a href="hashtag-html.html">Site Developers</a>
+              </div>
+            </div>
+            <div class="d-flex j-content-space-bet">
+              <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="#">
+                <i class="fa-brands fa-telegram"></i>
+              </a>
+              <a href="#">
+                <i class=" fa-brands fa-instagram"></i>
+              </a>
+              <a href="#">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+          <div class="blog__details--other-blogs d-flex g-30">
+            <a href="#">
+              <div class="details--other-blogs__img">
+                <img src="img/blog1.jpg" alt="">
+              </div>
+              <div>
+                <div class="details--other-blogs__button">
+                  <i class="fa-regular fa-angle-double-right"></i>
+                  <span>قبلی</span>
+                </div>
+                <div class="details--other-blogs__sub">
+                  <p>دارک مود فقط با css</p>
+                </div>
+              </div>
+            </a>
+            <a href="#">
+              <div>
+                <div class="details--other-blogs__button">
+                  <i class="fa-regular fa-angle-double-left"></i>
+                  <span>بعدی</span>
+                </div>
+                <div class="details--other-blogs__sub">
+                  <p>Replace چه کاری انجام میدهد؟</p>
+                </div>
+              </div>
+              <div class="details--other-blogs__img">
+                <img src="img/blog3.jpg" alt="">
+              </div>
+            </a>
+          </div>
+          <div class="blog__details--commentes" id="blog__details--commentes">
+            <div class="details--commentes--title">
+              <div>
+                <span>3</span>
+                <span>کامنت</span>
+              </div>
+              <i class="fas fa-minus"></i>
+            </div>
+            <div class="details--commentes__single">
+              <div>
+                <img src="img/جهانگیر دانایی فرد.jpg" alt="">
+              </div>
+              <div class="commentes__single--details">
+                <p>جهانگیر دانایی فرد</p>
+                <p>1 آذر ماه،1404</p>
+                <p>در مورد CSS نویسی continer ها ممنونم میشم بیشتر توضیح بدید</p>
+                <a href="#blog__details--replay">پاسخ دادن</a>
+              </div>
+            </div>
+            <div class="details--commentes__single">
+              <div>
+                <img src="img/ایراندخت اسکندری.jpg" alt="">
+              </div>
+              <div class="commentes__single--details">
+                <p>ایراندخت اسکندری</p>
+                <p>1 خرداد ماه،1404</p>
+                <p>با تشکر فراوان از سایت فارسی تم.</p>
+                <a href="#blog__details--replay">پاسخ دادن</a>
+              </div>
+            </div>
+            <div class="details--commentes__single">
+              <div>
+                <img src="img/اشکان هاشمی.jpg" alt="">
+              </div>
+              <div class="commentes__single--details">
+                <p>اشکان هاشمی</p>
+                <p>6 اردیبهشت ماه،1404</p>
+                <p>ممنوون بسیار عالی بود</p>
+                <div class="single--details__but-com">
+                  <div>
+                    <a href="#blog__details--replay">پاسخ دادن</a>
+                    <div class="details__but-com--but">
+                      <i class="fa-solid fa-chevron-down"></i>
+                      <span>نمایش 2 پاسخ</span>
+                    </div>
+                  </div>
+                  <div class="details__but-com--rep" style="display: none;">
+                    <div class="details--commentes__single">
+                      <div>
+                        <img src="img/جهانگیر دانایی فرد.jpg" alt="">
+                      </div>
+                      <div class="commentes__single--details">
+                        <p>جهانگیر دانایی فرد</p>
+                        <p>1 آذر ماه،1404</p>
+                        <p>در مورد CSS نویسی continer ها ممنونم میشم بیشتر توضیح بدید</p>
+                      </div>
+                    </div>
+                    <div class="details--commentes__single">
+                      <div>
+                        <img src="img/جهانگیر دانایی فرد.jpg" alt="">
+                      </div>
+                      <div class="commentes__single--details">
+                        <p>جهانگیر دانایی فرد</p>
+                        <p>1 آذر ماه،1404</p>
+                        <p>در مورد CSS نویسی continer ها ممنونم میشم بیشتر توضیح بدید</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="blog__details--replay" id="blog__details--replay">
+            <div>
+              <p>نظر خود را درباره این بلاگ بنویسید.</p>
+              <i class="fas fa-minus"></i>
+            </div>
+            <div>
+              <i></i>
+              <p>xایمیل شما نمایش داده نخواهد شد،پر کردن همه فیلد ها اجباری میباشد.</p>
+            </div>
+            <form>
+              <div class="d-flex g-30">
+                <div>
+                  <input type="text" placeholder="نام خود را وارد کنید" id="name" name="name" autocomplete="name"
+                    required>
+                  <span class="error" id="name-error">
+                    <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                    لطفا یک نام معتبر وارد کنید.
+                  </span>
+                </div>
+                <div>
+                  <input type="email" placeholder="ایمیل خود را وارد کنید" id="email" name="email" autocomplete="email"
+                    required>
+                  <span class="error" id="email-error">
+                    <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                    لطفا یک ایمیل معتبر وارد کنید.
+                  </span>
+                </div>
+              </div>
+              <div>
+                <input type="text" placeholder="آدرس وبسایت خود را وارد کنید" id="site" name="website"
+                  autocomplete="website">
+                <span class="error" id="url-error">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  لطفا یک آدرس معتبر وارد کنید.
+                </span>
+              </div>
+              <div>
+                <textarea placeholder="نظر خود را بنویسید" style="display: block; resize: none;" id="txt"></textarea>
+                <span class="error" id="txt-error">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  طول متن شما کمتر از 80 کاراکتر است.
+                </span>
+              </div>
+              <div class="d-flex a-items-cen" style="margin-top: 20px; gap: 15px;">
+                <div class="d-flex details--replay__save-info" id="replay__save-info">
+                  <i class="fa-solid fa-check d-flex j-content-cen a-items-cen w-100" style="display: none;"
+                    id="replay__save-info--check"></i>
+                </div>
+                <span>اسم،ایمیل و آدرس وبسایت من رو برای دفعه بعد ذخیره کن.</span>
+              </div>
+              <input type="submit" value="ثبت نظر" id="details--replay--but">
+            </form>
+          </div>
+        </div>
+        <div class="blog__category">
+          <div class="blog__category--serach w-100" style="position: relative;">
+            <input type="search" placeholder="جستجو..." id="search">
+            <div class="blog__category--recent box-background w-100" id="search-resualt" style="display: none;">
+              <a href="#" class="category--recent__link">
+                <img src="img/blog4.jpg" alt="">
+                <div>
+                  <div>
+                    <div>
+                      <i class="fa-light fa-calendar-days"></i>
+                      <span>30 آپریل</span>
+                    </div>
+                    <div>
+                      <i class="fa-light fa-comments"></i>
+                      <span>(3)</span>
+                    </div>
+                  </div>
+                  <p class="blogs-title">دارک مود فقط با CSS</p>
+                </div>
+              </a>
+              <a href="#" class="category--recent__link">
+                <img src="img/blog5.jpg" alt="">
+                <div>
+                  <div>
+                    <div>
+                      <i class="fa-light fa-calendar-days"></i>
+                      <span>30 آپریل</span>
+                    </div>
+                    <div>
+                      <i class="fa-light fa-comments"></i>
+                      <span>(3)</span>
+                    </div>
+                  </div>
+                  <p class="blogs-title">lock کردن فایل توی php</p>
+                </div>
+              </a>
+              <a href="#" class="category--recent__link">
+                <img src="img/blog6.jpg" alt="">
+                <div>
+                  <div>
+                    <div>
+                      <i class="fa-light fa-calendar-days"></i>
+                      <span>30 آپریل</span>
+                    </div>
+                    <div>
+                      <i class="fa-light fa-comments"></i>
+                      <span>(3)</span>
+                    </div>
+                  </div>
+                  <p class="blogs-title">خواندن فایل در HTML در PHP</p>
+                </div>
+              </a>
+            </div>
+            <button class="d-flex a-items-cen j-content-cen" id="category--serach__but">
+              <i class="fa-light fa-magnifying-glass"></i>
+            </button>
+          </div>
+          <div class="blog__category--name">
+            <p>دسته بندی ها</p>
+            <div class="d-flex j-content-space-bet">
+              <a href="hashtag-html.html">HTML</a>
+              <span>(0)</span>
+            </div>
+            <div class="d-flex j-content-space-bet">
+              <a href="#">CSS</a>
+              <span>(1)</span>
+            </div>
+            <div class="d-flex j-content-space-bet">
+              <a href="#">JS</a>
+              <span>(0)</span>
+            </div>
+            <div class="d-flex j-content-space-bet">
+              <a href="#">PHP</a>
+              <span>(2)</span>
+            </div>
+          </div>
+          <div class="blog__category--recent">
+            <p>وبلاگ های اخیر</p>
+            <a href="#" class="category--recent__link">
+              <img src="img/blog4.jpg" alt="">
+              <div>
+                <div>
+                  <div>
+                    <i class="fa-light fa-calendar-days"></i>
+                    <span>30 آپریل</span>
+                  </div>
+                  <div>
+                    <i class="fa-light fa-comments"></i>
+                    <span>(3)</span>
+                  </div>
+                </div>
+                <p>دارک مود فقط با CSS</p>
+              </div>
+            </a>
+            <a href="#" class="category--recent__link">
+              <img src="img/blog5.jpg" alt="">
+              <div>
+                <div>
+                  <div>
+                    <i class="fa-light fa-calendar-days"></i>
+                    <span>30 آپریل</span>
+                  </div>
+                  <div>
+                    <i class="fa-light fa-comments"></i>
+                    <span>(3)</span>
+                  </div>
+                </div>
+                <p>lock کردن فایل توی php</p>
+              </div>
+            </a>
+            <a href="#" class="category--recent__link">
+              <img src="img/blog6.jpg" alt="">
+              <div>
+                <div>
+                  <div>
+                    <i class="fa-light fa-calendar-days"></i>
+                    <span>30 آپریل</span>
+                  </div>
+                  <div>
+                    <i class="fa-light fa-comments"></i>
+                    <span>(3)</span>
+                  </div>
+                </div>
+                <p>خواندن فایل در HTML در PHP</p>
+              </div>
+            </a>
+          </div>
+          <div class="blog__category--tag">
+            <h2>هشتگ ها پر طرفدار</h2>
+            <div class="d-flex" style="flex-wrap: wrap; gap: 15px;">
+              <a href="#">HTML</a>
+              <a href="#">CSS</a>
+              <a href="#">JS</a>
+              <a href="#">PHP</a>
+              <a href="#">Web Develop</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end blog -->
+
+    <!-- svg to back top-->
+    <div class="back-top" id="back-top">
+      <svg width="100%" height="100%" viewBox="-1 -1 102 102" id="svg-back">
+        <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+          style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919px, 307.919px; stroke-dashoffset:307.919px;"
+          id="path-back">
+        </path>
+      </svg>
+    </div>
+    <!-- svg to back top-->
+
+    <!-- start succuss send animation -->
+    <div class="w-100 normal-padding succuss-parent a-items-cen j-content-cen" style="display: none;"
+      id="succuss-parent">
+      <div class="succuss mx-width box-background d-flex a-items-cen j-content-cen column g-30">
+        <img src="" alt="" id="succuss__img">
+        <p id="succuss__text"></p>
+        <button class="w-100" id="succuss__close">تایید</button>
+      </div>
+    </div>
+    <!-- end succuss send animation -->
+
+    <!-- loading -->
+    <div class="loading-parent w-100" id="loading-parent">
+      <div class="loading">
+        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+          <path d="M0,1005 Q300,950 500,950 Q700,950 1000,1005 V0H0Z"></path>
+        </svg>
+        <div class="loading__text d-flex j-content-cen a-items-cen">
+          <span>فارسی تم</span>
+        </div>
+      </div>
+    </div>
+    <!-- loading -->
+
+    <!-- start footer -->
+    <div class="w-100 background-1 d-flex j-content-cen">
+      <footer class="mx-width w-100 d-flex column a-items-cen g-30 normal-padding" style="padding: 50px 15px;">
+        <a href="#" class="logo">
+          <img src="img/logo.svg" alt="" class="w-100">
+        </a>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li>
+              <a href="index.html#servies">خدمات</a>
+            </li>
+            <li>
+              <a href="index.html#recently-projects">نمونه کار</a>
+            </li>
+            <li>
+              <a href="index.html#resume">رزومه</a>
+            </li>
+            <li>
+              <a href="index.html#skills">مهارت ها</a>
+            </li>
+            <li>
+              <a href="index.html#clients">مشتریان</a>
+            </li>
+            <li>
+              <a href="index.html#cooperate-us">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="copy-right">
+          <p>&copy;تمامی حقوق این سایت متعلق به سایت <a href="#">فارسی تم</a> است.</p>
+        </div>
+      </footer>
+    </div>
+    <!-- end footer -->
+
+  </div>
+  <script src="js/loading.js" defer></script>
+  <script src="js/back-arrow.js"></script>
+  <script src="js/header.js"></script>
+  <script type="module" src="js/blog.js"></script>
+  <script type="module" src="js/form.js"></script>
+</body>
+
+</html>

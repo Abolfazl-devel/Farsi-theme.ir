@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="css/main.css" rel="preload">
+    <link rel="stylesheet" type="text/css" href="css/inbox.css">
+    <link rel="icon" type="image/svg-icon" href="img/tab-logo.svg">
+    <title>دانلود پیام</title>
+    <style>
+        .header {
+            border-bottom: 2px solid var(--tj-theme-primary);
+        }
+
+        .show-email {
+            display: block !important;
+        }
+
+        .inbox__item--txt {
+            position: relative;
+        }
+
+        .item--txt__title>div>div {
+            display: none;
+        }
+
+        .item--txt__user>div:last-child>i {
+            display: none;
+        }
+
+        .item--txt__user>div>div>p {
+            display: none;
+        }
+
+        @media print {
+            body {
+                background-color: var(--tj-theme-primary);
+                color: #fff;
+            }
+
+            * {
+                font-family: Arial, sans-serif;
+
+            }
+        }
+    </style>
+</head>
+
+<body class="color-white background-1">
+    <div class="continer">
+        <!-- start header -->
+        <div class="w-100 d-flex j-content-cen">
+            <div class="header mx-width w-100 d-flex j-content-space-bet a-items-cen normal-padding">
+                <a href="index.html">
+                    <img src="img/logo.svg">
+                </a>
+                <div class="show-email">
+                    <p id="show-email"></p>
+                </div>
+            </div>
+        </div>
+        <!-- end header -->
+
+        <!-- start data get -->
+        <div class="w-100 d-flex j-content-cen a-items-cen">
+            <div class="get-data mx-width w-100 normal-padding" id="data-get"></div>
+        </div>
+        <!-- end data get -->
+    </div>
+
+    <script src="js/download-pdf.js"></script>
+</body>
+
+</html>

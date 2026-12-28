@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en" class="color-white background-1">
+
+<head>
+  <title>Admin Login</title>
+  <link rel="stylesheet" type="text/css" href="css/main.css" rel="preload">
+  <link rel="stylesheet" type="text/css" href="css/login.css">
+  <link rel="stylesheet" type="text/css" href="css/fetch-result.css">
+  <link rel="icon" type="image/svg-icon" href="img/tab-logo.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+</head>
+
+<body>
+  <div class="container">
+    <div class="w-100 d-flex j-content-cen">
+      <div class="recent-login mx-width d-flex">
+
+        <!-- start recent login -->
+        <div class="recent-login">
+          <div class="recent-login__logo">
+            <a href="index.html">
+              <img src="img/logo.svg" alt="logo">
+            </a>
+          </div>
+          <div class="recent-login__text">
+            <h6>Farsi Theme Admins</h6>
+            <p>Images of Farsi Theme admins</p>
+          </div>
+          <div class="recent-login__account d-flex">
+            <div class="recent-login__account--active">
+              <a href="mailto:im.abolfazl.abbasi.front@gmail.com">
+                <img src="img/close.svg" alt="Report Admin" title="Report Admin">
+              </a>
+              <div>
+                <img src="img/user.svg" alt="User">
+              </div>
+              <div>
+                <p>Main Admin</p>
+              </div>
+            </div>
+            <a class="recent-login__account--add" href="mailto:im.abolfazl.abbasi.front@gmail.com">
+              <div class="d-flex j-content-cen a-items-cen">
+                <img src="img/add.svg" alt="Add">
+              </div>
+              <div>
+                <p>Collaborate with Us</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!-- end recent login -->
+
+        <!-- start login -->
+        <div class="login">
+          <form class="login__form" method="post">
+            <div class="login__form--email d-flex">
+              <label>Username</label>
+              <input type="text" id="user-name" name="username">
+            </div>
+            <div class="login__form--password d-flex">
+              <label class="d-flex j-content-space-bet a-items-cen">
+                <span>Password</span>
+                <div class="d-flex a-items-cen" id="hide">
+                  <img src="img/eye.svg" id="hide-eye" alt="Hide Password">
+                  <img src="img/eye2.svg" style="display: none;" id="show-eye" alt="Show Password">
+                  <span id="hide-txt">Hidden</span>
+                </div>
+              </label>
+              <input type="password" id="password" name="password">
+            </div>
+            <div class="login__form--send">
+              <input type="submit" value="Login" id="submit">
+            </div>
+            <div class="login__form--f-password">
+              <a href="mailto:im.abolfazl.abbasi.front@gmail.com">Forgot your password?</a>
+            </div>
+          </form>
+          <div class="login__sign-up">
+            <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="d-flex j-content-cen a-items-cen">Collaborate
+              with Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end login -->
+
+    <!-- start success send animation -->
+    <div class="w-100 normal-padding success-parent a-items-cen j-content-cen" style="display: none;"
+      id="success-parent">
+      <div class="success mx-width box-background d-flex a-items-cen j-content-cen column g-30">
+        <img src="" alt="" id="success__img">
+        <p id="success__text"></p>
+        <button class="w-100" id="success__close">Confirm</button>
+      </div>
+    </div>
+    <!-- end success send animation -->
+
+    <!-- loading -->
+    <div class="loading-parent w-100" id="loading-parent">
+      <div class="loading">
+        <svg preserveAspectRatio="none" viewBox="0 0 1000 3000">
+          <path d="M0,3005 Q300,2950 500,2950 Q700,2950 1000,3005 V0 H0 Z"></path>
+        </svg>
+        <div class="loading__text d-flex j-content-cen a-items-cen">
+          <span>Farsi Theme</span>
+        </div>
+      </div>
+    </div>
+    <!-- loading -->
+
+    <!-- start footer -->
+    <div class="w-100-footer d-flex j-content-cen a-items-cen">
+      <div class="footer mx-width d-flex j-content-space-bet">
+        <div class="footer__links d-flex a-items-cen">
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com">Collaborate with Us</a>
+          <a href="#">Login</a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com">Report</a>
+          <a href="index.html">Home</a>
+          <a href="#">Blog</a>
+          <a href="index.html">About</a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com">Email to Admin</a>
+        </div>
+        <button class="footer__language d-flex j-content-cen a-items-cen g-30" id="change-language">
+          <span>Persian (Iranian)</span>
+          <div id="language-box" style="display: none;">
+            <p>English (United States)</p>
+            <a href="#">Persian (Iranian)</a>
+          </div>
+          <i class="footer__language_arrow" id="language-arrow"></i>
+        </button>
+      </div>
+    </div>
+    <!-- end footer -->
+
+  </div>
+  <script src="js/loading.js" defer></script>
+  <script src="js/authentication.js" type="module"></script>
+</body>
+
+</html>

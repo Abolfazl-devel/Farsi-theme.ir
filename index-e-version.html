@@ -1,0 +1,2623 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="color-white">
+
+<head>
+  <title>Farsi Theme</title>
+  <link rel="stylesheet" type="text/css" href="css/main.css" rel="preload">
+  <style>
+    .about-work {
+      direction: rtl;
+    }
+
+    /* arrows */
+    .r-projects__projects--description>div:last-child {
+      transform: translateX(-72px);
+    }
+
+    .clients__slider__parent,
+    .r-projects-pop-slider-parent {
+      direction: rtl;
+    }
+
+    .r-projects-pop-categray>div:first-child>a>i {
+      -webkit-transform: rotate(0deg);
+      -ms-transform: rotate(0deg);
+      transform: rotate(0deg);
+    }
+
+    .r-projects-pop-categray>div:first-child>a:hover>i {
+      -webkit-transform: rotate(-30deg);
+      -ms-transform: rotate(-30deg);
+      transform: rotate(-30deg);
+    }
+
+    .r-projects__projects--single>.r-projects__projects--description>div:last-child>i::before,
+    .servies-projects__servies-project .servies-project__hover-arrow i::before {
+      -webkit-transform: translateY(-50%) rotate(185deg);
+      -ms-transform: translateY(-50%) rotate(185deg);
+      transform: translateY(-50%) rotate(185deg);
+    }
+
+    .r-projects__projects--single:hover>.r-projects__projects--description>div:last-child>i::before,
+    .servies-projects__servies-project:hover .servies-project__hover-arrow i::before {
+      -webkit-transform: translateY(-50%) rotate(0deg) !important;
+      -ms-transform: translateY(-50%) rotate(0deg) !important;
+      transform: translateY(-50%) rotate(0deg) !important;
+    }
+
+    @media only screen and (max-width: 620px) {
+      .servies-project__hover-arrow {
+        display: none;
+      }
+    }
+
+    /* arrows */
+
+    /* start header responsive */
+    @media only screen and (max-width:1225px) {
+
+      header>nav>ul,
+      .logo-email,
+      .contact-me-tr {
+        gap: 15px !important;
+      }
+
+      @media only screen and (max-width:1114px) {
+        header>nav {
+          position: absolute;
+          left: 0;
+          top: 100%;
+          width: 100%;
+          min-height: 90vh;
+          overflow-y: auto;
+          background-color: var(--tj-theme-secondary);
+          transform-origin: top;
+          transition: all 0.4s ease-in-out 0s;
+          z-index: 2;
+        }
+
+        header>nav>ul {
+          flex-direction: column;
+          padding: 20px 0;
+          font-size: 25px;
+          align-items: center;
+        }
+
+        header>nav>ul>li::before {
+          display: none;
+        }
+
+        .mobile__menu-button {
+          display: flex;
+        }
+      }
+    }
+
+
+    /* start introduct responsive */
+    @media only screen and (max-width:1005px) {
+      .introduct-content__txt>h2 {
+        font-size: 25px;
+      }
+
+      .introduct-content__txt>p:nth-child(2) {
+        font-size: 38px;
+      }
+
+      .introduct-content__button {
+        flex-wrap: wrap;
+      }
+
+      .introduct>div {
+        width: 50%;
+      }
+
+      .introduct__img>img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    /* end introduct responsive */
+
+    /* about work responsive */
+    @media only screen and (max-width:790px) {
+      .about-work>div>span:first-child {
+        font-size: 45px;
+        min-height: 68px;
+        min-width: 94px;
+      }
+
+      .about-work>div:first-child>span:first-child,
+      .about-work>div:last-child>span:first-child {
+        min-width: 62px;
+      }
+    }
+
+    @media only screen and (max-width:693px) {
+      .about-work {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .about-work>div {
+        width: 50%;
+        display: flex;
+        justify-content: center;
+      }
+    }
+
+    @media only screen and (max-width:620px) {
+      .servies-project__hover-arrow {
+        position: absolute;
+        top: 47px;
+        right: 26px;
+        width: fit-content !important;
+
+      }
+    }
+
+    @media only screen and (max-width:435px) {
+      .servies-projects__servies-project>div {
+        gap: 10px;
+      }
+
+      .servies-project__number-name>span {
+        font-size: 15px;
+      }
+
+      .servies-project__hover-arrow {
+        right: 18px !important;
+      }
+
+      .servies-project__number-name>h2,
+      .servies-project__hover-arrow>i::before {
+        font-size: 14px;
+      }
+    }
+
+    /* loading responsive*/
+    @media only screen and(max-width:450px) {
+      .loading__text>span {
+        font-size: 45px;
+      }
+    }
+
+    /* loading responsive*/
+  </style>
+  <link rel="stylesheet" type="text/css" href="css/back.css">
+  <link rel="stylesheet" type="text/css" href="css/header-sticky.css">
+  <link rel="stylesheet" type="text/css" href="css/header.css">
+  <link rel="stylesheet" type="text/css" href="css/home.css">
+  <link rel="stylesheet" type="text/css" href="css/fetch-resualt.css">
+  <link rel="stylesheet" type="text/css" href="css/footer.css">
+  <link rel="icon" type="image/svg-icon" href="img/tab-logo.svg">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+  <div class="continer" id="continer">
+
+    <!-- start header sticky -->
+    <div class="header-sticky w-100 d-flex j-content-cen" id="header-sticky">
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen" style="padding: 0 15px;">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="Farsi Theme">
+          </a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li class="page-links not-active-links">
+              <a href="#servies">Servies</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="#recently-projects">Portfolio</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="#resume">Resume</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="#skills">Skills</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="#cooperate-us">Contact Us</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>en</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>en</b>
+              <a href="index.html">fa</a>
+            </div>
+          </div>
+          <a href="tel:+989017744585">Contact Us</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+        </button>
+      </header>
+    </div>
+    <!-- end header sticky -->
+
+    <div class="w-100 first-part-back d-flex f-dir-col a-items-cen background-1 first-background"
+      style="position: relative;overflow: hidden;z-index: 1;">
+
+      <!-- start header -->
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="Farsi Theme">
+          </a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li class="page-links not-active-links">
+              <a href="#servies">Servies</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="#recently-projects">Portfolio</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="#resume">Resume</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="#skills">Skills</a>
+            </li>
+
+            <li class="page-links not-active-links">
+              <a href="#cooperate-us">Contact Us</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>en</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>en</b>
+              <a href="index.html">fa</a>
+            </div>
+          </div>
+          <a href="tel:+989017744585">Contact US</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <!-- end header -->
+
+      <!-- start introduct -->
+      <div class="introduct w-100 mx-width normal-padding d-flex j-content-space-bet">
+        <div class="introduct__introduct-content">
+          <div class="introduct-content__txt">
+            <h1>I'm Abolfazl Abbasi</h1>
+            <p>A programmer</p>
+            <p>I am a front-end developer specializing in the JavaScript programming language.</p>
+          </div>
+          <div class="introduct__img">
+            <img src="img/abolfazl-abbasi.webp" alt="">
+          </div>
+          <div class="introduct-content__button d-flex a-items-cen g-30">
+            <div>
+              <a href="pdf/english-resume.pdf" class="d-flex a-items-cen" download="resume.pdf">
+                Download Resume
+                <i class="use_flaticon flaticon-download"></i>
+              </a>
+            </div>
+            <div class="d-flex">
+              <a href="https://github.com/Abolfazl-devel">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://t.me/abolfazl_devel">
+                <i class="fa-brands fa-telegram"></i>
+              </a>
+              <a href="https://www.instagram.com/abolfazl.abbasi.dev?igsh=Y2xwa3M4bmtkdjdw">
+                <i class=" fa-brands fa-instagram"></i>
+              </a>
+              <a href="">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <svg viewBox="0 0 1320 300" id="introduct_svg">
+          <text x="50%" y="50%" text-anchor="middle" id="introduct_svg--txt">HI</text>
+        </svg>
+        <div class="introduct__img">
+          <img src="img/abolfazl-abbasi.webp" alt="">
+        </div>
+      </div>
+      <!-- end introduct -->
+
+      <!-- start about work -->
+      <div class="about-work mx-width w-100 d-flex j-content-space-bet a-items-cen normal-padding" id="about-work">
+        <div>
+          <span>
+            <span>0</span>
+            <span class="work-history-number1" id="work-history-number1">0</span>
+          </span>
+          <span>
+            Work<br>
+            History
+          </span>
+        </div>
+        <div>
+          <span>
+            <span>+</span>
+            <span class="projects-complate-number1" id="projects-complate-number1">0</span>
+            <span class="projects-complate-number2" id="projects-complate-number2">0</span>
+          </span>
+          <span>
+            Completed<br>
+            Projects
+          </span>
+        </div>
+        <div>
+          <span>
+            <span>+</span>
+            <span class="degree-mastery-number1" id="degree-mastery-number1">0</span>
+            <span class="degree-mastery-number2" id="degree-mastery-number2">0</span>
+          </span>
+          <span>
+            Level of<br>
+            Mastery
+          </span>
+        </div>
+        <div>
+          <span>
+            <span>0</span>
+            <span class="experience-number2" id="experience-number2">0</span>
+          </span>
+          <span>
+            Years of<br>
+            Experience
+          </span>
+        </div>
+      </div>
+      <!-- end about work -->
+
+    </div>
+
+    <!-- loading -->
+    <div class="loading-parent w-100" id="loading-parent">
+      <div class="loading">
+        <svg preserveAspectRatio="none" viewBox="0 0 1000 3000">
+          <path d="M0,3005 Q300,2950 500,2950 Q700,2950 1000,3005 V0 H0 Z"></path>
+        </svg>
+        <div class="loading__text d-flex j-content-cen a-items-cen">
+          <span>Farsi Theme</span>
+        </div>
+      </div>
+    </div>
+    <!-- loading -->
+
+
+    <!-- svg to back top-->
+    <div class="back-top" id="back-top">
+      <svg width="100%" height="100%" viewBox="-1 -1 102 102" id="svg-back">
+        <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"
+          style="transition: stroke-dashoffset 10ms linear; stroke-dasharray: 307.919px, 307.919px; stroke-dashoffset:307.919px;"
+          id="path-back">
+        </path>
+      </svg>
+    </div>
+    <!-- svg to back top-->
+
+    <!-- start servies -->
+    <div class="w-100 background-2 d-flex j-content-cen" id="servies">
+      <div class="servies w-100 mx-width normal-padding">
+        <div class="servise__title title w-100">
+          <h2 class="top-animationTrue animation">My Quality Services</h2>
+          <p class="top-animationTrue animation">My high-quality and outstanding projects that I have completed so far
+            are presented in this section.</p>
+        </div>
+        <div class="servies__servies-projects j-content-cen d-flex column">
+          <div class="servies__servies-hover top-animationTrue animation" id="servies__servies-hover"
+            style="top: 0px; height: 118.8px;"></div>
+
+          <div class="servies-projects__servies-project top-animationTrue animation">
+            <div class="servies-project__number-name">
+              <span id="servies-project__number-name-first-number">01</span>
+              <h2 class="servies-project__number-name--name">Developing Various Calculators</h2>
+            </div>
+            <div class="servies-project--description">
+              <p>I can Develop different types of calculators using JavaScript.</p>
+            </div>
+            <div class="servies-project__hover-arrow">
+              <i class="flaticon-up-right-arrow use_flaticon" id="servies-project__hover-arrow"
+                style="--tj-theme-primary: var(--tj-theme-primary)"></i>
+            </div>
+          </div>
+
+          <div class="servies-projects__servies-project top-animationTrue animation">
+            <div class="servies-project__number-name">
+              <span>02</span>
+              <h2 class="servies-project__number-name--name">Implementing Login and Sign-Up Pages</h2>
+            </div>
+            <div class="servies-project--description">
+              <p>I can Develop login and sign-up pages using JavaScript.</p>
+            </div>
+            <div class="servies-project__hover-arrow">
+              <i class="flaticon-up-right-arrow use_flaticon"></i>
+            </div>
+          </div>
+
+          <div class="servies-projects__servies-project top-animationTrue animation">
+            <div class="servies-project__number-name">
+              <span>03</span>
+              <h2 class="servies-project__number-name--name">Developing English E-Commerce Pages</h2>
+            </div>
+            <div class="servies-project--description">
+              <p>I have implemented many English e-commerce layouts as well.</p>
+            </div>
+            <div class="servies-project__hover-arrow">
+              <i class="flaticon-up-right-arrow use_flaticon"></i>
+            </div>
+          </div>
+
+          <div class="servies-projects__servies-project top-animationTrue animation">
+            <div class="servies-project__number-name">
+              <span>04</span>
+              <h2 class="servies-project__number-name--name">Implementing Persian Web Pages</h2>
+            </div>
+            <div class="servies-project--description">
+              <p>I have implemented many Persian web page Develops.</p>
+            </div>
+            <div class="servies-project__hover-arrow">
+              <i class="flaticon-up-right-arrow use_flaticon"></i>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <!-- end servies-->
+
+
+    <!-- start servies popup -->
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup servies-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/mohasebeh-theme.webp" alt="" loading="lazy">
+        </div>
+        <div class="form-description-servies-pop d-flex">
+          <div class="servies-description">
+            <p>Services</p>
+            <h2 class="servies-title">Developing Various Calculators</h2>
+            <p>This project includes two calculators: one for compound interest calculations and another for basic
+              operations like addition and subtraction.</p>
+            <p>The compound interest calculator calculates investment returns based on the interest rate and duration.
+            </p>
+            <p>The basic calculator is Develop\ed for everyday use and works interactively without reloading the page.
+            </p>
+            <p>This project is aimed at providing a fast and efficient calculation tool. Using JavaScript, users can
+              easily perform various calculations.</p>
+            <p>Service Process</p>
+            <p>The service process enables users to quickly and easily perform their calculations. Simply input the
+              required data, and the results are calculated instantly.</p>
+            <div class="d-flex">
+              <div>
+                <p>Accurate and instant calculations</p>
+                <p>Simple and user-friendly interface</p>
+                <p>Capability for financial and everyday calculations</p>
+              </div>
+              <div>
+                <p>Accessible without the need for internet</p>
+                <p>Supports both complex and simple calculations</p>
+                <p>High-speed result display</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="all-servies">
+              <p>All Services</p>
+              <div class="all-servies__item servies__item-active">
+                <i class="fa-classic fa-calculator-alt use-fontawesome"></i>
+                <span class="popup-servise-name">Developing Various Calculators</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-sign-in-alt use-fontawesome"></i>
+                <span class="popup-servise-name">Login and Sign-up Page Implementation</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-language use-fontawesome"></i>
+                <span class="popup-servise-name">Developing English Store Pages</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="farsi-icon"></i>
+                <span class="popup-servise-name">Implementing Persian Pages</span>
+              </div>
+            </div>
+            <div class="servies-form">
+              <p>Get in Touch</p>
+              <div>
+                <input type="text" placeholder="Name" class="servies-form__name">
+                <span class="servies-form__name--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid name.
+                </span>
+              </div>
+              <div>
+                <input type="email" placeholder="Email" class="servies-form__email">
+                <span class="servies-form__email--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid email.
+                </span>
+              </div>
+              <div>
+                <textarea placeholder="Your message" class="servies-form__text"></textarea>
+                <span class="servies-form__text--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Your message must be at least 80 characters long.
+                </span>
+              </div>
+              <button class="w-100 servies-form__submit">Send Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup servies-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/login-theme-1.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="form-description-servies-pop d-flex">
+          <div class="servies-description">
+            <p>Services</p>
+            <h2 class="servies-title">Login and Sign-up Page Implementation</h2>
+            <p>The login and sign-up pages are implemented using HTML for the form structure and CSS for a beautiful and
+              responsive Develop\.</p>
+            <p>Using JavaScript, user inputs like username and password are validated to ensure correct information is
+              submitted.</p>
+            <p>This improves the user experience by displaying error or confirmation messages instantly to correct
+              mistakes.</p>
+            <p>Service Process</p>
+            <p>In implementing the login and sign-up pages, the structure and Develop are first done using HTML and CSS,
+              followed by JavaScript for input validation and instant feedback display.</p>
+            <div class="d-flex">
+              <div>
+                <p>Quick sign-up form</p>
+                <p>Responsive Develop</p>
+                <p>High security for data entry</p>
+              </div>
+              <div>
+                <p>Simple login and sign-up process</p>
+                <p>Optimized user experience</p>
+                <p>Modern and attractive Develop</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="all-servies">
+              <p>All Services</p>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-calculator-alt use-fontawesome"></i>
+                <span class="popup-servise-name">Developing Various Calculators</span>
+              </div>
+              <div class="all-servies__item servies__item-active">
+                <i class="fa-classic fa-sign-in-alt use-fontawesome"></i>
+                <span class="popup-servise-name">Login and Sign-up Page Implementation</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-language use-fontawesome"></i>
+                <span class="popup-servise-name">Developing English Store Pages</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="farsi-icon"></i>
+                <span class="popup-servise-name">Implementing Persian Pages</span>
+              </div>
+            </div>
+            <div class="servies-form">
+              <p>Get in Touch</p>
+              <div>
+                <input type="text" placeholder="Name" class="servies-form__name">
+                <span class="servies-form__name--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid name.
+                </span>
+              </div>
+              <div>
+                <input type="email" placeholder="Email" class="servies-form__email">
+                <span class="servies-form__email--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid email.
+                </span>
+              </div>
+              <div>
+                <textarea placeholder="Your message" class="servies-form__text"></textarea>
+                <span class="servies-form__text--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Your message must be at least 80 characters long.
+                </span>
+              </div>
+              <button class="w-100 servies-form__submit">Send Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup servies-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/furniro-theme.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="form-description-servies-pop d-flex">
+          <div class="servies-description">
+            <p>Services</p>
+            <h2 class="servies-title">Developing English Store Pages</h2>
+            <p>English store pages with attractive Develop and a simple user interface provide a pleasant shopping
+              experience. The use of appropriate colors, minimalist layouts, and smooth animations conveys comfort and
+              trust to the user.</p>
+            <p>The English store pages I have Developed offer a fast and easy shopping experience with responsive
+              Develop
+              and simple navigation.</p>
+            <p>These pages are Developed to be optimized for any device, providing fast and seamless interactions. The
+              stylish Develop and quick functionality make the online shopping experience more enjoyable.</p>
+            <p>Service Process</p>
+            <p>The store pages are implemented with HTML for structure, CSS for responsive Develop, and JavaScript for
+              adding interactions like filters and shopping carts.</p>
+            <div class="d-flex">
+              <div>
+                <p>Displaying products by category</p>
+                <p>Discounts and special offers</p>
+                <p>Product comparison option</p>
+              </div>
+              <div>
+                <p>Responsive Develop for mobile</p>
+                <p>Simple and user-friendly Develop</p>
+                <p>Simple and clear visual structure</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="all-servies">
+              <p>All Services</p>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-calculator-alt use-fontawesome"></i>
+                <span class="popup-servise-name">Developing Various Calculators</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-sign-in-alt use-fontawesome"></i>
+                <span class="popup-servise-name">Login and Sign-up Page Implementation</span>
+              </div>
+              <div class="all-servies__item servies__item-active">
+                <i class="fa-classic fa-language use-fontawesome"></i>
+                <span class="popup-servise-name">Developing English Store Pages</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="farsi-icon"></i>
+                <span class="popup-servise-name">Implementing Persian Pages</span>
+              </div>
+            </div>
+            <div class="servies-form">
+              <p>Get in Touch</p>
+              <div>
+                <input type="text" placeholder="Name" class="servies-form__name">
+                <span class="servies-form__name--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid name.
+                </span>
+              </div>
+              <div>
+                <input type="email" placeholder="Email" class="servies-form__email">
+                <span class="servies-form__email--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid email.
+                </span>
+              </div>
+              <div>
+                <textarea placeholder="Your message" class="servies-form__text"></textarea>
+                <span class="servies-form__text--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Your message must be at least 80 characters long.
+                </span>
+              </div>
+              <button class="w-100 servies-form__submit">Send Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup servies-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/bitcoin-theme.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="form-description-servies-pop d-flex">
+          <div class="servies-description">
+            <p>Services</p>
+            <h2 class="servies-title">Implementing Persian Pages</h2>
+            <p>The Persian pages introduce online exchange services and profitable cryptocurrency signals. The simple
+              and user-friendly Develop allows users to easily benefit from high-yield signals.</p>
+            <p>One section introduces the exchange team's experts, who help users identify the best market opportunities
+              through accurate analysis and professional signals.</p>
+            <p>Customer testimonials and a contact form are available for quick communication with the support team,
+              providing trust and easy access to services.</p>
+            <p>Service Process</p>
+            <p>The process of implementing the Persian pages was done using HTML, CSS, and JavaScript. A responsive
+              Develop was applied to ensure correct display on all devices, and all sections were implemented with a
+              focus on simplicity and easy user access.</p>
+            <div class="d-flex">
+              <div>
+                <p>Responsive Develop</p>
+                <p>Display of past high-yield signals</p>
+                <p>Comprehensive and clear information</p>
+              </div>
+              <div>
+                <p>Simple contact form</p>
+                <p>User-friendly Develop</p>
+                <p>User reviews</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="all-servies">
+              <p>All Services</p>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-calculator-alt use-fontawesome"></i>
+                <span class="popup-servise-name">Developing Various Calculators</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-sign-in-alt use-fontawesome"></i>
+                <span class="popup-servise-name">Login and Sign-up Page Implementation</span>
+              </div>
+              <div class="all-servies__item servies__item-not-active">
+                <i class="fa-classic fa-language use-fontawesome"></i>
+                <span class="popup-servise-name">Developing English Store Pages</span>
+              </div>
+              <div class="all-servies__item servies__item-active">
+                <i class="farsi-icon"></i>
+                <span class="popup-servise-name">Implementing Persian Pages</span>
+              </div>
+            </div>
+            <div class="servies-form">
+              <p>Get in Touch</p>
+              <div>
+                <input type="text" placeholder="Name" class="servies-form__name">
+                <span class="servies-form__name--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid name.
+                </span>
+              </div>
+              <div>
+                <input type="email" placeholder="Email" class="servies-form__email">
+                <span class="servies-form__email--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid email.
+                </span>
+              </div>
+              <div>
+                <textarea placeholder="Your message" class="servies-form__text"></textarea>
+                <span class="servies-form__text--error error" style="display: none;">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Your message must be at least 80 characters long.
+                </span>
+              </div>
+              <button class="w-100 servies-form__submit">Send Message</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end servies popup -->
+
+    <!-- start recently projects -->
+    <div class="w-100 d-flex j-content-cen background-1" id="recently-projects">
+      <div class="r-projects mx-width w-100 normal-padding">
+        <div class="r-projects__title title">
+          <h2 class="top-animationTrue animation">Recently Completed Projects</h2>
+          <p class="top-animationTrue animation">All the projects completed by me are displayed below.</p>
+        </div>
+        <div class="r-projects__change-button w-100 d-flex j-content-cen">
+          <div class="top-animationTrue animation">
+            <button id="r-projects__change-button--button-all" class="r-projects__change-button--button">All</button>
+            <button id="r-projects__change-button--button-en" class="r-projects__change-button--button">English</button>
+            <button id="r-projects__change-button--button-per"
+              class="r-projects__change-button--button">Persian</button>
+            <button id="r-projects__change-button--button-auth"
+              class="r-projects__change-button--button">Authentication</button>
+            <div class="r-projects__change-button--onclick" id="r-projects__change-button--onclick"
+              style="width: 76.3667px; left: 372.967px;"></div>
+          </div>
+        </div>
+        <div class="r-projects__projects d-flex j-content-space-bet">
+          <div class="r-projects__projects--single persian">
+            <img src="img/bitcoin-theme.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Persian Bitcoin</h3>
+                <p>A project about buying and selling cryptocurrency.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single persian">
+            <img src="img/mohasebeh-theme.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Calculator</h3>
+                <p>A theme featuring several types of calculators and is being updated.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single authentication">
+            <img src="img/login-theme-1.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Login Theme 1</h3>
+                <p>A login page made with HTML and CSS.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single authentication">
+            <img src="img/login-theme-2.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Login Theme 2</h3>
+                <p>A login page made with HTML and CSS.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single authentication">
+            <img src="img/login-theme-3.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Login Theme 3</h3>
+                <p>A login page made with HTML and CSS.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single authentication">
+            <img src="img/login-theme-4.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Login Theme 4</h3>
+                <p>A login page made with HTML and CSS.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single authentication">
+            <img src="img/signup-theme-1.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Sign Up Theme 1</h3>
+                <p>A sign-up page made with HTML and CSS.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single authentication">
+            <img src="img/signup-theme-2.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Sign Up Theme 2</h3>
+                <p>A sign-up page made with HTML and CSS.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single authentication">
+            <img src="img/signup-theme-3.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Sign Up Theme 3</h3>
+                <p>A sign-up page made with HTML and CSS.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single authentication">
+            <img src="img/signup-theme-4.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Sign Up Theme 4</h3>
+                <p>A sign-up page made with HTML and CSS.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single english">
+            <img src="img/furniro-theme.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Furniro</h3>
+                <p>Furniro was a furniture store Develop project.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single english">
+            <img src="img/morent-theme.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Morent</h3>
+                <p>A page for car rentals.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+          <div class="r-projects__projects--single english">
+            <img src="img/nexcent-theme.webp" alt="" loading="lazy">
+            <div class="r-projects__projects--description">
+              <div>
+                <h3>Nexcent</h3>
+                <p>A corporate landing page.</p>
+              </div>
+              <div>
+                <i class="flaticon-up-right-arrow use_flaticon"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end recently projects -->
+
+
+    <!-- start popups backdrop -->
+    <div class="w-100 popup-backdrop" id="popup-backdrop"></div>
+    <!-- end popups backdrop -->
+
+    <!-- start recently projects popup -->
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/bitcoin-theme.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Bitcoin Theme</h2>
+            <p>"Bitcoin" is a specialized landing page that fully introduces the services offered by a reputable
+              cryptocurrency exchange. This page not only allows users to access up-to-date and detailed cryptocurrency
+              market analysis but also showcases comprehensive information about the exchange's professional and expert
+              team.</p>
+            <a href="bitcoin-theme-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Persian</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>January 2024</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent" class="r-projects-pop-slider-parent">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/bitcoin-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/bitcoin-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/bitcoin-theme-slider1.webp" alt="" loading="lazy">
+            <img src="img/bitcoin-theme-slider2.webp" alt="" loading="lazy">
+            <img src="img/bitcoin-theme-slider3.webp" alt="" loading="lazy">
+            <img src="img/bitcoin-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/bitcoin-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/bitcoin-theme-slider1.webp" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>As the developer of the "Bitcoin" landing page, I have created a project to offer digital currency services
+            and precise analysis to help users make better decisions.</p>
+          <p>In the "Bitcoin" project, as the developer and developer, I Developed a comprehensive and user-friendly
+            landing page for digital currency enthusiasts and online exchanges, enabling users to take advantage of the
+            exchange services with up-to-date market analysis.</p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>The "Bitcoin Theme" project is a comprehensive landing page for users interested in digital currency and
+            online exchanges. By offering a variety of exchange services, up-to-date market analysis, and introducing a
+            professional team, it helps users have a safe and seamless experience with digital transactions. The
+            responsive Develop and easy access across all devices make this platform suitable for users at any time and
+            place.</span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>In the "Bitcoin" project, as the front-end developer and main developer, I was responsible for all
+            aspects of the Develop and implementation of the landing page. I focused on a simple and attractive user
+            interface, smooth user experience, and responsive pages, creating a user-friendly page that performs
+            correctly across all devices.</span>
+        </div>
+        <div class="r-projects-pop-button d-flex g-30" style="justify-content: end;">
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Calculator</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/mohasebeh-theme.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Mohasebeh</h2>
+            <p>The "Mohasebeh" page includes two calculators; one for simple mathematical calculations and the other for
+              compound interest calculations. This tool is Developed using HTML, CSS, and JavaScript to provide a
+              comfortable and practical experience for users.</p>
+            <a href="mohasebeh-theme-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Persian</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>June 2024</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/mohasebeh-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/mohasebeh-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/mohasebeh-theme-slider1.webp" alt="" loading="lazy">
+            <img src="img/mohasebeh-theme-slider2.webp" alt="" loading="lazy">
+            <img src="img/mohasebeh-theme-slider3.webp" alt="" loading="lazy">
+            <img src="img/mohasebeh-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/mohasebeh-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/mohasebeh-theme-slider1.webp" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>In the "Mohasebeh Theme" project, as the developer and developer, I created two useful and practical
+            calculators for users. One of these calculators is a basic calculator that performs everyday mathematical
+            calculations with high precision and is suitable for general use.</p>
+          <p>The other calculator is a compound interest calculator that allows users to calculate the long-term growth
+            of their investments using the compound interest formula. This tool is especially useful for individuals
+            interested in investing and financial management, helping them make better decisions for their financial
+            future.</p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>The "Mohasebeh Theme" project is a practical landing page that allows users to perform mathematical
+            calculations and financial analyses. This platform includes two separate tools: one for everyday
+            mathematical calculations and the other for calculating compound interest, helping users make better
+            financial decisions. The project is Developed using HTML, CSS, and JavaScript and is optimized for easy
+            access on all devices.</span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>In the "Mohasebeh Theme" project, as the front-end developer and main developer, I was responsible for
+            Developing and implementing the landing page. I focused on creating a simple, attractive, and functional
+            user
+            interface, Developing responsive pages, and coding using HTML, CSS, and JavaScript. My goal was to create a
+            user-friendly and smooth experience where users can easily use the calculators and perform their financial
+            calculations.</span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Bitcoin</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Login Theme 1</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/login-theme-1.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Login Theme 1</h2>
+            <p>The "Login Theme 1" page is a simple and user-friendly login form Developed using HTML, CSS, and
+              JavaScript. This page provides a great user experience with responsive Develop and attractive animations.
+              Additionally, JavaScript form validation prevents incorrect data submission.</p>
+            <a href="login-theme-1-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Authentication</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent log-sign-theme-slider">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/login-theme1-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme1-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme1-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme1-slider2.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme1-slider3.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme1-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme1-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme1-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>In the "Login Theme 1" project, as the developer and developer, I created a simple and user-friendly login
+            form Developed using HTML, CSS, and JavaScript. This page allows users to easily log in and benefit from
+            form
+            validation.</p>
+          <p>This project includes a responsive Develop that provides an excellent user experience across all devices,
+            including mobile and desktop. With attractive animations and suitable color schemes, the login page becomes
+            a comfortable and engaging experience for users.</p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>The "Login Theme 1" project is a login form Developed to provide a quick and smooth experience for
+            users.
+            The page, with its minimalist and user-friendly Develop, efficiently handles user logins and uses modern web
+            Develop techniques to improve performance. Using JavaScript, the form dynamically and responsively responds
+            to user interactions.</span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>In the "Login Theme 1" project, as the developer and developer, I was responsible for Developing and
+            implementing the login page. With a focus on simplicity and easy access, I Developed the login form to allow
+            users to log in without issues. The responsive Develop and the use of HTML, CSS, and JavaScript enabled a
+            smooth and seamless user experience across all devices. My goal was to create a secure and user-friendly
+            login page that attracts users and makes the login process fast and easy.</span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Mohasebeh</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Login Theme 2</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/login-theme-2.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Login Theme 2</h2>
+            <p>This "authentication" page includes two sections: one displays "Recent Logins," and the other contains
+              the login form with a "Create Account" button for creating a new account. In the footer of the page, there
+              is a button to change the language, allowing users to switch the page's language.</p>
+            <a href="login-theme-2-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Authentication</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent log-sign-theme-slider">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/login-theme2-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme2-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme2-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme2-slider2.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme2-slider3.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme2-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme2-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme2-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>In the "Login Page" project, my main focus was on Developing a simple and efficient user interface. The
+            goal
+            of this project was to provide a quick and seamless experience for users so they can easily log into the
+            system. The project follows accessibility and responsive Develop principles to ensure a great experience for
+            all users, whether they are using different devices.</p>
+          <p>To enhance user experience, the page is Developed so that the login process is fast and efficient. The
+            responsive Develop ensures that the page displays optimally across different devices, enabling users to
+            interact with it smoothly. Special attention has been given to simplicity and accessibility to ensure all
+            users enjoy a seamless and straightforward experience.</p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>The "Login Theme 2" project is implemented with a Develop that ensures a smooth and straightforward user
+            experience. Visual Develop and user interactions have been given special attention so users can easily and
+            quickly log in. The different sections of the page are Developed to be minimalist yet attractive, ensuring
+            that users don’t get confused. Additionally, the language switcher in the footer allows users to have an
+            experience suited to their needs.</span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>In this project, as the front-end developer, I Developed the login page using HTML, CSS, and JavaScript.
+            I created the page structure with HTML, then implemented the responsive Develop using CSS. For interactions
+            and form validation, I used JavaScript and also implemented the language switcher in the footer. My goal was
+            to create a simple and effective user experience.</span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Login Theme 1</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Login Theme 3</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/login-theme-3.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Login Theme 3</h2>
+            <p>
+              This authentication page uses Google Login. After logging in with a Google account, the user's profile
+              information is displayed. If the user does not confirm that this is their account, they will be asked to
+              log in again with their account. If the user does not have an account, the "Sign Up" option is shown.
+            </p>
+            <a href="login-theme-3-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Authentication</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent log-sign-theme-slider">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/login-theme3-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme3-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme3-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme3-slider2.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme3-slider3.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme3-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme3-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme3-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>This project is Developed to provide a secure and user-friendly authentication system. The main focus is to
+            facilitate the login process to the platform and provide a simple experience for users. The goal is to
+            ensure users can access the system without unnecessary complexities while guaranteeing the security of their
+            information.</p>
+          <p>This project aims to simplify the user access process to an online platform. The login and registration
+            processes are implemented directly without additional complexities. This project allows users to quickly and
+            easily access the user interface and take advantage of its features in the shortest time possible.</p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <p>Project Summary</p>
+          <span>This project involves Developing and developing a simple and secure authentication system that allows
+            users to log in and register through their Google account. The main goal is to provide a user-friendly and
+            fast experience for logging in, ensuring both security and ease of use for all users.</span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            In this project, as the developer, I was responsible for implementing the front-end part of the login and
+            registration system. My task was to Develop and code the user interface to ensure that the login process was
+            simple and quick for users.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Login Theme 2</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Login Theme 4</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/login-theme-4.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Login Theme 4</h2>
+            <p>
+              This **Login Theme 4** page is Developed to provide quick and easy access to accounts. A list of the
+              user's
+              accounts is displayed, along with options to delete an account, log in with a different account, or sign
+              up.
+            </p>
+            <a href="login-theme-4-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Authentication</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent log-sign-theme-slider">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/login-theme4-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme4-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme4-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme4-slider2.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme4-slider3.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme4-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme4-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/login-theme4-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>Login Theme 4 is Developed to provide a simple and fast user experience. Users can easily choose one of
+            their accounts and log in. Account management and sign-up options make it easy to access the platform.</p>
+          <p>Login Theme 4 allows users to easily log in from their accounts. This Develop includes account management
+            and sign-up options that make the login process quicker and more convenient.</p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>
+            This project, Login Theme 4, is Developed to provide a user-friendly and efficient login page. With a focus
+            on accessibility, users can quickly view their accounts, log in, or create a new account. The simple and
+            effective Develop of this page offers a hassle-free experience for logging in and managing accounts.
+          </span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            My role in this project was focused on Developing a user-friendly and efficient login page. Using HTML, CSS,
+            and JavaScript, I implemented a simple and practical Develop for account management and system login. My
+            goal
+            was to provide a quick and seamless login and sign-up process, offering users a smooth and easy experience.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Login Theme 3</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Sign Up Theme 1</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/signup-theme-1.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Sign Up Theme 1</h2>
+            <p>
+              "Sign Up Theme 1" is a registration page that includes fields for entering a username, phone number, and
+              date of birth, with an option to log in using Google. It is Developed with HTML, CSS, and JavaScript.
+            </p>
+            <a href="signup-theme-1-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Authentication</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent log-sign-theme-slider">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/sign-up-theme-1-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-1-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-1-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-1-slider2.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-1-slider3.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-1-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-1-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-1-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>"Sign Up Theme 1" is a simple registration form that includes fields for entering a username, phone number,
+            and date of birth through dropdown menus. The Develop ensures a quick and comfortable user experience.</p>
+          <p>This page also includes a Google login option, making the registration process easier. It was Developed
+            with
+            HTML, CSS, and JavaScript to create a modern look and dynamic interactions.</p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>
+            The "Sign Up Theme 1" project is a simple and modern registration page that includes features such as
+            entering a username, phone number, and date of birth. Additionally, users can log in through their Google
+            account. This project is Developed using HTML, CSS, and JavaScript, with the goal of providing a fast and
+            user-friendly experience.
+          </span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            As the frontend developer for this project, I was responsible for Developing and implementing the
+            registration page using HTML, CSS, and JavaScript. My goal was to create a simple and user-friendly
+            experience, so I focused on clean and practical Develop. In addition to Developing the input forms, I used
+            JavaScript to implement dynamic interactions such as the date of birth dropdown menus and Google login
+            button interactions. Given the need for usability and ease of use, this project was thoroughly tested and
+            optimized across different browsers.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Login Theme 4</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Sign Up Theme 2</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/signup-theme-2.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Sign Up Theme 2</h2>
+            <p>
+              Sign Up Theme 2 is a page that includes a three-step registration process: email, basic information, and
+              password. It also features registration buttons for Google and Facebook. This page was Developed using
+              HTML, CSS, and JavaScript.
+            </p>
+            <a href="signup-theme-2-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Authentication</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent log-sign-theme-slider">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/sign-up-theme-2-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-2-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-2-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-2-slider2.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-2-slider3.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-2-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-2-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-2-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>The Sign Up Theme 2 project is a modern registration system Developed using HTML, CSS, and JavaScript,
+            offering a simple and fast experience for users. This system features a multi-step form that facilitates the
+            account creation process.</p>
+          <p>The goal of this project is to create a user-friendly and efficient registration process that helps users
+            sign up easily and quickly while avoiding the usual complexities.</p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>
+            The Sign Up Theme 2 project is a simple and user-friendly registration system Developed with HTML, CSS, and
+            JavaScript. It features a multi-step form that simplifies the registration process and aims to provide users
+            with a fast, comfortable, and straightforward experience.
+          </span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            As the frontend developer for this project, I was responsible for implementing various sections of the
+            registration page. I used HTML to create the structure, CSS for styling and appearance, and JavaScript for
+            data validation and required interactions. My goal was to make the registration process simple and fast for
+            users and ensure that the page displays well on all devices.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Sign Up Theme 1</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Sign Up Theme 3</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/signup-theme-3.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Sign Up Theme 3</h2>
+            <p>
+              "Sign Up Theme 3" is a page Developed using HTML, CSS, and JavaScript that features a simple and beautiful
+              user interface. The Develop provides a smooth and attractive user experience, making it suitable for
+              creating a modern and functional sign-up form.
+            </p>
+            <a href="signup-theme-3-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Authentication</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent log-sign-theme-slider">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/sign-up-theme-3-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-3-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-3-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-3-slider2.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-3-slider3.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-3-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-3-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-3-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>
+            The "Sign Up Theme 3" page includes four main buttons: sign up with Google, Apple, phone number, or email,
+            and a login button for existing users. It also has links to the "Terms of Service," "Privacy Policy," and
+            "Cookie Use."
+          </p>
+          <p>
+            At the bottom of the page, there is a footer with links to "About," "Help Center," "Terms of Service,"
+            "Privacy Policy," "Cookie Policy," "Accessibility," "Careers," "Marketing," "Developers," and "Settings,"
+            along with the copyright symbol "@2024abolDevelop."
+          </p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>
+            The "Sign Up Theme 3" page is Developed with HTML, CSS, and JavaScript and features a simple and beautiful
+            user interface. This page includes buttons for signing up with Google, Apple, phone number, or email, as
+            well as a login button for existing users. It also includes links to "Terms of Service," "Privacy Policy,"
+            and "Cookie Use." At the bottom, there is a footer with links to various sections of the website and the
+            copyright symbol "@2024abolDevelop."
+          </span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            In this project, as the frontend developer, I Developed the "Sign Up Theme 3" page using HTML, CSS, and
+            JavaScript. My primary focus was on responsive Develop to ensure the page displays well on all screen sizes.
+            By using media queries and CSS techniques like fluid layouts, I made sure that the user interface works
+            seamlessly on mobile, tablet, and desktop devices. Additionally, JavaScript was used to implement
+            interactions efficiently across all devices.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Sign Up Theme 2</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Sign Up Theme 4</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/signup-theme-4.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Sign Up Theme 4</h2>
+            <p>
+              "Sign Up Theme 4" is a three-step sign-up form that simplifies and enhances the user registration process.
+              By dividing the process into separate steps, users can easily enter their information. The Develop is
+              dynamic and created with HTML, CSS, and JavaScript.
+            </p>
+            <a href="signup-theme-4-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>Authentication</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent log-sign-theme-slider">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/sign-up-theme-4-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-4-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-4-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-4-slider2.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-4-slider3.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-4-slider4.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-4-slider5.webp" alt="" class="log-sign-theme-img" loading="lazy">
+            <img src="img/sign-up-theme-4-slider1.webp" alt="" class="log-sign-theme-img" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>
+            Sign Up Theme 4 is a three-step sign-up form that gathers user information in an organized way. In the first
+            step, "Basic Info," users enter basic details such as first name, middle name (if applicable), last name,
+            gender, and date of birth. This section is Developed to only collect the essential information to keep the
+            registration process simple and quick.
+          </p>
+          <p>
+            The second step, "Contact Info," collects details like email and phone number for communication purposes.
+            Finally, in the third and last step, "Login Info," users provide their account information such as username
+            and password to complete the registration process. This three-step Develop offers users a straightforward
+            and
+            hassle-free experience.
+          </p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>
+            The "Sign Up Theme 4" page is a three-step registration form. In the first step, users enter personal
+            information such as first name, middle name, last name, gender, and date of birth. The second step collects
+            contact details like email and phone number. Finally, in the third step, users enter their username and
+            password. This simple, dynamic Develop created with HTML, CSS, and JavaScript provides a smooth and quick
+            user experience.
+          </span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            As the frontend developer, I Developed a three-step sign-up form that guides users through entering their
+            information in a simple and fast way. Using HTML, CSS, and JavaScript, I created a smooth and dynamic user
+            experience, allowing users to easily enter their information and move to the next step at each stage. My
+            goal was to Develop an attractive, functional interface that made the registration process easy and
+            efficient
+            for users.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Sign Up Theme 3</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Furniro</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/furniro-theme.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Furniro</h2>
+            <p>
+              The "Furniro" project is an online store built using HTML, CSS, and JavaScript, consisting of 8 different
+              pages. The website provides an easy and engaging shopping experience for users, featuring a simple and
+              practical Develop for displaying products and dynamic interactions.
+            </p>
+            <a href="furniro-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>English</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/furniro-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/furniro-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/furniro-theme-slider1.webp" alt="" loading="lazy">
+            <img src="img/furniro-theme-slider2.webp" alt="" loading="lazy">
+            <img src="img/furniro-theme-slider3.webp" alt="" loading="lazy">
+            <img src="img/furniro-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/furniro-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/furniro-theme-slider1.webp" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>
+            The Furniro project includes eight different pages that make the shopping experience easier for users. The
+            "Single Product" page allows users to view product details, change colors and sizes, and select quantities.
+            In the "Shop" page, users can view all products, select display models, and choose various sorting filters.
+            The "Product Comparison" page allows users to compare two products and add them to the shopping cart.
+          </p>
+          <p>
+            Other pages include the "Home Page" displaying product categories and portfolios, "Content with Us" with
+            contact information and a ticket registration form, "Checkout" for completing the purchase process, "Cart"
+            for managing the shopping cart, and "Blog" for news and educational content.
+          </p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>
+            The Furniro project is an online store Developed with HTML, CSS, and JavaScript. It consists of eight
+            different pages: the "Single Product" page for viewing and selecting product features, the "Shop" page for
+            displaying all products with filtering and sorting capabilities, the "Product Comparison" page for comparing
+            two products, and the "Home Page," "Content with Us," "Checkout," "Cart," and "Blog" pages for providing a
+            complete and smooth shopping experience. These pages allow users to manage their purchase from start to
+            finish.
+          </span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            As the front-end developer for this project, I was responsible for Developing and developing web pages using
+            HTML, CSS, and JavaScript. I implemented dynamic features such as changing product attributes, filtering and
+            sorting products, and managing the shopping cart. I also Developed various pages like product details,
+            comparison, checkout, and contact information to ensure a seamless online shopping experience. All pages
+            were Developed to be responsive, ensuring proper display on different devices.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Sign Up Theme 4</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Morent</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/morent-theme.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Morent</h2>
+            <p>
+              This project is about a car rental website that allows users to rent various cars for a specific duration
+              and complete the rental process online.
+            </p>
+            <a href="morent-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>English</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/morent-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/morent-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/morent-theme-slider1.webp" alt="" loading="lazy">
+            <img src="img/morent-theme-slider2.webp" alt="" loading="lazy">
+            <img src="img/morent-theme-slider3.webp" alt="" loading="lazy">
+            <img src="img/morent-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/morent-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/morent-theme-slider1.webp" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>
+            The "Morent" project is an online car rental platform that allows users to easily rent various cars for a
+            specific period. On the Home Page, there are forms for selecting the pick-up and drop-off locations and
+            dates, along with sections like "Popular Cars" and "Recommendations" to showcase popular cars and special
+            offers. On the category page, users can search cars with a price filter and see the total number of cars
+            available for rent.
+          </p>
+          <p>
+            On the detail page, complete information about each car is displayed, including descriptions, photos, user
+            reviews, and rental prices. On the payment page, the payment process is completed in four simple steps:
+            entering personal information, specifying pick-up and drop-off details, selecting the payment method, and
+            accepting the terms and conditions. Additionally, the Admin Dashboard page is Developed for managing and
+            monitoring rental statuses and vehicles.
+          </p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>
+            Yes, I remember you mentioned that your project is about an online car rental website named "Morent." The
+            site includes several pages: the Home Page with banners and pick-up/drop-off forms, showcasing popular cars
+            and special offers. The category page for searching and filtering cars along with the display of the total
+            available cars. The detail page contains car information, photos, reviews, and rental prices. Additionally,
+            the payment page that manages the payment process in four steps, including personal information,
+            pick-up/drop-off details, payment method, and accepting terms. Finally, the Admin Dashboard page is
+            Developed
+            to manage rental and car information.
+          </span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            In this project, as the front-end developer, I was responsible for Developing and implementing the user
+            interface of the website. My focus was on creating responsive and user-friendly pages so users could easily
+            search for and rent the cars they wanted. To achieve this, I used HTML, CSS, and JavaScript to implement
+            forms, filters, buttons, and various interactions. I also Developed different parts of the site, such as the
+            home page, search pages, and payment pages, in a way that provides a smooth and simple user experience.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Furniro</h3>
+              </div>
+            </button>
+          </div>
+          <div>
+            <button class="next-project">
+              <div>
+                <p>Next Project</p>
+                <h3>Nexcent</h3>
+              </div>
+              <i class="fal fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="w-100 popup-parent" style="display: none;">
+      <div class="popup r-projects-popup">
+        <button class="close-popup">x</button>
+        <div class="popup-title-img">
+          <img src="img/nexcent-theme.webp" alt="" class="popup-title-img__img" loading="lazy">
+        </div>
+        <div class="r-projects-pop-categray d-flex j-content-space-bet">
+          <div>
+            <h2>Nexcent</h2>
+            <p>
+              This landing page, with its simple and user-friendly Develop, easily guides visitors to Nexcent's services
+              and provides a great user experience.
+            </p>
+            <a href="nexcent-preview-e-ver.html">
+              Live Preview
+              <i class="fal fa-arrow-right"></i>
+            </a>
+          </div>
+          <div class="d-flex j-content-space-bet">
+            <div>
+              <p>Category</p>
+              <p>English</p>
+            </div>
+            <div>
+              <p>Page Type</p>
+              <p>HTML</p>
+            </div>
+            <div>
+              <p>Start Date</p>
+              <p>December 2023</p>
+            </div>
+            <div>
+              <p>developer</p>
+              <p>Abolfazl Abbasi</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-100 r-projects-pop-slider-parent">
+          <div class="d-flex r-projects-pop-slider"
+            style="transition: all 0.8s linear; transform: translate3d(1404px, 0px, 0px);">
+            <img src="img/nexcent-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/nexcent-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/nexcent-theme-slider1.webp" alt="" loading="lazy">
+            <img src="img/nexcent-theme-slider2.webp" alt="" loading="lazy">
+            <img src="img/nexcent-theme-slider3.webp" alt="" loading="lazy">
+            <img src="img/nexcent-theme-slider4.webp" alt="" loading="lazy">
+            <img src="img/nexcent-theme-slider5.webp" alt="" loading="lazy">
+            <img src="img/nexcent-theme-slider1.webp" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="r-projects-pop-slider-buttons d-flex j-content-cen"></div>
+        <div class="r-projects-pop-description d-flex column g-30">
+          <p>Project Description</p>
+          <p>
+            The Nexcent landing page features a header with registration, login, menu buttons, and a logo. Below the
+            header, there is a slider that displays variable content to attract users' attention. The "Our Clients"
+            section, displaying the logos of partner companies, enhances the trust and credibility of the site. Other
+            sections of the page contain explanations about the services and products, helping users familiarize
+            themselves with the business.
+          </p>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Project Summary</span>
+          <span>
+            This project is a landing page Developed using HTML, CSS, and JavaScript. The page includes a header with
+            registration, login, menu buttons, and a logo. Below the header, there is a slider that displays variable
+            content. The "Our Clients" section displays logos of partner companies, and other sections provide
+            explanations about the site's services and products. The Develop of this page is simple and user-friendly.
+          </span>
+        </div>
+        <div class="r-projects-pop-an-description d-flex j-content-space-bet">
+          <span>Our Performance</span>
+          <span>
+            As the front-end developer in this project, I was responsible for Developing and implementing the landing
+            page structure. I used HTML for the structure, CSS for styling, and JavaScript for interactions like the
+            slider and menus. I also made sure that the page was responsive and provided an optimal user experience on
+            different devices. My goal was to Develop a simple, user-friendly, and optimized page.
+          </span>
+        </div>
+        <div class="r-projects-pop-button d-flex j-content-space-bet g-30">
+          <div>
+            <button class="previous-project">
+              <i class="fal fa-arrow-left"></i>
+              <div>
+                <p>Previous Project</p>
+                <h3>Morent</h3>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- end recently projects popup -->
+
+    <!-- start resume -->
+    <div class="w-100 d-flex j-content-cen background-2" id="resume">
+      <div class="resume mx-width w-100 d-flex j-content-space-bet g-30 normal-padding">
+        <div class="resume__work-history">
+          <div class="resume__work-history--title title d-flex a-items-cen top-animationTrue animation">
+            <i class="flaticon-recommendation use_flaticon"></i>
+            <h2>Completed Courses</h2>
+          </div>
+          <div class="resume__work-history--content">
+            <div class="right-animationTrue animation">
+              <p>2023</p>
+              <h2>HTML Course</h2>
+              <a href="https://zicco.ir/" target="_blank">Zicco</a>
+            </div>
+            <div class="right-animationTrue animation">
+              <p>2023</p>
+              <h2>CSS Course</h2>
+              <a href="https://zicco.ir/" target="_blank">Zicco</a>
+            </div>
+            <div class="right-animationTrue animation">
+              <p>2024</p>
+              <h2>JavaScript Course</h2>
+              <a href="https://roocket.ir/" target="_blank">Roocket</a>
+            </div>
+            <div class="right-animationTrue animation">
+              <p>2024</p>
+              <h2>Algorithm Writing Course</h2>
+              <a href="https://www.daneshjooyar.com/" target="_blank">Daneshjooyar</a>
+            </div>
+          </div>
+        </div>
+        <div class="resume__language">
+          <div class="resume__language--title title d-flex a-items-cen top-animationTrue animation">
+            <i class="fa-classic fa-globe use-fontawesome"></i>
+            <h2>My Languages</h2>
+          </div>
+          <div class="resume__education--content">
+            <div class="right-animationTrue animation">
+              <p>Native Language</p>
+              <h2>Farsi</h2>
+              <span>Proficiency: 100%</span>
+            </div>
+            <div class="right-animationTrue animation">
+              <p>Native Language</p>
+              <h2>Azerbaijani Turkish</h2>
+              <span>Proficiency: 100%</span>
+            </div>
+            <div class="right-animationTrue animation">
+              <p>Good Proficiency</p>
+              <h2>Istanbul Turkish</h2>
+              <span>Proficiency: 50%</span>
+            </div>
+            <div class="right-animationTrue animation">
+              <p>Basic Daily Use Proficiency</p>
+              <h2>English</h2>
+              <span>Proficiency: 35%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end resume -->
+
+
+    <!-- start skills -->
+    <div class="w-100 background-1 d-flex j-content-cen" id="skills">
+      <div class="skills mx-width w-100 normal-padding">
+        <div class="skills__title title">
+          <h2 class="top-animationTrue animation">Skills</h2>
+          <p class="top-animationTrue animation">Skills that I am currently learning or have fully mastered.</p>
+        </div>
+        <div class="skills__all-skill d-flex j-content-space-bet">
+          <div class="skills__all-skill--single top-animationTrue animation">
+            <div>
+              <img src="img/html.svg" alt="HTML">
+              <b>100%</b>
+            </div>
+            <span>HTML</span>
+          </div>
+          <div class="skills__all-skill--single top-animationTrue animation">
+            <div>
+              <img src="img/css.svg" alt="CSS">
+              <b>100%</b>
+            </div>
+            <span>CSS</span>
+          </div>
+          <div class="skills__all-skill--single top-animationTrue animation">
+            <div>
+              <img src="img/bootstrap.svg" alt="BootStrap">
+              <b>80%</b>
+            </div>
+            <span>Bootstrap</span>
+          </div>
+          <div class="skills__all-skill--single top-animationTrue animation">
+            <div>
+              <img src="img/php.svg" alt="PHP">
+              <b>30%</b>
+            </div>
+            <span>PHP</span>
+          </div>
+          <div class="skills__all-skill--single top-animationTrue animation">
+            <div>
+              <img src="img/wp.svg" alt="WordPress">
+              <b>35%</b>
+            </div>
+            <span>WordPress</span>
+          </div>
+          <div class="skills__all-skill--single top-animationTrue animation">
+            <div>
+              <img src="img/js.svg" alt="JavaScript">
+              <b>100%</b>
+            </div>
+            <span>JS</span>
+          </div>
+          <div class="skills__all-skill--single top-animationTrue animation">
+            <div>
+              <img src="img/figma.svg" alt="Figma">
+              <b>75%</b>
+            </div>
+            <span>Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end skills -->
+
+    <!-- start cooperate -->
+    <div class="w-100 background-2 d-flex j-content-cen" id="cooperate-us">
+      <div class="cooperate-us mx-width w-100 d-flex g-30 a-items-cen normal-padding">
+        <div class="cooperate-us__cooperate-form left-animationTrue animation">
+          <div class="cooperate-form__title title" style="text-align: unset; margin: unset; margin-bottom: 20px;">
+            <h2>Cooperate With Us</h2>
+            <p>To cooperate with Farsi Theme, please fill out the form below completely and select the topic. We will
+              respond to you as soon as possible.</p>
+          </div>
+          <div class="cooperate-form__cooperate-inputs w-100 d-flex">
+            <div>
+              <input type="text" placeholder="First Name" id="first-name">
+              <span class="cooperate-form__cooperate-inputs--error error" style="display: none;" id="Fname-error">
+                <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                Please enter a valid first name.
+              </span>
+            </div>
+            <div>
+              <input type="text" placeholder="Last Name" id="last-name">
+              <span class="cooperate-form__cooperate-inputs--error error" style="display: none;" id="Lname-error">
+                <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                Please enter a valid last name.
+              </span>
+            </div>
+            <div>
+              <input type="text" placeholder="Email" id="email">
+              <span class="cooperate-form__cooperate-inputs--error error" style="display: none;" id="email-error">
+                <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                Please enter a valid email address.
+              </span>
+            </div>
+            <div>
+              <input type="text" placeholder="Phone Number" id="phone-number">
+              <span class="cooperate-form__cooperate-inputs--error error" style="display: none;" id="number-error">
+                <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                Please enter a valid phone number.
+              </span>
+            </div>
+            <div id="cooperate-form__servise">
+              <p id="show-servise">Service Type</p>
+              <div class="d-flex column not-open-servise" id="cooperate-form__servise--list">
+                <p>Service Type</p>
+                <p class="available-servise">JS Programming</p>
+                <p class="available-servise">HTML and CSS Implementation</p>
+                <p class="available-servise">UI Editing</p>
+              </div>
+              <span class="cooperate-form__cooperate-inputs--error error" style="display: none;" id="servies-error">
+                <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                Please select a service type.
+              </span>
+            </div>
+            <div>
+              <textarea placeholder="Message" id="txt"></textarea>
+              <span class="cooperate-form__cooperate-inputs--error error" style="display: none;" id="txt-error">
+                <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                Your message is less than 80 characters.
+              </span>
+            </div>
+            <button id="submit-data">Send Message</button>
+          </div>
+        </div>
+        <div class="cooperate-us__cooperate-call-us">
+          <div class="right-animationTrue animation">
+            <div>
+              <i class="flaticon-phone-call"></i>
+            </div>
+            <div>
+              <p>Phone Number</p>
+              <a href="tel:+989017744585">+98 901 774 4585</a>
+            </div>
+          </div>
+          <div class="right-animationTrue animation">
+            <div>
+              <i class="flaticon-mail-inbox-app"></i>
+            </div>
+            <div>
+              <p>Email</p>
+              <a href="mailto:im.abolfazl.abbasi.front@gmail.com">im.abolfazl.abbasi.front@gmail.com</a>
+            </div>
+          </div>
+          <div class="right-animationTrue animation">
+            <div>
+              <i class="flaticon-location"></i>
+            </div>
+            <div>
+              <p>Address</p>
+              <a href="https://maps.app.goo.gl/aU1kpbGvxV7hgkrW8">Zanjan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end cooperate -->
+
+
+    <!-- start succuss send animation -->
+    <div class="w-100 normal-padding succuss-parent a-items-cen j-content-cen" style="display: none;"
+      id="succuss-parent">
+      <div class="succuss mx-width box-background d-flex a-items-cen j-content-cen column g-30">
+        <img src="" alt="" id="succuss__img">
+        <p id="succuss__text"></p>
+        <button class="w-100" id="succuss__close">تایید</button>
+      </div>
+    </div>
+    <!-- end succuss send animation -->
+
+    <!-- start footer -->
+    <div class="w-100 background-1 d-flex j-content-cen">
+      <footer class="mx-width w-100 d-flex column a-items-cen g-30 normal-padding" style="padding: 50px 15px;">
+        <a href="#" class="logo">
+          <img src="img/logo.svg" alt="" class="w-100">
+        </a>
+        <nav>
+          <ul class="d-flex g-30 w-100">
+            <li>
+              <a href="#servies">Services</a>
+            </li>
+            <li>
+              <a href="#recently-projects">Portfolio</a>
+            </li>
+            <li>
+              <a href="#resume">Resume</a>
+            </li>
+            <li>
+              <a href="#skills">Skills</a>
+            </li>
+            <li>
+              <a href="#cooperate-us">Contact Us</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="copy-right">
+          <p>&copy; All rights reserved to <a href="#">Farsi Theme</a> website.</p>
+        </div>
+      </footer>
+    </div>
+    <!-- end footer -->
+
+
+  </div>
+  <script src="js/loading.js"></script>
+  <script src="js/script.js" type="module"></script>
+  <script src="js/back-arrow.js"></script>
+  <script src="js/header.js"></script>
+</body>
+
+</html>

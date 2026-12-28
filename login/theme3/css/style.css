@@ -1,0 +1,112 @@
+/* reset css */
+@import url(reset.css);
+/* reset css */
+
+/* font */
+* {
+    font-family: arial;
+}
+
+/* font */
+
+/* background */
+html {
+    min-height: 100%;
+    display: flex;
+}
+
+body {
+    background-image: url(../img/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    background-position: 0;
+    min-height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 11px 15px;
+    box-sizing: border-box;
+}
+
+/* background */
+
+/* max width */
+.mx-width {
+    max-width: 400px;
+}
+
+/* max width */
+
+/* start login */
+.login {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    box-sizing: border-box;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.login__close {
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    margin-bottom: 20px;
+}
+
+.login__title {
+    width: 100%;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.login__profile {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.login__w-google {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.login__w-google a {
+    width: 100%;
+    height: 50px;
+    border: 1px solid #333333;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #333333;
+    font-size: 20px;
+}
+
+.login__sign-up {
+    text-align: center;
+    width: 100%;
+    position: relative;
+    padding: 40px 0;
+    box-sizing: border-box;
+    font-weight: 600;
+}
+
+.login__sign-up::after {
+    content: '';
+    border-bottom: 2px solid #D8D8D8;
+    position: absolute;
+    top: 0;
+    left: -13px;
+    width: 109%;
+}
+
+.login__sign-up p a {
+    text-decoration: underline;
+}
+
+/* end login */

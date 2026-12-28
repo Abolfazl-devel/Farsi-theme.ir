@@ -1,0 +1,609 @@
+// clients 
+var clientsSliderParent = document.getElementById('clients__slider__parent');
+var clientsSlider = document.getElementById('clients__slider');
+var clientsSliderR = document.querySelectorAll('.right-arrow');
+var clientsSliderL = document.querySelectorAll('.left-arrow');
+var clientsSliderStartX = 0;
+var closestPositionClientsSlider = 0;
+var positionOfFirstClientsSlider = 0;
+var positionOfSecondClientsSlider = 329;
+var positionOfThirdClientsSlider = 658;
+var positionOfFourthClientsSlider = 988;
+var positionOfFifthClientsSlider = 1317;
+var positionOfSixthClientsSlider = 1647;
+var positionOfStartClientsSlider = 0;
+var positionEndClientsSlider = 1977;
+var closestPositionSlider2 = '';
+var clientsSliderMouse = 0;
+var clientsSliderMaxSpeed = 10;
+var clientsSliderSpeed = 0.8;
+var translateXClientsSlider = 0;
+var translateXEndTrans = 0;
+var mouseMoveX = 0;
+var checkMouseMove = false;
+var transitionNone = false;
+var clientsSliderButton = document.querySelectorAll('.clients-slider-button');
+var clientsSliderItem = document.querySelectorAll('.clients__slider--single');
+
+clientsSliderParent.addEventListener('mousedown', function () {
+    clientsSlider.style.cursor = 'grabbing';
+});
+
+clientsSlider.addEventListener('mousedown', function (e) {
+    dragStart = true;
+    clientsSliderStartX = e.pageX;
+    clientsSlider.style.transition = 'none';
+});
+
+function stopDrag() {
+    clientsSlider.style.cursor = 'grab';
+    dragStart = false;
+};
+
+function unActiveButton() {
+    clientsSliderButton.forEach(function (unactive) {
+        unactive.classList.remove('active-clients');
+        unactive.classList.add('not-active-clients');
+    });
+};
+
+function unActiveArrow(arrow) {
+    arrow.forEach(function (LR) {
+        LR.classList.remove('left-arrow-active');
+        LR.classList.remove('right-arrow-active');
+    });
+};
+var checkSliderButton = false;
+function createClientsSliderButton() {
+    if (deviceSizing < 664) {
+        for (var i = 3; i < 6; i++) {
+            clientsSliderButton[i].style.display = 'block';
+        };
+        checkSliderButton = true;
+    };
+};
+
+function removeClientsSliderButton() {
+    if (deviceSizing >= 664) {
+        for (var i = 5; i >= 3; i--) {
+            clientsSliderButton[i].style.display = 'none';
+        };
+        checkSliderButton = false;
+    };
+};
+
+function activeArrow1() {
+    clientsSliderButton[0].classList.add('active-clients');
+    clientsSliderR[0].classList.add('right-arrow-active');
+    clientsSliderR[6].classList.add('right-arrow-active');
+    clientsSliderL[0].classList.add('left-arrow-active');
+    clientsSliderL[6].classList.add('left-arrow-active');
+    if (!deviceSizing < 664) {
+        clientsSliderR[1].classList.add('right-arrow-active');
+        clientsSliderR[7].classList.add('right-arrow-active');
+        clientsSliderL[1].classList.add('left-arrow-active');
+        clientsSliderL[7].classList.add('left-arrow-active');
+    };
+};
+
+function activeArrow2() {
+    clientsSliderR[1].classList.add('right-arrow-active');
+    clientsSliderL[1].classList.add('left-arrow-active');
+    if (deviceSizing < 664) {
+        clientsSliderButton[1].classList.add('active-clients');
+    } else {
+        clientsSliderButton[0].classList.add('active-clients');
+        clientsSliderR[2].classList.add('right-arrow-active');
+        clientsSliderL[2].classList.add('left-arrow-active');
+    };
+};
+
+function activeArrow3() {
+    clientsSliderR[2].classList.add('right-arrow-active');
+    clientsSliderL[2].classList.add('left-arrow-active');
+    if (deviceSizing < 664) {
+        clientsSliderButton[2].classList.add('active-clients');
+    } else {
+        clientsSliderButton[1].classList.add('active-clients');
+        clientsSliderR[3].classList.add('right-arrow-active');
+        clientsSliderL[3].classList.add('left-arrow-active');
+    };
+};
+
+function activeArrow4() {
+    clientsSliderR[3].classList.add('right-arrow-active');
+    clientsSliderL[3].classList.add('left-arrow-active');
+    if (deviceSizing < 664) {
+        clientsSliderButton[3].classList.add('active-clients');
+    } else {
+        clientsSliderButton[1].classList.add('active-clients');
+        clientsSliderR[4].classList.add('right-arrow-active');
+        clientsSliderL[4].classList.add('left-arrow-active');
+    };
+};
+
+function activeArrow5() {
+    clientsSliderR[4].classList.add('right-arrow-active');
+    clientsSliderL[4].classList.add('left-arrow-active');
+    if (deviceSizing < 664) {
+        clientsSliderButton[4].classList.add('active-clients');
+    } else {
+        clientsSliderButton[2].classList.add('active-clients');
+        clientsSliderR[5].classList.add('right-arrow-active');
+        clientsSliderL[5].classList.add('left-arrow-active');
+    };
+};
+
+function activeArrow6() {
+    clientsSliderR[5].classList.add('right-arrow-active');
+    clientsSliderL[5].classList.add('left-arrow-active');
+    if (deviceSizing < 664) {
+        clientsSliderButton[5].classList.add('active-clients');
+    } else {
+        clientsSliderButton[2].classList.add('active-clients');
+        clientsSliderR[6].classList.add('right-arrow-active');
+        clientsSliderL[6].classList.add('left-arrow-active');
+    };
+};
+
+function mediaClientsSlider() {
+    if (!checkSliderButton) {
+        createClientsSliderButton();
+    } else {
+        removeClientsSliderButton();
+    };
+
+    if (deviceSizing < 664) {
+        clientsSliderItem.forEach(function (item) {
+            item.style.width = `calc(${deviceSizing}px - 30px)`;
+            clientsSliderItemSize = deviceSizing - 30;
+            positionOfSecondClientsSlider = deviceSizing;
+            positionOfThirdClientsSlider = positionOfSecondClientsSlider + deviceSizing;
+            positionOfFourthClientsSlider = positionOfThirdClientsSlider + deviceSizing;
+            positionOfFifthClientsSlider = positionOfFourthClientsSlider + deviceSizing;
+            positionOfSixthClientsSlider = positionOfFifthClientsSlider + deviceSizing;
+            positionEndClientsSlider = positionOfSixthClientsSlider + deviceSizing;
+        });
+    } else {
+        clientsSliderItem.forEach(function (item) {
+            item.removeAttribute('style');
+            positionOfSecondClientsSlider = 329;
+            positionOfThirdClientsSlider = 658;
+            positionOfFourthClientsSlider = 988;
+            positionOfFifthClientsSlider = 1317;
+            positionOfSixthClientsSlider = 1647;
+            positionEndClientsSlider = 1977;
+        });
+    };
+
+};
+
+mediaClientsSlider();
+window.addEventListener('resize', function () {
+    deviceSizing = window.innerWidth;
+    mediaClientsSlider();
+    function rightPosition() {
+        unActiveButton();
+        unActiveArrow(clientsSliderR);
+        unActiveArrow(clientsSliderL);
+        if (checkPositionsClient[0]) {
+            clientsSlider.style.transform = `translateX(${positionOfFirstClientsSlider}px)`;
+            activeArrow1();
+        } else if (checkPositionsClient[1]) {
+            clientsSlider.style.transform = `translateX(${positionOfSecondClientsSlider}px)`;
+            activeArrow2();
+        } else if (checkPositionsClient[2]) {
+            clientsSlider.style.transform = `translateX(${positionOfThirdClientsSlider}px)`;
+            activeArrow3();
+        } else if (checkPositionsClient[3]) {
+            clientsSlider.style.transform = `translateX(${positionOfFourthClientsSlider}px)`;
+            activeArrow4();
+        } else if (checkPositionsClient[4]) {
+            clientsSlider.style.transform = `translateX(${positionOfFifthClientsSlider}px)`;
+            activeArrow5();
+        } else if (checkPositionsClient[5]) {
+            clientsSlider.style.transform = `translateX(${positionOfSixthClientsSlider}px)`;
+            activeArrow6();
+        } else if (checkPositionsClient[6]) {
+            clientsSlider.style.transform = `translateX(${positionEndClientsSlider}px)`;
+            activeArrow1();
+        };
+    };
+    rightPosition();
+});
+
+function cheangX(position) {
+    clientsSlider.style.transition = 'all 0.8s linear';
+    translateXClientsSlider = position;
+    clientsSlider.style.transform = `translateX(${translateXClientsSlider}px)`;
+};
+
+var checkPositionsClient = [true, false, false, false, false, false, false];
+
+
+function backPosition2ClientsSlider() {
+    translateXClientsSlider = positionOfSecondClientsSlider;
+    closestPositionClientsSlider = '';
+    unActiveButton();
+    unActiveArrow(clientsSliderR);
+    unActiveArrow(clientsSliderL);
+    activeArrow2();
+    checkPositionsClient = [false, true, false, false, false, false, false];
+};
+
+function backPosition3ClientsSlider() {
+    translateXClientsSlider = positionOfThirdClientsSlider;
+    closestPositionClientsSlider = '';
+    activeArrow3();
+    checkPositionsClient = [false, false, true, false, false, false, false];
+};
+
+function backPosition4ClientsSlider() {
+    translateXClientsSlider = positionOfFourthClientsSlider;
+    closestPositionClientsSlider = '';
+    activeArrow4();
+    checkPositionsClient = [false, false, false, true, false, false, false];
+};
+
+function backPosition5ClientsSlider() {
+    translateXClientsSlider = positionOfFifthClientsSlider;
+    closestPositionClientsSlider = '';
+    activeArrow5();
+    checkPositionsClient = [false, false, false, false, true, false, false];
+};
+
+function backPosition6ClientsSlider() {
+    translateXClientsSlider = positionOfSixthClientsSlider;
+    closestPositionClientsSlider = '';
+    clientsSliderR[5].classList.add('right-arrow-active');
+    activeArrow6();
+    checkPositionsClient = [false, false, false, false, false, true, false];
+};
+
+
+function activeButtton1() {
+    clientsSliderR[4].classList.add('right-arrow-active');
+    clientsSliderL[4].classList.add('left-arrow-active');
+    if (checkLastPositionClientsSlider) {
+        clientsSlider.style.transition = 'all 0.8s linear';
+        translateXClientsSlider = positionEndClientsSlider;
+        clientsSlider.style.transform = `translateX(${translateXClientsSlider}px)`;
+        clientsSlider.addEventListener('transitionend', function () {
+            clientsSlider.style.transition = 'none';
+            translateXClientsSlider = positionOfFirstClientsSlider;
+            clientsSlider.style.transform = `translateX(${translateXClientsSlider}px)`;
+        }, { once: true });
+        checkPositionsClient = [false, false, false, false, false, false, true];
+    } else {
+        clientsSlider.style.transition = 'all 0.8s linear';
+        translateXClientsSlider = positionOfFirstClientsSlider;
+        clientsSlider.style.transform = `translateX(${translateXClientsSlider}px)`;
+    };
+    checkLastPositionClientsSlider = false;
+    checkFirstPositionClientsSlider = true;
+    closestPositionClientsSlider = 0;
+    translateXEndTrans = 0;
+    checkPositionsClient = [true, false, false, false, false, false, false];
+    activeArrow1();
+};
+
+function activeButton3() {
+    cheangX(positionOfThirdClientsSlider);
+    checkFirstPositionClientsSlider = false;
+    closestPositionClientsSlider = 2;
+    translateXEndTrans = positionOfThirdClientsSlider;
+    checkPositionsClient = [false, false, true, false, false, false, false];
+    activeArrow3();
+};
+
+function activeButton5_6(position) {
+    if (checkFirstPositionClientsSlider) {
+        clientsSlider.style.transition = 'none';
+        translateXClientsSlider = positionEndClientsSlider;
+        clientsSlider.style.transform = `translateX(${translateXClientsSlider}px)`;
+        if (clientsSlider.style.transform == `translateX(${positionEndClientsSlider}px)`) {
+            translateXChacngeCheck = true;
+        };
+        if (translateXChacngeCheck) {
+            setTimeout(() => {
+                cheangX(position);
+            }, 100);
+        };
+    } else {
+        cheangX(position);
+    };
+    checkLastPositionClientsSlider = true;
+    checkFirstPositionClientsSlider = false;
+    translateXChacngeCheck = false;
+    translateXEndTrans = position;
+    if (position == positionOfFifthClientsSlider) {
+        closestPositionClientsSlider = 4;
+        checkPositionsClient = [false, false, false, false, true, false, false];
+        activeArrow5();
+    } else {
+        closestPositionClientsSlider = 5;
+        checkPositionsClient = [false, false, false, false, false, true, false];
+        activeArrow6();
+    };
+};
+
+function rightPostionOfClientsSlider() {
+    var positions = [positionOfFirstClientsSlider, positionOfSecondClientsSlider, positionOfThirdClientsSlider, positionOfFourthClientsSlider, positionOfFifthClientsSlider, positionOfSixthClientsSlider];
+
+    if (closestPositionClientsSlider === '') {
+        closestPositionClientsSlider = positions.indexOf(translateXEndTrans);
+    };
+
+    if (checkMouseMove == true) {
+        switch (closestPositionClientsSlider) {
+            case 0:
+                backPosition2ClientsSlider();
+                break;
+            case 1:
+                unActiveButton();
+                unActiveArrow(clientsSliderR);
+                unActiveArrow(clientsSliderL);
+                if (translateXEndTrans < mouseMoveX) {
+                    backPosition3ClientsSlider();
+                } else {
+                    translateXClientsSlider = positionOfFirstClientsSlider;
+                    closestPositionClientsSlider = '';
+                    activeArrow1();
+                    checkPositionsClient = [true, false, false, false, false, false, false];
+                };
+                break;
+            case 2:
+                unActiveButton();
+                unActiveArrow(clientsSliderR);
+                unActiveArrow(clientsSliderL);
+                if (translateXEndTrans < mouseMoveX) {
+                    backPosition4ClientsSlider();
+                } else {
+                    backPosition2ClientsSlider();
+                };
+                break;
+            case 3:
+                unActiveButton();
+                unActiveArrow(clientsSliderR);
+                unActiveArrow(clientsSliderL);
+                if (translateXEndTrans < mouseMoveX) {
+                    backPosition5ClientsSlider();
+                } else {
+                    backPosition3ClientsSlider();
+                };
+                break;
+            case 4:
+                unActiveButton();
+                unActiveArrow(clientsSliderR);
+                unActiveArrow(clientsSliderL);
+                if (translateXEndTrans < mouseMoveX) {
+                    backPosition6ClientsSlider();
+                } else {
+                    backPosition4ClientsSlider();
+                };
+                break;
+            case 5:
+                unActiveButton();
+                unActiveArrow(clientsSliderR);
+                unActiveArrow(clientsSliderL);
+                if (translateXEndTrans < mouseMoveX) {
+                    translateXClientsSlider = positionEndClientsSlider;
+                    closestPositionClientsSlider = 6;
+                    activeArrow1();
+                    checkPositionsClient = [false, false, false, false, false, false, true];
+                } else {
+                    backPosition5ClientsSlider();
+                };
+                break;
+            case 6:
+                unActiveButton();
+                unActiveArrow(clientsSliderR);
+                unActiveArrow(clientsSliderL);
+                backPosition6ClientsSlider();
+                break;
+        };
+        checkMouseMove = false;
+    };
+
+    if (closestPositionClientsSlider === '') {
+        clientsSlider.addEventListener('transitionend', function () {
+            var transformValue = window.getComputedStyle(clientsSlider).transform;
+            if (transformValue !== 'none') {
+                var regex3d = /matrix3d\(([^)]+)\)/;
+                var match3d = transformValue.match(regex3d);
+                if (match3d) {
+                    var matrix3d = match3d[1].split(',').map(parseFloat);
+                    translateXEndTrans = matrix3d[12];
+                } else {
+                    var regex2d = /matrix\(([^)]+)\)/;
+                    var match2d = transformValue.match(regex2d);
+
+                    if (match2d) {
+                        var matrix2d = match2d[1].split(',').map(parseFloat);
+                        translateXEndTrans = matrix2d[4];
+                    };
+                };
+            };
+        }, { once: true });
+    };
+
+    clientsSlider.style.transform = `translateX(${translateXClientsSlider}px)`;
+    clientsSlider.style.transition = 'transform 0.3s ease-out';
+};
+
+
+clientsSlider.addEventListener('mousemove', function (e) {
+    if (dragStart) {
+        clientsSliderMouse = e.pageX;
+        var deltaX = clientsSliderMouse - clientsSliderStartX;
+        deltaX = Math.max(Math.min(deltaX, clientsSliderMaxSpeed), -clientsSliderMaxSpeed);
+        translateXClientsSlider += deltaX * clientsSliderSpeed;
+        if (translateXClientsSlider <= positionOfStartClientsSlider) {
+            translateXClientsSlider = positionEndClientsSlider;
+            closestPositionClientsSlider = 6;
+        } else if (translateXClientsSlider >= positionEndClientsSlider) {
+            translateXClientsSlider = positionOfStartClientsSlider;
+            closestPositionClientsSlider = 0;
+        };
+        clientsSlider.style.transition = 'none';
+        clientsSlider.style.transform = `translateX(${translateXClientsSlider}px)`;
+        clientsSliderStartX = e.pageX;
+        mouseMoveX = 0;
+        var transformValue = window.getComputedStyle(clientsSlider).transform;
+        if (transformValue !== 'none') {
+            var regex3d = /matrix3d\(([^)]+)\)/;
+            var match3d = transformValue.match(regex3d);
+
+            if (match3d) {
+                var matrix3d = match3d[1].split(',').map(parseFloat);
+                mouseMoveX = matrix3d[12];
+            } else {
+                var regex2d = /matrix\(([^)]+)\)/;
+                var match2d = transformValue.match(regex2d);
+
+                if (match2d) {
+                    var matrix2d = match2d[1].split(',').map(parseFloat);
+                    mouseMoveX = matrix2d[4];
+                };
+            };
+        };
+        if (mouseMoveX >= positionOfFirstClientsSlider && mouseMoveX < (positionOfSecondClientsSlider - clientsSliderItemSize)) {
+            closestPositionClientsSlider = 0;
+        } else if (mouseMoveX >= positionOfSecondClientsSlider && mouseMoveX < (positionOfThirdClientsSlider - clientsSliderItemSize)) {
+            closestPositionClientsSlider = 1;
+        } else if (mouseMoveX >= positionOfThirdClientsSlider && mouseMoveX < (positionOfFourthClientsSlider - clientsSliderItemSize)) {
+            closestPositionClientsSlider = 2;
+        } else if (mouseMoveX >= positionOfFourthClientsSlider && mouseMoveX < (positionOfFifthClientsSlider - clientsSliderItemSize)) {
+            closestPositionClientsSlider = 3;
+        } else if (mouseMoveX >= positionOfFifthClientsSlider && mouseMoveX < (positionOfSixthClientsSlider - clientsSliderItemSize)) {
+            closestPositionClientsSlider = 4;
+        } else if (mouseMoveX >= positionOfSixthClientsSlider && mouseMoveX < (positionEndClientsSlider - clientsSliderItemSize)) {
+            closestPositionClientsSlider = 5;
+        };
+        checkMouseMove = true;
+    };
+});
+
+clientsSlider.addEventListener('touchmove', function () {
+    clientsSliderMouse = e.pageX;
+    var deltaX = clientsSliderMouse - clientsSliderStartX;
+    deltaX = Math.max(Math.min(deltaX, clientsSliderMaxSpeed), -clientsSliderMaxSpeed);
+    translateXClientsSlider += deltaX * clientsSliderSpeed;
+    if (translateXClientsSlider <= positionOfStartClientsSlider) {
+        translateXClientsSlider = positionEndClientsSlider;
+        closestPositionClientsSlider = 6;
+    } else if (translateXClientsSlider >= positionEndClientsSlider) {
+        translateXClientsSlider = positionOfStartClientsSlider;
+        closestPositionClientsSlider = 0;
+    };
+    clientsSlider.style.transition = 'none';
+    clientsSlider.style.transform = `translateX(${translateXClientsSlider}px)`;
+    clientsSliderStartX = e.pageX;
+    mouseMoveX = 0;
+    var transformValue = window.getComputedStyle(clientsSlider).transform;
+    if (transformValue !== 'none') {
+        var regex3d = /matrix3d\(([^)]+)\)/;
+        var match3d = transformValue.match(regex3d);
+
+        if (match3d) {
+            var matrix3d = match3d[1].split(',').map(parseFloat);
+            mouseMoveX = matrix3d[12];
+        } else {
+            var regex2d = /matrix\(([^)]+)\)/;
+            var match2d = transformValue.match(regex2d);
+
+            if (match2d) {
+                var matrix2d = match2d[1].split(',').map(parseFloat);
+                mouseMoveX = matrix2d[4];
+            };
+        };
+    };
+    if (mouseMoveX >= positionOfFirstClientsSlider && mouseMoveX < (positionOfSecondClientsSlider - clientsSliderItemSize)) {
+        closestPositionClientsSlider = 0;
+    } else if (mouseMoveX >= positionOfSecondClientsSlider && mouseMoveX < (positionOfThirdClientsSlider - clientsSliderItemSize)) {
+        closestPositionClientsSlider = 1;
+    } else if (mouseMoveX >= positionOfThirdClientsSlider && mouseMoveX < (positionOfFourthClientsSlider - clientsSliderItemSize)) {
+        closestPositionClientsSlider = 2;
+    } else if (mouseMoveX >= positionOfFourthClientsSlider && mouseMoveX < (positionOfFifthClientsSlider - clientsSliderItemSize)) {
+        closestPositionClientsSlider = 3;
+    } else if (mouseMoveX >= positionOfFifthClientsSlider && mouseMoveX < (positionOfSixthClientsSlider - clientsSliderItemSize)) {
+        closestPositionClientsSlider = 4;
+    } else if (mouseMoveX >= positionOfSixthClientsSlider && mouseMoveX < (positionEndClientsSlider - clientsSliderItemSize)) {
+        closestPositionClientsSlider = 5;
+    };
+    checkMouseMove = true;
+});
+
+clientsSlider.addEventListener('touchend', function () {
+    rightPostionOfClientsSlider();
+    clientsSliderStartX = e.pageX;
+    stopDrag();
+});
+
+clientsSlider.addEventListener('mouseup', function (e) {
+    rightPostionOfClientsSlider();
+    clientsSliderStartX = e.pageX;
+    stopDrag();
+});
+clientsSlider.addEventListener('mouseleave', function (e) {
+    if (dragStart == true) {
+        rightPostionOfClientsSlider();
+        dragStart = false;
+    };
+    clientsSliderStartX = e.pageX;
+    stopDrag();
+});
+
+var checkLastPositionClientsSlider = false;
+var checkFirstPositionClientsSlider = true;
+var translateXChacngeCheck = false;
+clientsSliderButton.forEach(function (span, index) {
+    span.onclick = function () {
+        unActiveButton();
+        unActiveArrow(clientsSliderR);
+        unActiveArrow(clientsSliderL);
+        span.classList.add('active-clients');
+        if (deviceSizing < 664) {
+            switch (index) {
+                case 0:
+                    activeButtton1();
+                    break;
+                case 1:
+                    cheangX(positionOfSecondClientsSlider);
+                    activeArrow2();
+                    closestPositionClientsSlider = 1;
+                    checkPositionsClient = [false, true, false, false, false, false, false];
+                    break;
+                case 2:
+                    activeButton3();
+                    break;
+                case 3:
+                    cheangX(positionOfFourthClientsSlider);
+                    activeArrow4();
+                    closestPositionClientsSlider = 3;
+                    checkPositionsClient = [false, false, false, true, false, false, false];
+                    break;
+                case 4:
+                    activeButton5_6(positionOfFifthClientsSlider);
+                    break;
+                case 5:
+                    activeButton5_6(positionOfSixthClientsSlider);
+                    break;
+            };
+        } else {
+            switch (index) {
+                case 0:
+                    activeButtton1();
+                    break;
+                case 1:
+                    activeButton3();
+                    break;
+                case 2:
+                    activeButton5_6(positionOfFifthClientsSlider);
+                    break;
+            };
+        }
+        clientsSlider.style.cursor = 'grab';
+    };
+});
+//clients

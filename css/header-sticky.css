@@ -1,0 +1,159 @@
+/* start header sticky */
+.header-sticky {
+    z-index: 3;
+    background-color: #050709;
+    position: fixed;
+    top: -100px;
+    transition: 0.3s;
+    box-shadow: 0 0 30px rgba(135, 80, 247, 0.2);
+}
+
+.sticky-header--close {
+    top: -100px;
+    animation: bounceInUp 1s;
+    animation-duration: 1s;
+    animation-fill-mode: none;
+    animation-duration: 1s;
+    animation-fill-mode: forwards;
+}
+
+.sticky-header--open {
+    top: 0;
+    animation: bounceInDown 1s;
+    animation-duration: 1s;
+    animation-fill-mode: none;
+    animation-duration: 1s;
+    animation-fill-mode: both;
+}
+
+/* header sticky animation */
+@-webkit-keyframes bounceInDown {
+    0% {
+        opacity: 0;
+        -webkit-transform: translateY(-2000px);
+    }
+
+    60% {
+        opacity: 1;
+        -webkit-transform: translateY(0px);
+    }
+
+    80% {
+        -webkit-transform: translateY(-10px);
+    }
+
+    100% {
+        -webkit-transform: translateY(0);
+    }
+}
+
+@keyframes bounceInDown {
+    0% {
+        opacity: 0;
+        -webkit-transform: translateY(-2000px);
+        transform: translateY(-2000px);
+    }
+
+    60% {
+        opacity: 1;
+        -webkit-transform: translateY(0px);
+        transform: translateY(0px);
+    }
+
+    80% {
+        -webkit-transform: translateY(-10px);
+        transform: translateY(-10px);
+    }
+
+    100% {
+        -webkit-transform: translateY(0);
+        transform: translateY(0);
+    }
+}
+
+@-webkit-keyframes bounceInUp {
+
+    0%,
+    10%,
+    35%,
+    50%,
+    to {
+        -webkit-animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+        animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+    }
+
+    10% {
+        -webkit-transform: translate3d(0, 0px, 0);
+        transform: translate3d(0, 0px, 0);
+    }
+
+    35% {
+        -webkit-transform: translate3d(0, -10px, 0);
+        transform: translate3d(0, -10px, 0);
+    }
+
+    50% {
+        -webkit-transform: translate3d(0, 2px, 0);
+        transform: translate3d(0, 2px, 0);
+    }
+
+    80% {
+        -webkit-transform: translate3d(0, -90px, 0);
+        transform: translate3d(0, -90px, 0);
+    }
+
+    to {
+        -webkit-transform: translate3d(0, -3000px, 0);
+        transform: translate3d(0, -3000px, 0);
+    }
+}
+
+@keyframes bounceInUp {
+
+    0%,
+    10%,
+    35%,
+    50%,
+    to {
+        -webkit-animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+        animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+    }
+
+    10% {
+        -webkit-transform: translate3d(0, 0px, 0);
+        transform: translate3d(0, 0px, 0);
+    }
+
+    35% {
+        -webkit-transform: translate3d(0, -10px, 0);
+        transform: translate3d(0, -10px, 0);
+    }
+
+    50% {
+        -webkit-transform: translate3d(0, 2px, 0);
+        transform: translate3d(0, 2px, 0);
+    }
+
+    80% {
+        -webkit-transform: translate3d(0, -90px, 0);
+        transform: translate3d(0, -90px, 0);
+    }
+
+    to {
+        -webkit-transform: translate3d(0, -3000px, 0);
+        transform: translate3d(0, -3000px, 0);
+    }
+}
+
+@keyframes open-div {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* header sticky animation */
+/* end header sticky */

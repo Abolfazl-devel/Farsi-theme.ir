@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa" class="color-white  background-1">
+
+<head>
+  <title>ورود ادمین</title>
+  <link rel="stylesheet" type="text/css" href="css/main.css" rel="preload">
+  <link rel="stylesheet" type="text/css" href="css/login.css">
+  <link rel="stylesheet" type="text/css" href="css/fetch-resualt.css">
+  <link rel="icon" type="image/svg-icon" href="img/tab-logo.svg">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+</head>
+
+<body>
+  <div class="continer">
+    <div class="w-100 d-flex j-content-cen">
+      <div class="recent-login-login mx-width d-flex">
+
+        <!-- start recet login -->
+        <div class="recent-login">
+          <div class="recent-login__logo">
+            <a href="index.html">
+              <img src="img/logo.svg" alt="logo">
+            </a>
+          </div>
+          <div class="recent-login__text">
+            <h6>ادمین های فارسی تم</h6>
+            <p>تصاویر ادمین های فارسی تم</p>
+          </div>
+          <div class="recent-login__account d-flex">
+            <div class="recent-login__account--active">
+              <a href="mailto:im.abolfazl.abbasi.front@gmail.com">
+                <img src="img/close.svg" alt="گزارش ادمین" title="گزارش ادمین">
+              </a>
+              <div>
+                <img src="img/user.svg">
+              </div>
+              <div>
+                <p>ادمین اصلی</p>
+              </div>
+            </div>
+            <a class="recent-login__account--add" href="mailto:im.abolfazl.abbasi.front@gmail.com">
+              <div class="d-flex j-content-cen a-items-cen">
+                <img src="img/add.svg">
+              </div>
+              <div>
+                <p>همکاری با ما</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <!-- end recent login -->
+
+        <!-- start login -->
+        <div class="login">
+          <form class="login__form" method="post">
+            <div class="login__form--email d-flex">
+              <label>نام کاربری شما</label>
+              <input type="text" id="user-name" name="username">
+            </div>
+            <div class="login__form--password d-flex">
+              <label class="d-flex j-content-space-bet a-items-cen">
+                <span>رمز عبور شما</span>
+                <div class="d-flex a-items-cen" id="hide">
+                  <img src="img/eye.svg" id="hide-eye">
+                  <img src="img/eye2.svg" style="display: none;" id="show-eye">
+                  <span id="hide-txt">پنهان</span>
+                </div>
+              </label>
+              <input type="password" id="password" name="password">
+            </div>
+            <div class="login__form--send">
+              <input type="submit" value="ورود" id="submit">
+            </div>
+            <div class="login__form--f-password">
+              <a href="mailto:im.abolfazl.abbasi.front@gmail.com">رمز خود را فراموش کرده اید؟</a>
+            </div>
+          </form>
+          <div class="login__sign-up">
+            <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="d-flex j-content-cen a-items-cen">همکاری با
+              ما</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end login -->
+
+    <!-- start succuss send animation -->
+    <div class="w-100 normal-padding succuss-parent a-items-cen j-content-cen" style="display: none;"
+      id="succuss-parent">
+      <div class="succuss mx-width box-background d-flex a-items-cen j-content-cen column g-30">
+        <img src="" alt="" id="succuss__img">
+        <p id="succuss__text"></p>
+        <button class="w-100" id="succuss__close">تایید</button>
+      </div>
+    </div>
+    <!-- end succuss send animation -->
+
+    <!-- loading -->
+    <div class="loading-parent w-100" id="loading-parent">
+      <div class="loading">
+        <svg preserveAspectRatio="none" viewBox="0 0 1000 3000">
+          <path d="M0,3005 Q300,2950 500,2950 Q700,2950 1000,3005 V0 H0 Z"></path>
+        </svg>
+        <div class="loading__text d-flex j-content-cen a-items-cen">
+          <span>فارسی تم</span>
+        </div>
+      </div>
+    </div>
+    <!-- loading -->
+
+    <!-- start footer -->
+    <div class="w-100-footer d-flex j-content-cen a-items-cen">
+      <div class="footer mx-width d-flex j-content-space-bet">
+        <div class="footer__links d-flex a-items-cen">
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com">همکاری با ما</a>
+          <a href="#">ورود</a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com">گزارش</a>
+          <a href="index.html">صفحه اصلی</a>
+          <a href="#">وبلاگ</a>
+          <a href="index.html">درباره</a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com">ایمیل به ادمین</a>
+        </div>
+        <button class="footer__language d-flex j-content-cen a-items-cen g-30" id="change-language">
+          <span>فارسی (ایرانی) </span>
+          <div id="language-box" style="display: none;">
+            <p>فارسی (ایرانی) </p>
+            <a href="login-e-ver.html"> English (united States) </a>
+          </div>
+          <i class="footer__language_arrow" id="language-arrow"></i>
+        </button>
+      </div>
+    </div>
+    <!-- end footer -->
+
+  </div>
+  <script src="js/loading.js" defer></script>
+  <script src="js/authentication.js" type="module"></script>
+</body>
+
+</html>

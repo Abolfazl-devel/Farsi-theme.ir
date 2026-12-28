@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="color-white background-1">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>معرفی رامین آقامحمدی</title>
+  <link rel="stylesheet" type="text/css" href="css/main.css">
+  <link rel="stylesheet" type="text/css" href="css/home.css">
+  <link rel="icon" type="image/svg-icon" href="img/tab-logo.svg">
+  <link rel="stylesheet" type="text/css" href="css/header-sticky.css">
+  <link rel="stylesheet" type="text/css" href="css/header.css">
+  <link rel="stylesheet" type="text/css" href="css/footer.css">
+</head>
+
+<body>
+  <div class="continer">
+    <!-- start header sticky -->
+    <div class="header-sticky w-100 d-flex j-content-cen" id="header-sticky">
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen" style="padding: 0 15px;">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="فارسی تم">
+          </a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="color-white">im.abolfazl.abbasi.front@gmail.com</a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li class="page-links not-active-links">
+              <a href="index.html#servies">خدمات</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#recently-projects">نمونه کار</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#resume">رزومه</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#skills">مهارت ها</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#clients">مشتریان</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#cooperate-us">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>fa</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>fa</b>
+              <p>en</p>
+            </div>
+          </div>
+          <a href="tel:+989017744585">تماس با من</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+        </button>
+      </header>
+    </div>
+    <!-- end header sticky -->
+
+    <div class="w-100 d-flex f-dir-col a-items-cen" style="background-color: rgb(20, 12, 28);">
+
+      <!-- start header -->
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="فارسی تم">
+          </a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="color-white">im.abolfazl.abbasi.front@gmail.com</a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li>
+              <a href="index.html#servies">خدمات</a>
+            </li>
+            <li>
+              <a href="index.html#recently-projects">نمونه کار</a>
+            </li>
+            <li>
+              <a href="index.html#resume">رزومه</a>
+            </li>
+            <li>
+              <a href="index.html#skills">مهارت ها</a>
+            </li>
+            <li>
+              <a href="index.html#clients">مشتریان</a>
+            </li>
+            <li>
+              <a href="index.html#cooperate-us">تماس با ما</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>fa</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>fa</b>
+              <p>en</p>
+            </div>
+          </div>
+          <a href="tel:+989017744585">تماس با من</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <!-- end header -->
+
+      <!-- start introduct -->
+      <div class="w-100 d-flex j-content-cen">
+        <div class="introduct w-100 mx-width normal-padding d-flex j-content-space-bet" style="padding-bottom: 150px;">
+          <div class="introduct__introduct-content">
+            <div class="introduct-content__txt">
+              <h2>من رامین آقامحمدی هستم</h2>
+              <p>برنامه نویس</p>
+              <p>من یک برنامه‌نویس فرانت‌اند هستم و در زمینه زبان برنامه‌نویسی جاوا اسکریپت فعالیت می‌کنم.</p>
+            </div>
+            <div class="introduct__img">
+              <img src="https://gerold.ogwordpress.ir/demo/assets/img/hero/me.png" alt="">
+            </div>
+            <div class="introduct-content__button d-flex a-items-cen g-30">
+              <div>
+                <a href="pdf/resume.pdf" class="d-flex a-items-cen" download="resume.pdf">
+                  دریافت رزومه
+                  <i class="use_flaticon flaticon-download"></i>
+                </a>
+              </div>
+              <div class="d-flex">
+                <a href="">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="">
+                  <i class="fa-brands fa-telegram"></i>
+                </a>
+                <a href="">
+                  <i class=" fa-brands fa-instagram"></i>
+                </a>
+                <a href="">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <svg viewBox="0 0 1320 300">
+            <text x="50%" y="50%" text-anchor="middle" class="stroke-animation">HI</text>
+          </svg>
+          <div class="introduct__img">
+            <img src="https://gerold.ogwordpress.ir/demo/assets/img/hero/me.png" alt="">
+          </div>
+        </div>
+      </div>
+      <!-- end introduct-->
+
+      <!-- loading -->
+      <div class="loading-parent w-100" id="loading-parent">
+        <div class="loading">
+          <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+            <path d="M0,1005 Q300,950 500,950 Q700,950 1000,1005 V0H0Z"></path>
+          </svg>
+          <div class="loading__text d-flex j-content-cen a-items-cen">
+            <span>فارسی تم</span>
+          </div>
+        </div>
+      </div>
+      <!-- loading -->
+
+      <!-- start footer -->
+      <div class="w-100 background-1 d-flex j-content-cen">
+        <footer class="mx-width w-100 d-flex column a-items-cen g-30 normal-padding" style="padding: 50px 15px;">
+          <a href="#" class="logo">
+            <img src="img/logo.svg" alt="" class="w-100">
+          </a>
+          <nav class="menu">
+            <ul class="d-flex g-30">
+              <li>
+                <a href="index.html#servies">خدمات</a>
+              </li>
+              <li>
+                <a href="index.html#recently-projects">نمونه کار</a>
+              </li>
+              <li>
+                <a href="index.html#resume">رزومه</a>
+              </li>
+              <li>
+                <a href="index.html#skills">مهارت ها</a>
+              </li>
+              <li>
+                <a href="index.html#clients">مشتریان</a>
+              </li>
+              <li>
+                <a href="index.html#cooperate-us">تماس با ما</a>
+              </li>
+            </ul>
+          </nav>
+          <div class="copy-right">
+            <p>&copy;تمامی حقوق این سایت متعلق به سایت <a href="#">فارسی تم</a> است.</p>
+          </div>
+        </footer>
+      </div>
+      <!-- end footer -->
+
+    </div>
+    <script src="js/loading.js" defer></script>
+    <script src="js/header.js"></script>
+</body>
+
+</html>

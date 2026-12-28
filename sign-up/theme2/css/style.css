@@ -1,0 +1,245 @@
+/* reset css */
+@import url(reset.css);
+/* reset css */
+
+/* font */
+* {
+    font-family: arial;
+}
+
+/* font */
+
+/* start sign up */
+.sign-up {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 30px 15px;
+    box-sizing: border-box;
+}
+
+.sign-up__desgin {
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.sign-up__desgin div {
+    width: 40px;
+    height: 40px;
+    background-color: #C4C4C4;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.sign-up__title-log {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+.sign-up__title-log h6 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.sign-up__title-log a {
+    text-decoration: underline;
+}
+
+.sign-up__step {
+    display: flex;
+    justify-content: space-between;
+    width: 700px;
+    position: relative;
+    margin-bottom: 40px;
+    gap: 15px;
+}
+
+.sign-up__step div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    text-align: center;
+}
+
+.sign-up__step div div:first-child {
+    background-color: #989898;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    border-radius: 50%;
+}
+
+.sign-up__step div:first-child div:first-child {
+    background-color: #333333;
+}
+
+.sign-up__step div div:last-child {
+    color: #989898;
+}
+
+.sign-up__step div:first-child div:last-child {
+    color: #333333;
+}
+
+.sign-up__step::after,
+.sign-up__step::before {
+    content: '';
+    border-bottom: 2px solid #B8B8B8;
+    width: 31%;
+    position: absolute;
+    left: 17%;
+}
+
+.sign-up__step::before {
+    left: 55%;
+}
+
+.sign-up__email {
+    display: flex;
+    flex-direction: column;
+    width: 700px;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.sign-up__email label {
+    color: #666666;
+}
+
+.sign-up__email input[type=text] {
+    width: 100%;
+    height: 55px;
+    border: 2px solid #CACACA;
+    border-radius: 15px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.sign-up__send {
+    width: 700px;
+    margin-bottom: 70px;
+}
+
+.sign-up__send button {
+    width: 100%;
+    height: 50px;
+    background-color: #C3C3C3;
+    border: none;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.sign-up__quick {
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.sign-up__quick>div:first-child {
+    color: #666666;
+    font-size: 17px;
+}
+
+.sign-up__quick::before,
+.sign-up__quick::after {
+    content: '';
+    border-bottom: 3px solid #D8D8D8;
+    width: 46%;
+    position: absolute;
+    top: 8px;
+    left: 0;
+}
+
+.sign-up__quick::after {
+    left: 54%;
+}
+
+.sign-up__quick>div:last-child {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.sign-up__quick>div:last-child a {
+    display: flex;
+    align-items: center;
+    width: calc(50% - 10px);
+    justify-content: center;
+    gap: 10px;
+    height: 50px;
+    color: #333333;
+    font-size: 18px;
+    border: 2px solid #333333;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/*start responsive */
+
+/* start sign up responsive*/
+@media only screen and (max-width:730px) {
+    .sign-up>div {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:702px) {
+    .sign-up__step {
+        font-size: 11px;
+    }
+}
+
+@media only screen and (max-width:525px) {
+    .sign-up__quick>div:last-child a {
+        font-size: 12px;
+    }
+}
+
+@media only screen and (max-width:476px) {
+    .sign-up__step::before {
+        left: 56%;
+        width: 27%;
+    }
+
+    .sign-up__step::after {
+        left: 19%;
+        width: 27%;
+    }
+}
+
+@media only screen and (max-width:410px) {
+
+    .sign-up__quick::before,
+    .sign-up__quick::after {
+        width: 44%;
+    }
+
+    .sign-up__quick::after {
+        left: 56%;
+    }
+
+    .sign-up__quick>div:last-child {
+        flex-direction: column;
+    }
+
+    .sign-up__quick>div:last-child a {
+        width: 100%;
+    }
+}
+
+/* end sign up responsive */
+/* end sign up responsive */
+/* end sign up */

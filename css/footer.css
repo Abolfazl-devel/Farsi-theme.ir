@@ -1,0 +1,14 @@
+/* start footer */
+.copy-right {
+    color: var(--tj-theme-primary);
+}
+
+.copy-right a {
+    font-weight: 600;
+    color: var(--tj-theme-primary);
+}
+
+footer>nav>ul {
+    flex-wrap: wrap;
+}
+/* end footer */

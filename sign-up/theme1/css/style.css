@@ -1,0 +1,450 @@
+/* reset css */
+@import url(reset.css);
+/* reset css */
+
+/* font */
+* {
+    font-family: arial;
+}
+
+/* font */
+
+/* background */
+html {
+    min-height: 100%;
+    display: flex;
+}
+
+body {
+    background-image: url(../img/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+    min-height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 11px 15px;
+    box-sizing: border-box;
+}
+
+/* background */
+
+/* start sign up */
+.sign-up {
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 30px 70px;
+    box-sizing: border-box;
+    width: 600px;
+}
+
+.sign-up__button {
+    display: flex;
+    position: relative;
+    width: 100%;
+    justify-content: center;
+}
+
+.sign-up__button--close {
+    position: absolute;
+    left: -20px;
+    cursor: pointer;
+}
+
+.sign-up__button--design {
+    width: 30px;
+    height: 30px;
+    background-color: #C4C4C4;
+    border-radius: 50%;
+}
+
+.sign-up__title {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.sign-up__title h1 {
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.sign-up__form {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.sign-up__form--username {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+.sign-up__form--username label {
+    color: #666666;
+    margin-bottom: 10px;
+}
+
+.sign-up__form--username input[type=text] {
+    height: 70px;
+    border: 2px solid #CACACA;
+    border-radius: 15px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    font-size: 18px;
+}
+
+.sign-up__form--number {
+    width: 100%;
+}
+
+.sign-up__form--number>label:first-child {
+    color: #666666;
+    border: none;
+    border-radius: 0;
+    display: block;
+    margin-top: 0;
+    padding: 0;
+}
+
+.sign-up__form--number>div {
+    display: flex;
+    margin-top: 10px;
+    padding: 13px 15px;
+    box-sizing: border-box;
+    align-items: center;
+    position: relative;
+    height: 70px;
+}
+
+input[id=contry-select] {
+    display: none;
+}
+
+.sign-up__form--number>div label {
+    cursor: pointer;
+    z-index: 1;
+    padding: 5px;
+    box-sizing: border-box;
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    height: 45px;
+    width: 120px;
+    justify-content: center;
+    transition: all 5ms;
+    border-radius: 10px;
+}
+
+.sign-up__form--number>div label>span {
+    font-size: 25px;
+    padding-left: 40px;
+    box-sizing: border-box;
+}
+
+.sign-up__form--number>div label::before {
+    content: "\25bc";
+    font-size: 10px;
+    position: absolute;
+    top: 29px;
+    left: 70px;
+}
+
+.sign-up__form--number>div label>div {
+    position: absolute;
+    top: 72px;
+    background-color: #fff;
+    width: 100%;
+    left: 0;
+    box-shadow: 0px 2px 7px -1px #000;
+    border-radius: 7px;
+    box-sizing: border-box;
+    max-height: 283px;
+    overflow-y: scroll;
+    display: none;
+    animation: select 0.3s ease;
+}
+
+.sign-up__form--number>div label>div div:first-child {
+    margin-bottom: 30px;
+    position: relative;
+    overflow-x: clip;
+    background-color: #CFE1FB;
+}
+
+.sign-up__form--number>div label>div div:first-child::after {
+    content: "__________________________________";
+    position: absolute;
+    font-size: 25px;
+    left: 0;
+    bottom: -14px;
+    color: #CACACA;
+}
+
+.sign-up__form--number>div label>div div {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+    padding: 20px 0;
+    padding-left: 16px;
+    box-sizing: border-box;
+    gap: 20px;
+    transition: all ease 0.2s;
+}
+
+.sign-up__form--number>div>div:last-child {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+}
+
+.sign-up__form--number>div>div:last-child input[type=text] {
+    width: 100%;
+    height: 100%;
+    border: 2px solid #CACACA;
+    border-radius: 15px;
+    box-sizing: border-box;
+    padding-left: 150px;
+    font-size: 18px;
+
+}
+
+.sign-up__use-email {
+    margin-top: 15px;
+    width: 100%;
+    display: flex;
+    justify-content: end;
+    text-decoration: underline;
+}
+
+.sign-up__date {
+    margin-top: 30px;
+}
+
+.sign-up__date>div:first-child {
+    margin-bottom: 15px;
+}
+
+.sign-up__date>div:last-child {
+    display: flex;
+    width: 100%;
+    gap: 20px;
+}
+
+.sign-up__date>div:last-child>div {
+    width: 33%;
+}
+
+.sign-up__date>div:last-child>div>p {
+    color: #666666;
+    margin-bottom: 10px;
+}
+
+.sign-up__date>div:last-child>div input[type=checkbox] {
+    display: none;
+}
+
+.sign-up__date>div:last-child>div>label {
+    width: 100%;
+    display: flex;
+    position: relative;
+    height: 60px;
+    border: 2px solid #CACACA;
+    border-radius: 15px;
+    justify-content: end;
+    padding: 15px;
+    box-sizing: border-box;
+    cursor: pointer;
+
+}
+
+.sign-up__date>div:last-child>div>label img {
+    width: 10px;
+}
+
+.sign-up__date>div:last-child>div>label>div {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    background-color: #E9E9ED;
+    padding: 5px 0;
+    box-sizing: border-box;
+    border: 1px solid #CACACA;
+    width: 100%;
+    border-radius: 10px;
+    display: none;
+    max-height: 110px;
+    overflow-y: scroll;
+    animation: select 0.3s ease;
+}
+
+.sign-up__date>div:last-child>div>label>div>label {
+    padding: 10px;
+    display: block;
+    margin-bottom: 5px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.sign-up__send {
+    margin-top: 30px;
+    width: 100%;
+}
+
+.sign-up__send button {
+    width: 100%;
+    height: 60px;
+    background-color: #C3C3C3;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* start sign up checked */
+input[id=contry-select]:checked+label {
+    border: 3px solid blue;
+}
+
+input[id=contry-select]:checked+label::before {
+    transform: rotate(180deg);
+    color: blue;
+}
+
+input[id=contry-select]:checked+label>span {
+    color: blue;
+}
+
+input[id=contry-select]:checked+label>div {
+    display: block;
+}
+
+input[id=month-select]:checked+label {
+    outline: 2px solid blue;
+}
+
+input[id=month-select]:checked+label div {
+    display: block !important;
+}
+
+input[id=day-select]:checked+label {
+    outline: 2px solid blue;
+
+}
+
+input[id=day-select]:checked+label div {
+    display: block !important;
+
+}
+
+input[id=year-select]:checked+label {
+    outline: 2px solid blue;
+
+}
+
+input[id=year-select]:checked+label div {
+    display: block !important;
+}
+
+.sign-up__date>div:last-child>div>label div input[type=checkbox]:checked+label {
+    background-color: #E0E0E6;
+}
+
+/* end sign up checked */
+
+/* start sign up hover */
+.sign-up__form--number>div label>div div:hover {
+    background-color: #F5F5F5;
+}
+
+.sign-up__form--number>div label>div div:first-child:hover {
+    background-color: #CFE1FB;
+}
+
+.sign-up__date>div:last-child>div>label>div>label:hover {
+    background-color: #E0E0E6;
+}
+
+/* end sign up hover */
+
+/* start sign up animation */
+@keyframes select {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* end sign up animation */
+
+/* start responsive */
+/* start sign up responsive */
+@media only screen and (max-width:600px) {
+    .sign-up {
+        padding: 45px 30px;
+    }
+
+    .sign-up__button--close {
+        left: 0;
+    }
+}
+
+@media only screen and (max-width:550px) {
+    .sign-up__date>div:last-child {
+        flex-direction: column;
+    }
+
+    .sign-up__date>div:last-child>div {
+        width: 100%;
+    }
+
+    .sign-up__date>div:last-child>div>label>div {
+        z-index: 1;
+    }
+}
+
+@media only screen and (max-width:440px) {
+    .sign-up__form--number>div label>img {
+        width: 20px;
+    }
+
+    .sign-up__form--number>div label::before {
+        left: 50px;
+    }
+
+    .sign-up__form--number>div label>span {
+        padding-left: 25px;
+        font-size: 15px;
+    }
+
+    .sign-up__form--number>div label {
+        width: 80px;
+    }
+
+    .sign-up__form--number>div>div:last-child input[type="text"] {
+        padding-left: 110px;
+    }
+
+    .sign-up {
+        padding: 45px 15px;
+    }
+
+    body {
+        padding: 0;
+    }
+
+    .sign-up {
+        width: 100%;
+    }
+}
+
+/* end sign up responsive */
+/* end responsive */
+/*  end sign up */

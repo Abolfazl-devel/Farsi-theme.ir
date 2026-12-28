@@ -1,0 +1,1 @@
+"use strict";function e(e,o){if(localStorage.getItem("productsName")=="[]"){var t=document.getElementById(e);t.style.display="none";var c=document.getElementById(o);c.style.display="flex"}}export{e as displayEmptyCard};

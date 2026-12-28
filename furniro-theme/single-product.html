@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+
+<html>
+
+
+
+<head>
+
+  <title> Single product </title>
+
+  <link rel="stylesheet" type="text/css" href="css/main.css">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/x-icon" href="img/logo.svg">
+
+</head>
+
+
+
+<body>
+
+  <div class="continer">
+
+
+
+
+
+    <!-- start header -->
+
+    <div class="w-100">
+
+      <div class="w-100 headerParent" id="headerParent" style="background-color: #fff;">
+
+        <header class="header mx-width">
+
+          <button class="header__mobile-menu-img" id="header__mobile-menu-img">
+
+            <img src="img/menu.svg">
+
+          </button>
+
+          <div class="header__logo">
+
+            <a href="index.html">
+
+              <img src="img/logo.svg">
+
+              <h1> Furniro </h1>
+
+            </a>
+
+          </div>
+
+          <nav class="header__menu" id="header__menu" style="left: -521px; z-index: 2;">
+
+            <div class="header__menu--close w-100">
+              <img src="img/close3.svg" id="header__menu--close">
+            </div>
+
+            <ul class="w-100">
+              <li>
+                <a href="index.html">Home</a>
+              </li>
+              <li>
+                <a href="shop.html">Shop</a>
+              </li>
+              <li>
+                <a href="contact.html">About</a>
+              </li>
+              <li>
+                <a href="content.html">Contact</a>
+              </li>
+              <li>
+                <a href="#">Profile</a>
+              </li>
+              <li>
+                <a href="#">Favorite</a>
+              </li>
+            </ul>
+
+          </nav>
+
+          <div class="header__icon-menu">
+
+            <div id="profileButton">
+
+              <img src="img/user.svg">
+
+              <div class="header__icon-menu--profile" style="display: none;" id="profile">
+                <div class="icon-menu--profile__close">
+                  <img src="img/close3.svg" alt="close3" id="icon-menu--profile__close">
+                </div>
+                <div class="icon-menu--profile__info">
+                  <img src="img/user2.svg" alt="Your image">
+                  <div>
+                    <p> Ameli Syuzi </p>
+                    <p>depese7006@exitbit.com</p>
+                  </div>
+                </div>
+                <div class="icon-menu--profile__buttons">
+                  <button>Setting</button>
+                  <button>Orders</button>
+                  <button>Log out</button>
+                </div>
+              </div>
+            </div>
+
+            <div id="searchPopupButton">
+              <img src="img/search.svg">
+            </div>
+
+            <div id="wishlist">
+
+              <img src="img/heart.svg">
+
+              <div class="header__icon-menu--wishlist" id="header__icon-menu--wishlist" style="display: none;">
+                <div>
+                  <img src="img/close3.svg" alt="" style="margin-bottom: 40px;" id="icon-menu--wishlist__close">
+                  <p id="icon-menu--wishlist__write-num">3 items in wishlist</p>
+                </div>
+                <div style="margin-bottom: 50px;">
+                  <div>
+                    <img src="img/close3.svg" alt="">
+                    <img src="img/product1.webp" alt="" class="icon-menu--wishlist__img">
+                    <div>
+                      <div>
+                        <span class="icon-menu--wishlist__name">Syltherine</span>
+                      </div>
+                      <div>
+                        <span class="icon-menu--wishlist__number">1 x</span>
+                        <del>Rp 3.500.000</del>
+                        <span class="icon-menu--wishlist__price">Rp 2.500.000</span>
+                      </div>
+                      <div>
+                        <span>In: </span>
+                        <span>Wishlist</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <img src="img/close3.svg" alt="">
+                    <img src="img/product2.webp" alt="" class="icon-menu--wishlist__img">
+                    <div>
+                      <div>
+                        <span class="icon-menu--wishlist__name">Leviosa</span>
+                      </div>
+                      <div>
+                        <span class="icon-menu--wishlist__number">1 x</span>
+                        <span class="icon-menu--wishlist__price">Rp 2.500.000</span>
+                      </div>
+                      <div>
+                        <span>In: </span>
+                        <span>Wishlist</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div>
+                    <img src="img/close3.svg" alt="">
+                    <img src="img/product3.webp" alt="" class="icon-menu--wishlist__img">
+                    <div>
+                      <div>
+                        <span class="icon-menu--wishlist__name">Lolito</span>
+                      </div>
+                      <div>
+                        <span class="icon-menu--wishlist__number">1 x</span>
+                        <span class="icon-menu--wishlist__price">Rp 7.000.000</span>
+                      </div>
+                      <div>
+                        <span>In: </span>
+                        <span>Wishlist</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div style="margin-bottom: 30px;">
+                  <a href="#">
+                    View your wishlist
+                    <span>&rsaquo;</span>
+                  </a>
+                </div>
+                <button id="icon-menu--wishlist__add-cart">ADD ALL TO CARD</button>
+                <div class="header__shop-menu--empty" id="wishlistEmpty" style="display: none;">
+                  <img src="img/shop.svg" alt="">
+                  <p>Your wishlist is empty! </p>
+                  <a href="shop.html">Click here to see products</a>
+                </div>
+              </div>
+
+            </div>
+
+            <div id="shopCardButton">
+
+              <img src="img/shop.svg">
+
+              <div class="header__shop-menu" id="header__shop-menu" style="right: -573px;">
+
+                <div class="header__shop-menu--title">
+
+                  <h6> Shopping Cart </h6>
+
+                  <div id="shop-menu--title__close" style="cursor: pointer;">
+
+                    <img src="img/Close.svg">
+
+                  </div>
+
+                </div>
+
+                <div class="header__shop-menu--products" id="header__shop-menu--products">
+
+                  <div>
+
+                    <div>
+
+                      <img src="img/sofa5-small.webp" class="shop-menu--products__img">
+
+                    </div>
+
+                    <div>
+
+                      <div>
+
+                        <p class="shop-menu--products__name"> Asgaard sofa </p>
+
+                      </div>
+
+                      <div>
+
+                        <p class="shop-menu--products__number"> 1 </p>
+
+                        <p> x </p>
+
+                        <span class="shop-menu--products__price"> Rs.250,000.00 </span>
+
+                      </div>
+
+                    </div>
+
+                    <div class="shop-menu--products__close">
+
+                      <img src="img/Close2.svg">
+
+                    </div>
+
+                  </div>
+
+                  <div>
+
+                    <div>
+
+                      <img src="img/sofa8.webp" class="shop-menu--products__img">
+
+                    </div>
+
+                    <div>
+
+                      <div>
+
+                        <p class="shop-menu--products__name"> Casaliving Wood </p>
+
+                      </div>
+
+                      <div>
+
+                        <p class="shop-menu--products__number"> 1 </p>
+
+                        <p> x </p>
+
+                        <span class="shop-menu--products__price"> Rs. 270,000.00 </span>
+
+                      </div>
+
+                    </div>
+
+                    <div class="shop-menu--products__close">
+
+                      <img src="img/Close2.svg">
+
+                    </div>
+
+                  </div>
+
+                </div>
+
+                <div class="header__shop-menu--total" id="header__shop-menu--total">
+
+                  <p> Subtotal </p>
+
+                  <span id="total"> Rs.520,000.00 </span>
+
+                </div>
+
+                <div class="header__shop-menu--empty" id="header__shop-menu--empty" style="display: none;">
+                  <img src="img/shop.svg" alt="">
+                  <p>Your cart is empty! </p>
+                  <a href="shop.html">Click here to see products</a>
+                </div>
+
+                <div class="header__shop-menu--button">
+
+                  <button id="cart"> Cart </button>
+
+                  <button id="checkout"> Checkout </button>
+
+                  <a href="product-comparison.html">
+
+                    <button> Comparison </button>
+
+                  </a>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </header>
+
+      </div>
+    </div>
+
+    <!-- end header -->
+
+    <!-- search box -->
+    <form class="search-box" id="search-box" style="top: -658px;">
+      <div class="w-100" style="border: none;">
+        <input type="search" placeholder="Product name / Product type:example sofa" id="searchInput" type="search"
+          autocomplete="search">
+        <button>
+          <input type="submit" value="">
+          <img src="img/search.svg" alt="">
+        </button>
+      </div>
+      <div class="search-box__results">
+        <a href="single-product.html">
+          <img src="img/product1.webp" alt="">
+          <div>
+            <p>Syltherine</p>
+            <p>Stylish cafe chair</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product2.webp" alt="">
+          <div>
+            <p>Leviosa</p>
+            <p> Stylish cafe chair </p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product3.webp" alt="">
+          <div>
+            <p>Lolito</p>
+            <p>Luxury big sofa</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product4.webp" alt="">
+          <div>
+            <p>Respira</p>
+            <p>Outdoor bar table and stool</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product5.webp" alt="">
+          <div>
+            <p>Grifo</p>
+            <p>Night lamp</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product6.webp" alt="">
+          <div>
+            <p>Muggo</p>
+            <p>Small Mug</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product7.webp" alt="">
+          <div>
+            <p>Pingky</p>
+            <p>Cute bed set</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/product8.webp" alt="">
+          <div>
+            <p>Potty</p>
+            <p>Minimalist flower pot</p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <img src="img/sofa8.webp" alt="">
+          <div>
+            <p>Asgaard sofa</p>
+            <p></p>
+          </div>
+        </a>
+        <a href="single-product.html">
+          <div class="search-box__results--img">
+            <img src="img/sofa5-small.webp" alt="">
+          </div>
+          <div>
+            <p>Casaliving Wood</p>
+            <p></p>
+          </div>
+        </a>
+      </div>
+    </form>
+    <!-- search box -->
+
+    <!-- start backdrop -->
+    <div class="backdrop w-100" style="display: none;" id="backdrop"></div>
+    <!-- end backdrop -->
+
+
+    <!-- start single introduction-->
+
+    <div class="w-100 w-100-single-introduction">
+
+      <div class="single-introduction mx-width">
+
+        <div>
+
+          <div>
+
+            <a href="home.html">
+
+              <span> Home </span>
+
+            </a>
+
+            <img src="img/right-arrow2.svg">
+
+          </div>
+
+          <div>
+
+            <a href="shop.html">
+
+              <span> Shop </span>
+
+            </a>
+
+            <img src="img/right-arrow2.svg">
+
+          </div>
+
+        </div>
+
+        <div>
+
+          <a href="single-product.html">
+
+            <p> Asgaard sofa </p>
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- end single Introduction-->
+
+
+
+    <!-- start buy -->
+
+    <div class="w-100">
+
+      <div class="buy mx-width">
+
+        <div class="buy__imges">
+
+          <div class="buy__all-img">
+
+            <div>
+
+              <img src="img/sofa5.webp">
+
+            </div>
+
+            <div>
+
+              <img src="img/sofa1.webp">
+
+            </div>
+
+            <div>
+
+              <img src="img/sofa2.webp">
+
+            </div>
+
+            <div>
+
+              <img src="img/sofa3.webp">
+
+            </div>
+
+            <div>
+
+              <img src="img/sofa4.webp">
+
+            </div>
+
+          </div>
+
+          <div class="buy__active-img">
+
+            <img src="img/sofa5.webp" id="buy__active-img">
+
+          </div>
+
+        </div>
+
+        <div class="buy__description">
+
+          <div class="buy__description--title">
+
+            <p> Asgaard sofa </p>
+
+          </div>
+
+          <div class="buy__description--price">
+
+            Rp.250.000
+
+          </div>
+
+          <div class="buy__description--score">
+
+            <div>
+
+              <img src="img/star.svg">
+
+              <img src="img/star.svg">
+
+              <img src="img/star.svg">
+
+              <img src="img/star.svg">
+
+              <img src="img/half-star.svg">
+
+            </div>
+
+            <div>
+
+              <span> 5 Customer Review </span>
+
+            </div>
+
+          </div>
+
+          <div class="buy__description--description">
+
+            <p> Setting the bar as one of the loudest speakers in its class, the Kliburn is a compact, stout-hearted
+
+              hero with a well-balanced audio which boasts a clear midrange and extended highs for a sound.
+
+            </p>
+
+          </div>
+
+          <div class="buy__description--size">
+
+            <div>
+
+              <p> Size </p>
+
+            </div>
+
+            <div>
+
+              <div style="background: #B98E2F;">
+
+                <span style="color: #fff;"> L </span>
+
+              </div>
+
+
+              <div>
+
+                <span> Xl </span>
+
+              </div>
+
+              <div>
+
+                <span> XS </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="buy__description--color">
+
+            <div>
+
+              <p> Color </p>
+
+            </div>
+
+            <div>
+
+              <div>
+
+                <div style="scale: 69%;"></div>
+
+              </div>
+
+              <div>
+
+                <div></div>
+
+              </div>
+
+              <div>
+
+                <div></div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="buy__description-button">
+
+            <div>
+
+              <button id="buy__description-button--remove"> - </button>
+
+              <span id="buy__description-button--show"> 1 </span>
+
+              <button id="buy__description-button--add"> + </button>
+
+            </div>
+
+            <div>
+
+              <button style="border: 1px solid #000;" class="buy__description-button--add-to-cart"> Add To Card
+              </button>
+
+            </div>
+
+            <button style="border: 1px solid #000;" id="buy__description-button--compair"> + Compare </button>
+
+          </div>
+
+          <div class="buy__description--about">
+
+            <div>
+
+              <p> SKU </p>
+
+              <span> : </span>
+
+              <span> SS001 </span>
+
+            </div>
+
+            <div>
+
+              <p> Category </p>
+
+              <span> : </span>
+
+              <span> sofas </span>
+
+            </div>
+
+            <div>
+
+              <p> Tags </p>
+
+              <span> : </span>
+
+              <span> Sofa,Chair,Home,Shop</span>
+
+            </div>
+
+            <div>
+
+              <p> Share </p>
+
+              <span> : </span>
+
+              <span>
+
+                <img src="img/facebook.svg">
+
+                <img src="img/instagram.svg">
+
+                <img src="img/twitter.svg">
+
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- end buy -->
+
+
+
+    <!-- start product description -->
+
+    <div class="w-100 w-100-product-description">
+
+      <div class="product-description mx-width">
+
+        <div class="product-description__title">
+
+          <h6> Description </h6>
+
+          <span> Additional Information </span>
+
+          <span> Reviews [5] </span>
+
+        </div>
+
+        <div class="product-description__description">
+
+          <p> Embodying the raw, wayward spirit of rock 'n' roll, the Kilburn portable active stereo takes the
+
+            unmistakable look and sound of Marshall, unplugs the chords, and take the show on the road.
+
+          </p>
+
+          <p> Weighing in under 7 pounds, the Kilburn is a lightweight piece of vintage styled engineering. Setting the
+
+            bar as one of the loudest speakers in its class, the Kilburn is a compact, stout-hearted hero with a
+
+            well-balance audio which boasts a clear midrange and extended highs for a sound that is both articulate and
+
+            pronounced. The analogue knobs allow you to fine tune the controls to your personal preferences while the
+
+            guitar-influenced leather strap enables easy and stylish travel.
+
+          </p>
+
+        </div>
+
+        <div class="product-description__img">
+
+          <div>
+
+            <img src="img/sofa6.webp">
+
+          </div>
+
+          <div>
+
+            <img src="img/sofa7.webp">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- end product description -->
+
+
+
+    <!-- start product box -->
+
+    <div class="w-100 w-100-product">
+
+      <div class="product-box mx-width">
+
+        <div class="product-box__title">
+
+          <h4> Related Products </h4>
+
+        </div>
+
+        <div class="product-box__products">
+
+          <div class="products__product">
+
+            <img src="img/product1.webp">
+
+            <div class="product__discount">
+
+              <p> -30% </p>
+
+            </div>
+
+            <div class="product__caption">
+
+              <h5> Syltherine </h5>
+
+              <p> Stylish cafe chair </p>
+
+              <div class="product__price">
+
+                <h6> Rp 2.500.000 </h6>
+
+                <del> Rp 3.500.000 </del>
+
+              </div>
+
+            </div>
+
+            <div class="product__hover">
+
+              <div class="product__hover-content">
+
+                <div class="product__hover-content--button">
+
+                  <button> Add to card </button>
+
+                </div>
+
+                <div class="product__hover--img">
+
+                  <div>
+
+                    <img src="img/share.svg">
+
+                    <span> Share </span>
+
+                  </div>
+
+                  <div>
+
+                    <img src="img/compare.svg">
+
+                    <span> Compare </span>
+
+                  </div>
+
+                  <div>
+
+                    <img src="img/heart1.svg">
+
+                    <span> Like </span>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="products__product">
+
+            <img src="img/product2.webp">
+
+            <div class="product__caption">
+
+              <h5> Leviosa </h5>
+
+              <p> Stylish cafe chair </p>
+
+              <h6> Rp 2.500.000 </h6>
+
+            </div>
+
+            <div class="product__hover">
+
+              <div class="product__hover-content">
+
+                <div class="product__hover-content--button">
+
+                  <button> Add to card </button>
+
+                </div>
+
+                <div class="product__hover--img">
+
+                  <div>
+
+                    <img src="img/share.svg">
+
+                    <span> Share </span>
+
+                  </div>
+
+                  <div>
+
+                    <img src="img/compare.svg">
+
+                    <span> Compare </span>
+
+                  </div>
+
+                  <div>
+
+                    <img src="img/heart1.svg">
+
+                    <span> Like </span>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="products__product">
+
+            <img src="img/product3.webp">
+
+            <div class="product__discount">
+
+              <p> -50% </p>
+
+            </div>
+
+            <div class="product__caption">
+
+              <h5> Lolito </h5>
+
+              <p> Luxury big sofa </p>
+
+              <div class="product__price">
+
+                <h6> Rp 7.000.000 </h6>
+
+                <del> Rp 14.000.000 </del>
+
+              </div>
+
+            </div>
+
+            <div class="product__hover">
+
+              <div class="product__hover-content">
+
+                <div class="product__hover-content--button">
+
+                  <button> Add to card </button>
+
+                </div>
+
+                <div class="product__hover--img">
+
+                  <div>
+
+                    <img src="img/share.svg">
+
+                    <span> Share </span>
+
+                  </div>
+
+                  <div>
+
+                    <img src="img/compare.svg">
+
+                    <span> Compare </span>
+
+                  </div>
+
+                  <div>
+
+                    <img src="img/heart1.svg">
+
+                    <span> Like </span>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="products__product">
+
+            <img src="img/product4.webp">
+
+            <div class="product__marker">
+
+              <p> New </p>
+
+            </div>
+
+            <div class="product__caption">
+
+              <h5> Respira </h5>
+
+              <p> Outdoor bar table and stool </p>
+
+              <h6> Rp 500.000 </h6>
+
+            </div>
+
+            <div class="product__hover">
+
+              <div class="product__hover-content">
+
+                <div class="product__hover-content--button">
+
+                  <button> Add to card </button>
+
+                </div>
+
+                <div class="product__hover--img">
+
+                  <div>
+
+                    <img src="img/share.svg">
+
+                    <span> Share </span>
+
+                  </div>
+
+                  <div>
+
+                    <img src="img/compare.svg">
+
+                    <span> Compare </span>
+
+                  </div>
+
+                  <div>
+
+                    <img src="img/heart1.svg">
+
+                    <span> Like </span>
+
+                  </div>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <div class="product-box__button">
+
+          <a href="shop.html"> Show More </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- end product box -->
+
+
+
+    <!-- start footer -->
+
+    <div class="w-100 w-100-footer">
+
+      <footer class="footer mx-width">
+
+        <div class="footer__our-about">
+
+          <div class="footer__our-about--title">
+
+            <h6>Furniro. </h6>
+
+          </div>
+
+          <div class="footer__our-about--caption">
+
+            <p> 400 University Drive Suite 200 Coral Gables, </p>
+
+            <p> FL 33134 USA </p>
+
+          </div>
+
+        </div>
+
+        <div class="footer__our-links-help">
+
+          <p> Links </p>
+
+          <a href="home.html">
+
+            <p> Home </p>
+
+          </a>
+
+          <a href="shop.html">
+
+            <p> Shop </p>
+
+          </a>
+
+          <p> About </p>
+
+          <a href="content.html">
+
+            <p> Content </p>
+
+          </a>
+
+        </div>
+
+        <div class="footer__our-links-help">
+
+          <div class="footer__our-links-help">
+
+            <p> Help </p>
+
+            <a href="#"> Payment Options </a>
+
+            <a href="#"> Returns </a>
+
+            <a href="#"> Privacy Policies </a>
+
+          </div>
+
+        </div>
+
+        <div class="footer__our-links-help">
+
+          <p> Newsletter </p>
+
+          <input type="email" placeholder="Enter Your Email Address">
+
+          <input type="submit" value="SUBSCRIBE">
+
+        </div>
+
+      </footer>
+
+    </div>
+
+    <!-- end footer-->
+
+
+
+    <!-- start designer about-->
+
+    <div class="w-100">
+
+      <div class="designer-about">
+
+        <p> 2024 furino. All rights reverved </p>
+
+      </div>
+
+    </div>
+
+    <!-- end designer about -->
+
+  </div>
+  <script src="js/header.js" type="module"></script>
+  <script src="js/single-product.js" type="module"></script>
+  <script src="js/script.js"></script>
+</body>
+
+
+
+</html>

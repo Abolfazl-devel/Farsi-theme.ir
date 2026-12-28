@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blogs</title>
+</head>
+
+<body>
+  <div class="continer">
+    <!-- start header sticky -->
+    <div class="header-sticky w-100 d-flex j-content-cen" id="header-sticky">
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen" style="padding: 0 15px;">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="Farsi Theme">
+          </a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="color-white">im.abolfazl.abbasi.front@gmail.com</a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li class="page-links not-active-links">
+              <a href="index.html#servies">Services</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#recently-projects">Portfolio</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#resume">Resume</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#skills">Skills</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#clients">Clients</a>
+            </li>
+            <li class="page-links not-active-links">
+              <a href="index.html#cooperate-us">Contact Us</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>EN</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>EN</b>
+              <p>FA</p>
+            </div>
+          </div>
+          <a href="tel:+989017744585">Call Me</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+          <span class="mobile__menu-button--span"></span>
+        </button>
+      </header>
+    </div>
+    <!-- end header sticky -->
+
+    <div class="w-100 d-flex f-dir-col a-items-cen" style="background-color: rgb(20, 12, 28); padding-bottom: 150px;">
+
+      <!-- start header -->
+      <header class="mx-width w-100 d-flex j-content-space-bet a-items-cen">
+        <div class="logo-email d-flex a-items-cen g-30">
+          <a href="#" class="logo">
+            <img class="w-100" src="img/logo.svg" alt="Farsi Theme">
+          </a>
+          <a href="mailto:im.abolfazl.abbasi.front@gmail.com" class="color-white">im.abolfazl.abbasi.front@gmail.com</a>
+        </div>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li>
+              <a href="index.html#servies">Services</a>
+            </li>
+            <li>
+              <a href="index.html#recently-projects">Portfolio</a>
+            </li>
+            <li>
+              <a href="index.html#resume">Resume</a>
+            </li>
+            <li>
+              <a href="index.html#skills">Skills</a>
+            </li>
+            <li>
+              <a href="index.html#clients">Clients</a>
+            </li>
+            <li>
+              <a href="index.html#cooperate-us">Contact Us</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="contact-me-tr d-flex g-30 a-items-cen">
+          <div dir="ltr" class="d-flex a-items-cen translate-parent">
+            <span>EN</span>
+            <div style="display: none;" class="translate translate-animation">
+              <b>EN</b>
+              <p>FA</p>
+            </div>
+          </div>
+          <a href="tel:+989017744585">Call Me</a>
+        </div>
+        <button class="mobile__menu-button mobile__menu-button-open">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </header>
+      <!-- end header -->
+
+      <!-- start showing page path -->
+      <div class="page mx-width w-100 d-flex column a-items-cen" style="margin-top: 100px;">
+        <h2 style="font-size: 50px;">Blog</h2>
+        <div class="d-flex a-items-cen" style="gap: 8px;">
+          <a href="index.html">Home</a>
+          <i class="far fa-long-arrow-left"></i>
+          <span>Blog</span>
+        </div>
+      </div>
+      <!-- end showing page path -->
+
+    </div>
+    <!-- start blog -->
+    <div class="w-100 d-flex a-items-cen j-content-cen background-2">
+      <div class="blog mx-width d-flex g-30 j-content-space-bet" style="padding: 70px 15px 150px 15px;">
+        <div class="blog__details">
+          <div class="blog__details--img-cat w-100">
+            <img src="img/blog-2-large.jpg" alt="" class="w-100">
+            <a href="#" class="box-background">HTML</a>
+          </div>
+          <div class="blog__details--details d-flex g-30">
+            <div>
+              <i class="fa-light fa-user"></i>
+              <a href="introduct-Ramin-Agamohammdi.html">By Admin</a>
+            </div>
+            <div>
+              <i class="fa-light fa-calendar-days"></i>
+              <span>November, 1404</span>
+            </div>
+            <div>
+              <i class="fa-light fa-comments"></i>
+              <a href="#blog__details--commentes">Comments (3)</a>
+            </div>
+          </div>
+          <h1>HTML Layout</h1>
+          <div class="blog__details--txt">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum. Cras vel
+              malesuada elit. Nam ac dolor at leo fermentum fringilla. </p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+          <div class="blog__details--quote">
+            <div>
+              <i class="fa-solid fa-quote-right"></i>
+            </div>
+            <p>“Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum. Cras vel
+              malesuada elit. Nam ac dolor at leo fermentum fringilla.”</p>
+            <div class="d-flex a-items-cen">
+              <i class="fas fa-minus"></i>
+              <cite>Mihaan WordPress</cite>
+            </div>
+          </div>
+          <h3>HTML Layout</h3>
+          <div class="blog__details--txt">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus lacinia odio vitae vestibulum. Cras vel
+              malesuada elit.</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+          </div>
+          <div class="blog__details--summary">
+            <ul>
+              <li>Summary</li>
+              <ul>
+                <li>
+                  <i class="fas fa-circle-check"></i>
+                  A div container
+                </li>
+                <li>
+                  <i class="fas fa-circle-check"></i>
+                  The container should take the full width of the device
+                </li>
+                <li>
+                  <i class="fas fa-circle-check"></i>
+                  Another div container inside the first container
+                </li>
+                <li>
+                  <i class="fas fa-circle-check"></i>
+                  The inner container should have a max-width
+                </li>
+              </ul>
+            </ul>
+          </div>
+          <div class="blog__details--conclusion">
+            <p>Conclusion</p>
+            <p>In the first layer, a container should be created that takes the full width of the device. This ensures
+              that on larger devices, such as TVs, your site design looks good.</p>
+            <p>After that, we need an inner container with a max-width defined. This ensures that elements retain their
+              style and positioning in responsive mode.</p>
+          </div>
+          <div class="blog__details--tags d-flex g-30">
+            <div class="d-flex g-30 a-items-cen">
+              <div class="details--tags__title">
+                <p>Hashtags:</p>
+              </div>
+              <div class="d-flex details--tags__links a-items-cen">
+                <a href="hashtag-html.html">HTML</a>
+                <a href="hashtag-html.html">Container</a>
+                <a href="hashtag-html.html">Responsive</a>
+                <a href="hashtag-html.html">Trick</a>
+                <a href="hashtag-html.html">Site</a>
+                <a href="hashtag-html.html">Site Developers</a>
+              </div>
+            </div>
+            <div class="d-flex j-content-space-bet">
+              <a href="#">
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+              <a href="#">
+                <i class="fa-brands fa-telegram"></i>
+              </a>
+              <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+              <a href="#">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+          <div class="blog__details--other-blogs d-flex g-30">
+            <a href="#">
+              <div class="details--other-blogs__img">
+                <img src="img/blog1.jpg" alt="">
+              </div>
+              <div>
+                <div class="details--other-blogs__button">
+                  <i class="fa-regular fa-angle-double-right"></i>
+                  <span>Previous</span>
+                </div>
+                <div class="details--other-blogs__sub">
+                  <p>Dark Mode with CSS</p>
+                </div>
+              </div>
+            </a>
+            <a href="#">
+              <div>
+                <div class="details--other-blogs__button">
+                  <i class="fa-regular fa-angle-double-left"></i>
+                  <span>Next</span>
+                </div>
+                <div class="details--other-blogs__sub">
+                  <p>What does Replace do?</p>
+                </div>
+              </div>
+              <div class="details--other-blogs__img">
+                <img src="img/blog3.jpg" alt="">
+              </div>
+            </a>
+          </div>
+          <div class="blog__details--commentes" id="blog__details--commentes">
+            <div class="details--commentes--title">
+              <div>
+                <span>3</span>
+                <span>Comments</span>
+              </div>
+              <i class="fas fa-minus"></i>
+            </div>
+            <div class="details--commentes__single">
+              <div>
+                <img src="img/جهانگیر دانایی فرد.jpg" alt="">
+              </div>
+              <div class="commentes__single--details">
+                <p>Jahangir Danaei Fard</p>
+                <p>1st December, 1404</p>
+                <p>Can you explain more about CSS container writing?</p>
+                <a href="#blog__details--replay">Reply</a>
+              </div>
+            </div>
+            <div class="details--commentes__single">
+              <div>
+                <img src="img/ایراندخت اسکندری.jpg" alt="">
+              </div>
+              <div class="commentes__single--details">
+                <p>Irandocht Eskandari</p>
+                <p>1st June, 1404</p>
+                <p>Thanks a lot to FarsiTemplate.</p>
+                <a href="#blog__details--replay">Reply</a>
+              </div>
+            </div>
+            <div class="details--commentes__single">
+              <div>
+                <img src="img/اشکان هاشمی.jpg" alt="">
+              </div>
+              <div class="commentes__single--details">
+                <p>Ashkan Hashemi</p>
+                <p>6th May, 1404</p>
+                <p>Thanks, it was great!</p>
+                <div class="single--details__but-com">
+                  <div>
+                    <a href="#blog__details--replay">Reply</a>
+                    <div class="details__but-com--but">
+                      <i class="fa-solid fa-chevron-down"></i>
+                      <span>Show 2 Replies</span>
+                    </div>
+                  </div>
+                  <div class="details__but-com--rep" style="display: none;">
+                    <div class="details--commentes__single">
+                      <div>
+                        <img src="img/جهانگیر دانایی فرد.jpg" alt="">
+                      </div>
+                      <div class="commentes__single--details">
+                        <p>Jahangir Danaei Fard</p>
+                        <p>1st December, 1404</p>
+                        <p>Can you explain more about CSS container writing?</p>
+                      </div>
+                    </div>
+                    <div class="details--commentes__single">
+                      <div>
+                        <img src="img/جهانگیر دانایی فرد.jpg" alt="">
+                      </div>
+                      <div class="commentes__single--details">
+                        <p>Jahangir Danaei Fard</p>
+                        <p>1st December, 1404</p>
+                        <p>Can you explain more about CSS container writing?</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="blog__details--replay" id="blog__details--replay">
+            <div>
+              <p>Write your comment about this blog.</p>
+              <i class="fas fa-minus"></i>
+            </div>
+            <div>
+              <i></i>
+              <p>Your email will not be shown, all fields are mandatory.</p>
+            </div>
+            <form>
+              <div class="d-flex g-30">
+                <div>
+                  <input type="text" placeholder="Enter your name" id="name" name="name" autocomplete="name" required>
+                  <span class="error" id="name-error">
+                    <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                    Please enter a valid name.
+                  </span>
+                </div>
+                <div>
+                  <input type="email" placeholder="Enter your email" id="email" name="email" autocomplete="email"
+                    required>
+                  <span class="error" id="email-error">
+                    <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                    Please enter a valid email.
+                  </span>
+                </div>
+              </div>
+              <div>
+                <input type="text" placeholder="Enter your website URL" id="site" name="website" autocomplete="website">
+                <span class="error" id="url-error">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Please enter a valid URL.
+                </span>
+              </div>
+              <div>
+                <textarea placeholder="Write your comment" style="display: block; resize: none;" id="txt"></textarea>
+                <span class="error" id="txt-error">
+                  <i class="fa-classic fa-exclamation-circle use-fontawesome"></i>
+                  Your text is shorter than 80 characters.
+                </span>
+              </div>
+              <div class="d-flex a-items-cen" style="margin-top: 20px; gap: 15px;">
+                <div class="d-flex details--replay__save-info" id="replay__save-info">
+                  <i class="fa-solid fa-check d-flex j-content-cen a-items-cen w-100" style="display: none;"
+                    id="replay__save-info--check"></i>
+                </div>
+                <span>Save my name, email, and website URL for the next time.</span>
+              </div>
+              <input type="submit" value="Submit Comment" id="details--replay--but">
+            </form>
+          </div>
+        </div>
+        <div class="blog__category">
+          <div class="blog__category--top">
+            <h5>Related Categories</h5>
+            <div class="blog__category--links">
+              <a href="#">HTML</a>
+              <a href="#">CSS</a>
+              <a href="#">CSS Tricks</a>
+              <a href="#">Web Design</a>
+              <a href="#">Site Template</a>
+              <a href="#">Web Programming</a>
+            </div>
+          </div>
+          <div class="blog__category--top">
+            <h5>Random Posts</h5>
+            <div class="blog__category--random">
+              <div class="blog__category--random-img">
+                <img src="img/blog-1.jpg" alt="">
+              </div>
+              <p>HTML Layout</p>
+            </div>
+            <div class="blog__category--random">
+              <div class="blog__category--random-img">
+                <img src="img/blog2.jpg" alt="">
+              </div>
+              <p>CSS Framework</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- end blog -->
+    <!-- start success send animation -->
+    <div class="w-100 normal-padding succuss-parent a-items-cen j-content-cen" style="display: none;"
+      id="succuss-parent">
+      <div class="succuss mx-width box-background d-flex a-items-cen j-content-cen column g-30">
+        <img src="" alt="" id="succuss__img">
+        <p id="succuss__text"></p>
+        <button class="w-100" id="succuss__close">Confirm</button>
+      </div>
+    </div>
+    <!-- end success send animation -->
+
+    <!-- loading -->
+    <div class="loading-parent w-100" id="loading-parent">
+      <div class="loading">
+        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+          <path d="M0,1005 Q300,950 500,950 Q700,950 1000,1005 V0H0Z"></path>
+        </svg>
+        <div class="loading__text d-flex j-content-cen a-items-cen">
+          <span>Farsi Template</span>
+        </div>
+      </div>
+    </div>
+    <!-- loading -->
+
+    <!-- start footer -->
+    <div class="w-100 background-1 d-flex j-content-cen">
+      <footer class="mx-width w-100 d-flex column a-items-cen g-30 normal-padding" style="padding: 50px 15px;">
+        <a href="#" class="logo">
+          <img src="img/logo.svg" alt="" class="w-100">
+        </a>
+        <nav class="menu">
+          <ul class="d-flex g-30">
+            <li>
+              <a href="index.html#servies">Services</a>
+            </li>
+            <li>
+              <a href="index.html#recently-projects">Recent Projects</a>
+            </li>
+            <li>
+              <a href="index.html#resume">Resume</a>
+            </li>
+            <li>
+              <a href="index.html#skills">Skills</a>
+            </li>
+            <li>
+              <a href="index.html#clients">Clients</a>
+            </li>
+            <li>
+              <a href="index.html#cooperate-us">Contact Us</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="copy-right">
+          <p>&copy; All rights reserved by <a href="#">Farsi Theme</a> website.</p>
+        </div>
+      </footer>
+    </div>
+    <!-- end footer -->
+
+  </div>
+</body>
+
+</html>

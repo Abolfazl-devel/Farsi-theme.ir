@@ -1,0 +1,28 @@
+
+  <!-- email :mohammad@gmail.com repaly to : new-->
+   <div class="commentes__single--details">
+      <p>Abolf</p>
+      <p>Tue May 13 2025 17:46:21 GMT+0330 (Iran Standard Time)</p>
+      <p></p>
+      <a href="#blog__details--replay">پاسخ دادن</a>
+    </div>
+    <!-- website :mohammad.comfrom :undefined new-->
+  
+  <!-- email :mohammad@gmail.com repaly to : new-->
+   <div class="commentes__single--details">
+      <p>Abolf</p>
+      <p>Tue May 13 2025 17:46:28 GMT+0330 (Iran Standard Time)</p>
+      <p></p>
+      <a href="#blog__details--replay">پاسخ دادن</a>
+    </div>
+    <!-- website :mohammad.comfrom :undefined new-->
+  
+  <!-- email :mohammad@gmail.com repaly to : new-->
+   <div class="commentes__single--details">
+      <p>Abolf</p>
+      <p>Tue May 13 2025 17:56:35 GMT+0330 (Iran Standard Time)</p>
+      <p></p>
+      <a href="#blog__details--replay">پاسخ دادن</a>
+    </div>
+    <!-- website :mohammad.comfrom :لایه بندی HTML new-->
+  
