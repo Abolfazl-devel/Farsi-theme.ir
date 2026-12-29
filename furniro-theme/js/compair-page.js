@@ -1,8 +1,4 @@
-"use strict"; import { addingProductOnPage as o } from "./product-on-page.js"; import { workingKey as i, closeSelections as r } from "./selection.js"; function s(d, i) { var a = document.querySelectorAll(d); a.forEach(function (t, p) { t.onclick = function () { var o = document.querySelectorAll(".products-description > div"); o[p + 1].remove(); var r = document.querySelectorAll(`.products-description__description div:nth-child(${p + 1})`); r.forEach(function (o) { o.remove() }); var c = document.querySelectorAll(i); c[p].parentElement.remove(); t.parentElement.remove(); a = document.querySelectorAll(".compair-products__product--close"); s(d, i); e() } }) } s(".compair-products .compair-products__product--close", ".compair-products-mobile .compair-products__product--close"); s(".compair-products-mobile .compair-products__product--close", ".compair-products .compair-products__product--close"); var c = document.querySelectorAll(".chooseProductBut"); var t = document.querySelectorAll(".compair-products__add-product--menu"); c.forEach(function (o) { o.onclick = function (o) { o.stopPropagation(); t.forEach(function (o) { if (o.style.display == "none") { o.style.display = "block" } else { o.style.display = "none"; r(".compair-products__add-product--menu p", t) } }) } }); window.addEventListener("click", function () { t.forEach(function (o) { o.style.display = "none"; r(".compair-products__add-product--menu p", t) }) }); var p = document.querySelectorAll(".compair-products__add-product--menu p"); var d; function a() { d = window.innerWidth } a(); window.addEventListener("resize", function () { a(); e() }); function e() { function r(r) { c.forEach(function (o) { o.parentElement.style.display = r }) } function o(o) { if (document.querySelectorAll(".compair-products .compair-products__product").length >= o) { r("none") } else { r("block") } } if (d > 721) { o(3) } else { o(2) } } p.forEach(function (p) {
-  p.onclick = function () {
-    function r(o, r) { var c = document.querySelectorAll(r); c[c.length - 1].insertAdjacentHTML("afterend", o) } function o(o, r, c, t, p, d, i, a, s, e, u, n, m, v, g, _, l, f, y, h, W, b, T) { var B = [r, c, t, p, d, i, a, s, e, u, n, m, v, g, _, l, f, y, h, W, b, T]; var C = document.querySelectorAll(".products-description > div"); C[C.length - 1].insertAdjacentHTML("afterend", o); var I = document.querySelectorAll(".products-description__description"); for (var G = 0; G < I.length; G++) { var L = document.createElement("div"); I[G].appendChild(L); var P = document.createElement("p"); P.textContent = B[G]; L.appendChild(P) } } if (p.textContent == "  Asgaard sofa  ") {
-      function c(o) {
-        r(`<div class="compair-products__product">
+"use strict";import{addingProductOnPage as o}from"./product-on-page.js";import{workingKey as a,closeSelections as r}from"./selection.js";const e=document.getElementById("product-compairing-parent");const s=document.getElementById("product-detail-parent");if(localStorage.getItem("productPartOfComparingPage")!==null){e.innerHTML=localStorage.getItem("productPartOfComparingPage");s.innerHTML=localStorage.getItem("detailPartOfCompairingPage")}function u(a,i){let d=document.querySelectorAll(a);d.forEach(function(c,p){c.onclick=function(){let o=document.querySelectorAll(".products-description > div");o[p+1].remove();let r=document.querySelectorAll(`.products-description__description div:nth-child(${p+1})`);r.forEach(function(o){o.remove()});const t=document.querySelectorAll(i);t[p].parentElement.remove();c.parentElement.remove();d=document.querySelectorAll(".compair-products__product--close");u(a,i);n();localStorage.setItem("productPartOfComparingPage",e.innerHTML);localStorage.setItem("detailPartOfCompairingPage",s.innerHTML)}})}u(".compair-products .compair-products__product--close",".compair-products-mobile .compair-products__product--close");u(".compair-products-mobile .compair-products__product--close",".compair-products .compair-products__product--close");const t=document.querySelectorAll(".chooseProductBut");const i=document.querySelectorAll(".compair-products__add-product--menu");t.forEach(function(o){o.onclick=function(o){o.stopPropagation();i.forEach(function(o){if(o.style.display=="none"){o.style.display="block"}else{o.style.display="none";r(".compair-products__add-product--menu p",i)}})}});window.addEventListener("click",function(){i.forEach(function(o){o.style.display="none";r(".compair-products__add-product--menu p",i)})});const c=document.querySelectorAll(".compair-products__add-product--menu p");let p;function d(){p=window.innerWidth}d();window.addEventListener("resize",function(){d();n()});function n(){function r(r){t.forEach(function(o){o.parentElement.style.display=r})}function o(o){if(document.querySelectorAll(".compair-products .compair-products__product").length>=o){r("none")}else{r("block")}}if(p>721){o(3)}else{o(2)}}c.forEach(function(p){p.onclick=function(){function r(o,r){const t=document.querySelectorAll(r);t[t.length-1].insertAdjacentHTML("afterend",o)}function o(o,r,t,c,p,a,i,d,e,s,u,n,m,l,g,_,v,f,y,h,P,C,b){const W=[r,t,c,p,a,i,d,e,s,u,n,m,l,g,_,v,f,y,h,P,C,b];const T=document.querySelectorAll(".products-description > div");T[T.length-1].insertAdjacentHTML("afterend",o);const B=document.querySelectorAll(".products-description__description");for(let o=0;o<B.length;o++){const I=document.createElement("div");B[o].appendChild(I);const S=document.createElement("p");S.textContent=W[o];I.appendChild(S)}}if(p.textContent==" Asgaard sofa "){function t(o){r(`<div class="compair-products__product">
 
             <div class="compair-products__product--close">
               <img src="img/Close2.svg" alt="">
@@ -10,7 +6,7 @@
 
             <div class="compair-products__product--img">
 
-              <img src="img/sofa5-medium.png">
+              <img src="img/sofa5-medium.webp">
 
             </div>
 
@@ -52,8 +48,7 @@
 
             </div>
 
-          </div>`, o)
-      } c(".compair-products .compair-products__product"); c(".compair-products-mobile .compair-products__product"); o(`<div>
+          </div>`,o)}t(".compair-products .compair-products__product");t(".compair-products-mobile .compair-products__product");o(`<div>
 
           <div>
 
@@ -121,11 +116,8 @@
 
           </div>
 
-        </div>`, "1 sectional sofa", "TFCBLIGRBL6SRHS", " Solid Wood ", " L-shaped ", " Fabric + Cotton ", " Bright Gray & Lion ", "Foam", " Bright Gray & Lion ", " No ", " 280 KG ", "India", " 265.32 cm ", " 76 cm ", " 167.76 cm ", " 45 KG ", " 41.52 cm ", " 5.46 cm ", " 1 Year Manufacturing Warranty ", `For Warranty Claims or Any Product Related Issues Please Email at operations@trevifurnitu
-re.com `, " Warranty Against Manufacturing Defect ", " The Warranty Does Not Cover Damages Due To Usage Of The Product Beyond Its Intended Use And Wear & Tear In The Natural Course Of Product Usage. ", " 1 Year ")
-    } else {
-      function t(o) {
-        r(`<div class="compair-products__product">
+        </div>`,"1 sectional sofa","TFCBLIGRBL6SRHS"," Solid Wood "," L-shaped "," Fabric + Cotton "," Bright Gray & Lion ","Foam"," Bright Gray & Lion "," No "," 280 KG ","India"," 265.32 cm "," 76 cm "," 167.76 cm "," 45 KG "," 41.52 cm "," 5.46 cm "," 1 Year Manufacturing Warranty ",`For Warranty Claims or Any Product Related Issues Please Email at operations@trevifurnitu
+re.com `," Warranty Against Manufacturing Defect "," The Warranty Does Not Cover Damages Due To Usage Of The Product Beyond Its Intended Use And Wear & Tear In The Natural Course Of Product Usage. "," 1 Year ")}else{function c(o){r(`<div class="compair-products__product">
 
             <div class="compair-products__product--close">
               <img src="img/Close2.svg" alt="">
@@ -133,7 +125,7 @@ re.com `, " Warranty Against Manufacturing Defect ", " The Warranty Does Not Cov
 
             <div class="compair-products__product--img">
 
-              <img src="img/sofa9.png">
+              <img src="img/sofa9.webp">
 
             </div>
 
@@ -175,8 +167,7 @@ re.com `, " Warranty Against Manufacturing Defect ", " The Warranty Does Not Cov
 
             </div>
 
-          </div>`, o)
-      } t(".compair-products .compair-products__product"); t(".compair-products-mobile .compair-products__product"); o(`<div>
+          </div>`,o)}c(".compair-products .compair-products__product");c(".compair-products-mobile .compair-products__product");o(`<div>
 
           <div>
 
@@ -242,7 +233,4 @@ re.com `, " Warranty Against Manufacturing Defect ", " The Warranty Does Not Cov
 
           </div>
 
-        </div>`, " 1 Three Seater,2 Single Seater ", "DTUBLIGRBL568", " Solid Wood ", " L-shaped ", " Fabric + Cotton ", " Bright Gray & Lion ", "Matte", " Bright Gray & Lion ", " yes ", " 300 KG ", " India ", " 265.32 cm ", " 76 cm ", " 167.76 cm ", " 65 KG ", " 41.52 cm ", " 5.46 cm ", " 1.2 Year Manufacturing Warranty", " For Warranty Claims or Any Product Related Issues Please Email at support@xyz.com ", " Warranty of the product is limited to manufacturing defect only. ", " The Warranty Does Not Cover Damages Due To Usage Of The Product Beyond Its Intended Use And Wear & Course Of Product Usage. ", " 3 Months ")
-    } e(); s(".compair-products .compair-products__product--close", ".compair-products-mobile .compair-products__product--close"); s(".compair-products-mobile .compair-products__product--close", ".compair-products .compair-products__product--close")
-  }
-}); o(".compair-products__product--img img", ".compair-products__product--name h6", ".compair-products__product--price p", ".products-description div div button", true); document.addEventListener("keydown", function (p) { var d = p.key.toLowerCase(); Array.from(t).some(function (o) { if (o.style.display == "block") { var r = document.querySelectorAll(".chooseProductBut > span"); var c = document.querySelectorAll(".compair-products .compair-products__add-product--menu p"); var t = document.querySelectorAll(".compair-products .compair-products__add-product--menu"); i(c, 0, p.key, d, p, "2px solid rgb(255, 255, 255)", r, ".compair-products .compair-products__add-product--menu p", t); c = document.querySelectorAll(".compair-products-mobile .compair-products__add-product--menu p"); t = document.querySelectorAll(".compair-products-mobile .compair-products__add-product--menu"); i(c, 0, p.key, d, p, "2px solid rgb(255, 255, 255)", r, ".compair-products .compair-products__add-product--menu p", t); return true } return false }) });
+        </div>`," 1 Three Seater,2 Single Seater ","DTUBLIGRBL568"," Solid Wood "," L-shaped "," Fabric + Cotton "," Bright Gray & Lion ","Matte"," Bright Gray & Lion "," yes "," 300 KG "," India "," 265.32 cm "," 76 cm "," 167.76 cm "," 65 KG "," 41.52 cm "," 5.46 cm "," 1.2 Year Manufacturing Warranty"," For Warranty Claims or Any Product Related Issues Please Email at support@xyz.com "," Warranty of the product is limited to manufacturing defect only. "," The Warranty Does Not Cover Damages Due To Usage Of The Product Beyond Its Intended Use And Wear & Course Of Product Usage. "," 3 Months ")}n();u(".compair-products .compair-products__product--close",".compair-products-mobile .compair-products__product--close");u(".compair-products-mobile .compair-products__product--close",".compair-products .compair-products__product--close");localStorage.setItem("productPartOfComparingPage",e.innerHTML);localStorage.setItem("detailPartOfCompairingPage",s.innerHTML)}});o(".compair-products__product--img img",".compair-products__product--name h6",".compair-products__product--price p",".products-description div div button",true);document.addEventListener("keydown",function(c){const p=c.key.toLowerCase();Array.from(i).some(function(o){if(o.style.display=="block"){const t=document.querySelectorAll(".chooseProductBut > span");let o=document.querySelectorAll(".compair-products .compair-products__add-product--menu p");let r=document.querySelectorAll(".compair-products .compair-products__add-product--menu");a(o,0,c.key,p,c,"2px solid rgb(255, 255, 255)",t,".compair-products .compair-products__add-product--menu p",r);o=document.querySelectorAll(".compair-products-mobile .compair-products__add-product--menu p");r=document.querySelectorAll(".compair-products-mobile .compair-products__add-product--menu");a(o,0,c.key,p,c,"2px solid rgb(255, 255, 255)",t,".compair-products .compair-products__add-product--menu p",r);return true}return false})});
