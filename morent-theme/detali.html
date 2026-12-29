@@ -24,27 +24,25 @@
 
     <!-- start header -->
 
-    <div class="w-100-header">
+    <div class="w-100-header" id="w-100-header">
 
       <header class="header mx-width">
 
         <div class="mobile-menu-user">
 
-          <label class="mobile-menu-img" for="mobile-menu">
+          <div class="mobile-menu-img">
 
-            <img src="img/mobile-menu.svg">
+            <img src="img/mobile-menu.svg" id="mobile-menu-button">
 
-          </label>
+          </div>
 
-          <input type="checkbox" id="mobile-menu">
-
-          <div class="mobile-menu">
+          <div class="mobile-menu" id="mobile-menu">
 
             <div>
 
               <label class="mobile-menu-close" for="mobile-menu">
 
-                <img src="img/close.png">
+                <img src="img/close.png" id="mobile-menu-close">
 
               </label>
 
@@ -68,7 +66,25 @@
 
           <div class="user-pic">
 
-            <img src="img/user.svg">
+            <img src="img/user.svg" class="user-img">
+
+            <div class="header__icon-menu--profile" style="display: none; top: 50px;">
+              <div class="icon-menu--profile__close">
+                <img src="img/close.png" alt="close3" class="icon-menu--profile__close" style="width: unset;">
+              </div>
+              <div class="icon-menu--profile__info">
+                <img src="img/user.svg" alt="Your image">
+                <div>
+                  <p> Ameli Syuzi </p>
+                  <p>depese7006@exitbit.com</p>
+                </div>
+              </div>
+              <div class="icon-menu--profile__buttons">
+                <button>Setting</button>
+                <button>Orders</button>
+                <button>Log out</button>
+              </div>
+            </div>
 
           </div>
 
@@ -88,11 +104,48 @@
 
           <div class="search">
 
-            <img src="img/settings.png">
+            <img src="img/settings.png" class="search__filter">
 
-            <img src="img/search.png" style="left: 100px;">
+            <img src="img/search.png" style="left: 15px;">
 
             <input type="search" placeholder="Search something here">
+
+            <div id="search__filters" class="search__filters" style="display: none;">
+              <div>
+                <span> TYPE :</span>
+                <div>
+                  <span> Sport </span>
+                  <span> SUV </span>
+                  <span> MPV </span>
+                  <span> Sedan </span>
+                  <span> Coupe </span>
+                  <span> Hatchback </span>
+                </div>
+              </div>
+
+              <div>
+                <span> CAPACITY :</span>
+                <div>
+                  <span> 2 people </span>
+                  <span> 4 people </span>
+                  <span> 6 people </span>
+                  <span> 8 or More </span>
+                </div>
+              </div>
+
+              <div>
+                <span> PRICE :</span>
+                <div>
+                  <div style="width: 100%;">
+                    <input type="text" placeholder="From" id="search__filters--min">
+                  </div>
+                  <div style="width: 100%;">
+                    <input type="text" placeholder="To" id="search__filters--max">
+                  </div>
+                </div>
+              </div>
+
+            </div>
 
           </div>
 
@@ -104,23 +157,261 @@
 
           <input type="search" placeholder="Search something here">
 
-          <img src="img/settings.png">
+          <img src="img/settings.png" class="search__filter">
 
         </div>
 
         <div class="icon-menu">
 
-          <span> <img src="img/heart.png"> </span>
+          <span id="icon-menu__wishlist">
+            <img src="img/heart.png">
+            <div class="header__icon-menu--wishlist" id="header__icon-menu--wishlist" style="display: none;">
+              <div>
+                <img src="img/close.png" alt="" style="margin-bottom: 40px;" id="icon-menu--wishlist__close">
+                <p id="icon-menu--wishlist__write-num">3 items in wishlist</p>
+              </div>
+              <div style="margin-bottom: 50px;">
+                <div>
+                  <img src="img/close.png" alt="">
+                  <img src="img/car1.png" alt="" class="icon-menu--wishlist__img">
+                  <div>
+                    <div>
+                      <span class="icon-menu--wishlist__name">Koenigsess</span>
+                    </div>
+                    <div>
+                      <span class="icon-menu--wishlist__number">1 x</span>
+                      <span class="icon-menu--wishlist__price">$99.00</span>
+                    </div>
+                    <div>
+                      <span>In: </span>
+                      <span>Wishlist</span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <img src="img/close.png" alt="">
+                  <img src="img/car2.png" alt="" class="icon-menu--wishlist__img">
+                  <div>
+                    <div>
+                      <span class="icon-menu--wishlist__name">Nisasn GT-R</span>
+                    </div>
+                    <div>
+                      <span class="icon-menu--wishlist__number">1 x</span>
+                      <del>$100.00</del>
+                      <span class="icon-menu--wishlist__price">$80.00</span>
+                    </div>
+                    <div>
+                      <span>In: </span>
+                      <span>Wishlist</span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <img src="img/close.png" alt="">
+                  <img src="img/car3.png" alt="" class="icon-menu--wishlist__img">
+                  <div>
+                    <div>
+                      <span class="icon-menu--wishlist__name">Rolls-Roycs</span>
+                    </div>
+                    <div>
+                      <span class="icon-menu--wishlist__number">1 x</span>
+                      <span class="icon-menu--wishlist__price">$96.00</span>
+                    </div>
+                    <div>
+                      <span>In: </span>
+                      <span>Wishlist</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom: 30px;">
+                <a href="#">
+                  View your wishlist
+                  <span>&rsaquo;</span>
+                </a>
+              </div>
+              <button id="icon-menu--wishlist__add-cart">ADD ALL TO CARD</button>
+              <div class="header__shop-menu--empty" id="wishlistEmpty" style="display: none;">
+                <img src="img/heart.png" alt="">
+                <p>Your wishlist is empty! </p>
+                <a href="shop.html">Click here to see products</a>
+              </div>
+            </div>
+          </span>
 
-          <span> <img src="img/bell.png">
+          <span id="icon-menu__notifs--but"> <img src="img/bell.png">
 
             <li></li>
 
+            <div class="icon-menu__notifs" id="icon-menu__notifs" style="transform: scale(0);">
+              <div class="icon-menu__notifs--close">
+                <img src="img/close.png" alt="Close" id="icon-menu__notifs--close">
+              </div>
+              <div class="icon-menu__notifs--title">
+                <p id="icon-menu__notifs--title">Project success</p>
+              </div>
+              <div class="icon-menu__notifs--txt" style="display: none;" id="icon-menu__notifs--txt">
+                <p>Malesuada tellus tincidunt fringilla enim, id
+                  mauris. Id etiam nibh
+                  suscipit aliquam dolor.</p>
+                <button id="notifs--txt__read-more">Read more</button>
+              </div>
+            </div>
+
           </span>
 
-          <span> <img src="img/settings1.png"></span>
+          <span id="icon-menu__setting-button">
+            <img src="img/settings1.png">
+            <form class="icon-menu__setting" style="display: none; max-height: calc(100vh - 100px); overflow: scroll;"
+              id="icon-menu__setting">
+              <div class="icon-menu__setting--title">
+                <div>
+                  <div class="setting--title__title">
+                    <span>Your information</span>
+                  </div>
+                  <div class="setting--title__close close-setting">
+                    <img src="img/close.png" alt="Close">
+                  </div>
+                </div>
+                <div class="setting--title__discription">
+                  <span>You can change some information (not main like your name).</span>
+                </div>
+              </div>
+              <div class="icon-menu__name-info">
+                <label for="namePopup">Your name</label>
+                <input id="namePopup" type="text" name="name" disabled value=" Ameli Syuzi ">
+              </div>
+              <div class="icon-menu__payment-info">
+                <label>Payment Type</label>
+                <div>
+                  <button>
+                    <img src="img/card.svg" alt="Card">
+                    Credit/Debit Card
+                  </button>
+                  <button>
+                    <img src="img/bank.svg" alt="Bank">
+                    Bank Account
+                  </button>
+                </div>
+              </div>
+              <div id="bankAccount" style="display: none;">
+                <div class="icon-menu__iban">
+                  <label for="iban">IBAN</label>
+                  <input type="text" name="iban" id="iban">
+                </div>
+                <div class="icon-menu__bank-name">
+                  <label for="bank-name">Bank name</label>
+                  <input type="text" name="bank-name" id="bank-name">
+                </div>
+                <div class="icon-menu__swift-bic">
+                  <label for="swift-bic">SWIFT/BIC</label>
+                  <input type="text" name="swift-bic" id="swift-bic">
+                </div>
+                <div class="icon-menu__bank-owner-info">
+                  <label for="bank-owner-info">Card Holder Name</label>
+                  <input type="text" name="bank-owner-info" id="bank-owner-info">
+                </div>
+                <div class="icon-menu__confirmation">
+                  <input type="checkbox" id="bank-confirmation">
+                  <label for="bank-confirmation" style="margin-bottom: 0;">Set as default payment method</label>
+                </div>
+                <div class="icon-menu__send-cancel">
+                  <input type="submit" value="Save Payment Method" disabled>
+                  <button class="close-setting">Cancel</button>
+                </div>
+              </div>
+              <div id="cardInfo" style="display: none;">
+                <div class="icon-menu__card-num">
+                  <label>Card Number</label>
+                  <input type="text" type="card-number">
+                </div>
+                <div class="icon-menu__card-info">
+                  <div>
+                    <label for="card-date">Expiry date</label>
+                    <input type="text" name="expiry-date" id="card-date" placeholder="MM/YY">
+                  </div>
+                  <div>
+                    <label for="cvv">
+                      CVV
+                      <img src="img/question.svg" alt="?">
+                    </label>
+                    <input type="password" name="cvv" id="cvv" placeholder="***">
+                  </div>
+                </div>
+                <div class="icon-menu__card-owner-info">
+                  <label for="cardOwnerName">Card Holder Name</label>
+                  <input type="text" id="cardOwnerName">
+                </div>
+                <div class="icon-menu__confirmation">
+                  <input type="checkbox" id="confirmation">
+                  <label for="confirmation" style="margin-bottom: 0;">Set as default payment method</label>
+                </div>
+                <div class="icon-menu__send-cancel">
+                  <input type="submit" value="Save Payment Method" disabled>
+                  <button class="close-setting">Cancel</button>
+                </div>
+              </div>
+            </form>
+          </span>
 
-          <img src="img/user.svg" style="width: 50px; border-radius: 50%;">
+          <div>
+            <img src="img/user.svg" style="width: 50px; border-radius: 50%;" id="profileButton" class="user-img">
+
+            <div class="header__icon-menu--profile" style="display: none;" id="profile">
+              <div class="icon-menu--profile__close">
+                <img src="img/close.png" alt="close3" class="icon-menu--profile__close">
+              </div>
+              <div class="icon-menu--profile__info">
+                <img src="img/user.svg" alt="Your image">
+                <div>
+                  <p> Ameli Syuzi </p>
+                  <p>depese7006@exitbit.com</p>
+                </div>
+              </div>
+              <div class="icon-menu--profile__buttons">
+                <button>Setting</button>
+                <button>Orders</button>
+                <button>Log out</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mobile-search__filters" class="search__filters"
+          style="display: none; top: 217px; width: calc(100% - 30px);left: 14px;">
+          <div>
+            <span> TYPE :</span>
+            <div>
+              <span> Sport </span>
+              <span> SUV </span>
+              <span> MPV </span>
+              <span> Sedan </span>
+              <span> Coupe </span>
+              <span> Hatchback </span>
+            </div>
+          </div>
+
+          <div>
+            <span> CAPACITY :</span>
+            <div>
+              <span> 2 people </span>
+              <span> 4 people </span>
+              <span> 6 people </span>
+              <span> 8 or More </span>
+            </div>
+          </div>
+
+          <div>
+            <span> PRICE :</span>
+            <div>
+              <div style="width: 100%;">
+                <input type="text" placeholder="From" id="mobile-search__filters--min">
+              </div>
+              <div style="width: 100%;">
+                <input type="text" placeholder="To" id="mobile-search__filters--max">
+              </div>
+            </div>
+          </div>
 
         </div>
 
@@ -130,17 +421,39 @@
 
     <!-- end header -->
 
+    <!-- Start backdrop -->
+    <div class="backdrop" id="backdrop" style="display: none;"></div>
+    <!-- End backdrop -->
+
+    <!-- Start all p -->
+    <div class="p-Parent" id="p-Parent" style="transform: scale(0);">
+      <div class="p">
+        <div class="p__close">
+          <img src="img/close.png" alt="Close" id="p__close">
+        </div>
+        <p>Malesuada tellus tincidunt fringilla enim, id mauris. Id etiam nibh suscipit aliquam dolor.Commodo eget a et
+          dignissim dignissim morbi vitae, mi. Mi aliquam sit ultrices enim cursus. Leo sapien, pretium duis est eu
+          volutpat interdum eu non. Odio eget nullam elit laoreet. Libero at felis nam at orci venenatis rutrum nunc.
+          Etiam mattis ornare pellentesque iaculis enim.Felis eu non in aliquam egestas placerat. Eget maecenas ornare
+          venenatis lacus nunc, sit arcu. Nam pharetra faucibus eget facilisis pulvinar eu sapien turpis at. Nec aliquam
+          aliquam blandit eu ipsum.</p>
+      </div>
+    </div>
+    <!-- End all p -->
+
 
 
     <!-- start filter -->
 
-    <div class="w-100-detali-filter-rent-form-products">
+    <!-- start filter -->
 
-      <div class="detali-filter-rent-form-products mx-width">
+    <div class="w-100-filter-rent-form-products">
 
-        <div class="detali-filter">
+      <div class="filter-rent-form-products mx-width">
 
-          <div class="detali-filter__car--type">
+        <div class="filter" id="filter">
+
+          <div class="filter__car--type">
 
             <p> TYPE </p>
 
@@ -150,7 +463,7 @@
 
               <h6> Sport </h6>
 
-              <span> (10) </span>
+              <span> (02) </span>
 
             </div>
 
@@ -160,7 +473,7 @@
 
               <h6> SUV </h6>
 
-              <span> (12) </span>
+              <span> (04) </span>
 
             </div>
 
@@ -170,7 +483,7 @@
 
               <h6> MPV </h6>
 
-              <span> (16) </span>
+              <span> (00) </span>
 
             </div>
 
@@ -180,7 +493,7 @@
 
               <h6> Sedan </h6>
 
-              <span> (20) </span>
+              <span> (01) </span>
 
             </div>
 
@@ -190,7 +503,7 @@
 
               <h6> Coupe </h6>
 
-              <span> (14) </span>
+              <span> (00) </span>
 
             </div>
 
@@ -200,13 +513,13 @@
 
               <h6> Hatchback </h6>
 
-              <span> (14) </span>
+              <span> (02) </span>
 
             </div>
 
           </div>
 
-          <div class="detali-filterm__car--capacity">
+          <div class="filter__car--capacity">
 
             <p> CAPACITY </p>
 
@@ -214,19 +527,9 @@
 
               <input type="checkbox">
 
-              <h6> 2 Person </h6>
+              <h6> 2 People</h6>
 
-              <span> (10) </span>
-
-            </div>
-
-            <div>
-
-              <input type="checkbox">
-
-              <h6> 4 Person </h6>
-
-              <span> (14) </span>
+              <span> (02) </span>
 
             </div>
 
@@ -234,9 +537,19 @@
 
               <input type="checkbox">
 
-              <h6> 6 Person </h6>
+              <h6> 4 People</h6>
 
-              <span> (12) </span>
+              <span> (03) </span>
+
+            </div>
+
+            <div>
+
+              <input type="checkbox">
+
+              <h6> 6 People</h6>
+
+              <span> (04) </span>
 
             </div>
 
@@ -246,7 +559,7 @@
 
               <h6> 8 or More </h6>
 
-              <span> (16) </span>
+              <span> (00) </span>
 
             </div>
 
@@ -256,7 +569,7 @@
 
             <p> PRICE </p>
 
-            <input type="range">
+            <input type="range" min="0" max="100" step="10" class="filterPrice" value="0">
 
             <h5> Max.$100.00 </h5>
 
@@ -264,21 +577,19 @@
 
         </div>
 
-        <input type="checkbox" id="detali-filter-mobile">
-
-        <label class="detali-filter-mobile" for="detali-filter-mobile">
+        <div class="filter-mobile" id="filter-mobile-but">
 
           <img src="img/filters.png">
 
-        </label>
+        </div>
 
-        <div class="detali-filter">
+        <div class="filter" id="filter-mobile">
 
-          <div class="detali-filter__car--type">
+          <div class="filter__car--type">
 
             <p> TYPE </p>
 
-            <label for="detali-filter-mobile">
+            <label id="filter__close">
 
               <img src="img/close.png">
 
@@ -290,7 +601,7 @@
 
               <h6> Sport </h6>
 
-              <span> (10) </span>
+              <span> (02) </span>
 
             </div>
 
@@ -300,7 +611,7 @@
 
               <h6> SUV </h6>
 
-              <span> (12) </span>
+              <span> (04) </span>
 
             </div>
 
@@ -310,7 +621,7 @@
 
               <h6> MPV </h6>
 
-              <span> (16) </span>
+              <span> (00) </span>
 
             </div>
 
@@ -320,7 +631,7 @@
 
               <h6> Sedan </h6>
 
-              <span> (20) </span>
+              <span> (01) </span>
 
             </div>
 
@@ -330,7 +641,7 @@
 
               <h6> Coupe </h6>
 
-              <span> (14) </span>
+              <span> (00) </span>
 
             </div>
 
@@ -340,13 +651,13 @@
 
               <h6> Hatchback </h6>
 
-              <span> (14) </span>
+              <span> (02) </span>
 
             </div>
 
           </div>
 
-          <div class="detali-filterm__car--capacity">
+          <div class="filter__car--capacity">
 
             <p> CAPACITY </p>
 
@@ -354,19 +665,9 @@
 
               <input type="checkbox">
 
-              <h6> 2 Person </h6>
+              <h6> 2 People</h6>
 
-              <span> (10) </span>
-
-            </div>
-
-            <div>
-
-              <input type="checkbox">
-
-              <h6> 4 Person </h6>
-
-              <span> (14) </span>
+              <span> (02) </span>
 
             </div>
 
@@ -374,9 +675,19 @@
 
               <input type="checkbox">
 
-              <h6> 6 Person </h6>
+              <h6> 4 People</h6>
 
-              <span> (12) </span>
+              <span> (03) </span>
+
+            </div>
+
+            <div>
+
+              <input type="checkbox">
+
+              <h6> 6 People</h6>
+
+              <span> (04) </span>
 
             </div>
 
@@ -386,23 +697,25 @@
 
               <h6> 8 or More </h6>
 
-              <span> (16) </span>
+              <span> (00) </span>
 
             </div>
 
           </div>
 
-          <div class="detali-filter__car--price">
+          <div class="filter__car--price">
 
             <p> PRICE </p>
 
-            <input type="range">
+            <input type="range" min="0" max="100" step="10" class="filterPrice" value="0">
 
             <h5> Max.$100.00 </h5>
 
           </div>
 
         </div>
+
+
 
         <!-- end filter-->
 
@@ -416,7 +729,8 @@
 
             <div class="preview__all-img">
 
-              <div class="preview__baner">
+              <div class="preview__baner" id="preview__baner"
+                style="background-color: #3563EA;background-image: url(./img/Arrow-right.png);">
 
                 <div class="preview__baner--text">
 
@@ -436,45 +750,39 @@
 
               <div class="preview__product-details">
 
-                <input type="checkbox" id="preview__product-details--img1">
+                <div style="position: relative; margin: 0;border: 1px solid #3563EA;">
 
-                <div style="position: relative; margin: 0;">
-
-                  <label>
+                  <div style="transform: scale(85%);">
 
                     <img src="img/car2.png">
 
-                  </label>
+                  </div>
 
-                  <label class="preview__product-details--hover" for="preview__product-details--img1"></label>
+                  <div class="preview__product-details--hover"></div>
 
                 </div>
 
-                <input type="checkbox" id="preview__product-details--img2">
-
                 <div style="position: relative;">
 
-                  <label>
+                  <div>
 
                     <img src="img/incar.png">
 
-                  </label>
+                  </div>
 
-                  <label class="preview__product-details--hover" for="preview__product-details--img2"></label>
+                  <div class="preview__product-details--hover"></div>
 
                 </div>
 
-                <input type="checkbox" id="preview__product-details--img3">
-
                 <div style="position: relative;">
 
-                  <label>
+                  <div>
 
                     <img src="img/incar2.png">
 
-                  </label>
+                  </div>
 
-                  <label class="preview__product-details--hover" for="preview__product-details--img3"></label>
+                  <div class="preview__product-details--hover"></div>
 
                 </div>
 
@@ -602,7 +910,7 @@
 
                 <div class="preview__price--button">
 
-                  <button> Rent Now </button>
+                  <a href="payment.html"> Rent Now </a>
 
                 </div>
 
@@ -618,7 +926,7 @@
 
           <!-- start comments -->
 
-          <div class="comments">
+          <div class="comments" id="comments">
 
             <div class="comments__person">
 
@@ -632,7 +940,7 @@
 
                 <div class="comments__title--number">
 
-                  <p> 13 </p>
+                  <p id="comments__title--number"> 13 </p>
 
                 </div>
 
@@ -702,22 +1010,6 @@
 
             <div class="comments__person">
 
-              <div class="comments__title">
-
-                <div class="comments__title--text">
-
-                  <h6> Reviews </h6>
-
-                </div>
-
-                <div class="comments__title--number">
-
-                  <p> 13 </p>
-
-                </div>
-
-              </div>
-
               <div class="comments__user-score">
 
                 <div class="comments__user">
@@ -778,9 +1070,11 @@
 
             <div class="comments__button">
 
-              <span> Show All </span>
+              <div id="comments__button">
+                <span id="comments__button--txt"> Show All </span>
 
-              <img src="img/Arrow-down2.png">
+                <img src="img/Arrow-down2.png" id="comments__button--img">
+              </div>
 
             </div>
 
@@ -1360,27 +1654,27 @@
 
             <h6> About </h6>
 
-            <p> How is work </p>
+            <a href="#"> How is work </a>
 
-            <p> Featured </p>
+            <a href="#"> Featured </a>
 
-            <p> Partnership</p>
+            <a href="#"> Partnership</a>
 
-            <p> Bussiness Relation </p>
+            <a href="#"> Bussiness Relation </a>
 
           </div>
 
-          <div class="foo ter__our-community">
+          <div class="footer__our-community">
 
             <h6> Community </h6>
 
-            <p> Events </p>
+            <a href="#"> Events </a>
 
-            <p> Blog </p>
+            <a href="#"> Blog </a>
 
-            <p> Podcast </p>
+            <a href="#"> Podcast </a>
 
-            <p> Invite a friend </p>
+            <a href="#"> Invite a friend </a>
 
           </div>
 
@@ -1388,13 +1682,13 @@
 
             <h6> socials </h6>
 
-            <p> Discord </p>
+            <a href="#"> Discord </a>
 
-            <p> Instagram </p>
+            <a href="#"> Instagram </a>
 
-            <p> Twitter </p>
+            <a href="#"> Twitter </a>
 
-            <p> Facebook </p>
+            <a href="#"> Facebook </a>
 
           </div>
 
@@ -1422,9 +1716,9 @@
 
         <div class="about-designer__work">
 
-          <span> Privacy & Policy </span>
+          <a href="#"> Privacy & Policy </a>
 
-          <span> Terms & Condition </span>
+          <a href="#"> Terms & Condition </a>
 
         </div>
 
@@ -1453,7 +1747,16 @@
     <!--- end about designer-->
 
   </div>
-
+  <script src="js/script.js"></script>
+  <script type="module" src="js/header.js"></script>
+  <script src="js/filter2.js"></script>
+  <script type="module" src="js/mobile-filter.js"></script>
+  <script src="js/single-product.js"></script>
+  <script type="module">
+    // Link client to pay page
+    import { linkToPay } from "./js/link-to-pay.js";
+    linkToPay('.over-products-box__product--img img', '.over-products-box__price h3', '.over-products-box__product--name h2');
+  </script>
 </body>
 
 

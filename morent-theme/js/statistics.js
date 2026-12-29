@@ -1,0 +1,1 @@
+"use strict";const t=document.getElementById("top-products__menu-icon");const n=document.getElementById("top-products__statistics");t.onclick=function(){if(n.style.display=="none"){n.style.display="flex"}else{n.style.display="none"}};

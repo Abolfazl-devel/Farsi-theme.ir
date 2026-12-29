@@ -1,0 +1,1 @@
+"use strict";export function setFilter(o,t){const e=sessionStorage.getItem(o);const n=document.querySelectorAll(t);const s=document.querySelectorAll(".notover-products-box__product");for(let o=0;o<s.length;o++){if(n[o].textContent!==e){s[o].style.display="none"}else{s[o].style.display="block"}}}

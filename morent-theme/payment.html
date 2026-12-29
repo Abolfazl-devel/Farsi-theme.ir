@@ -12,39 +12,56 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <meta charset="UTF-8">
+
+  <style>
+    /* start payment page loading */
+    .loading {
+      position: fixed;
+      top: 0;
+      height: 100vh;
+      align-items: center;
+      justify-content: center;
+      display: flex;
+      background: rgba(11, 11, 11, 0.8);
+      z-index: 3;
+      width: 100%;
+    }
+
+    /* end payment page loading */
+  </style>
+
 </head>
 
 
 
 <body>
 
-  <div class="continer" style="overflow: unset;">
+  <div class="continer" style="overflow: unset;" id="continer">
 
 
 
     <!-- start header -->
 
-    <div class="w-100-header">
+    <div class="w-100-header" id="w-100-header">
 
       <header class="header mx-width">
 
         <div class="mobile-menu-user">
 
-          <label class="mobile-menu-img" for="mobile-menu">
+          <div class="mobile-menu-img">
 
-            <img src="img/mobile-menu.svg">
+            <img src="img/mobile-menu.svg" id="mobile-menu-button">
 
-          </label>
+          </div>
 
-          <input type="checkbox" id="mobile-menu">
-
-          <div class="mobile-menu">
+          <div class="mobile-menu" id="mobile-menu">
 
             <div>
 
               <label class="mobile-menu-close" for="mobile-menu">
 
-                <img src="img/close.png">
+                <img src="img/close.png" id="mobile-menu-close">
 
               </label>
 
@@ -68,7 +85,25 @@
 
           <div class="user-pic">
 
-            <img src="img/user.svg">
+            <img src="img/user.svg" class="user-img">
+
+            <div class="header__icon-menu--profile" style="display: none; top: 50px;">
+              <div class="icon-menu--profile__close">
+                <img src="img/close.png" alt="close3" class="icon-menu--profile__close" style="width: unset;">
+              </div>
+              <div class="icon-menu--profile__info">
+                <img src="img/user.svg" alt="Your image">
+                <div>
+                  <p> Ameli Syuzi </p>
+                  <p>depese7006@exitbit.com</p>
+                </div>
+              </div>
+              <div class="icon-menu--profile__buttons">
+                <button>Setting</button>
+                <button>Orders</button>
+                <button>Log out</button>
+              </div>
+            </div>
 
           </div>
 
@@ -88,11 +123,48 @@
 
           <div class="search">
 
-            <img src="img/settings.png">
+            <img src="img/settings.png" class="search__filter">
 
-            <img src="img/search.png" style="left: 100px;">
+            <img src="img/search.png" style="left: 15px;">
 
             <input type="search" placeholder="Search something here">
+
+            <div id="search__filters" class="search__filters" style="display: none;">
+              <div>
+                <span> TYPE :</span>
+                <div>
+                  <span> Sport </span>
+                  <span> SUV </span>
+                  <span> MPV </span>
+                  <span> Sedan </span>
+                  <span> Coupe </span>
+                  <span> Hatchback </span>
+                </div>
+              </div>
+
+              <div>
+                <span> CAPACITY :</span>
+                <div>
+                  <span> 2 people </span>
+                  <span> 4 people </span>
+                  <span> 6 people </span>
+                  <span> 8 or More </span>
+                </div>
+              </div>
+
+              <div>
+                <span> PRICE :</span>
+                <div>
+                  <div style="width: 100%;">
+                    <input type="text" placeholder="From" id="search__filters--min">
+                  </div>
+                  <div style="width: 100%;">
+                    <input type="text" placeholder="To" id="search__filters--max">
+                  </div>
+                </div>
+              </div>
+
+            </div>
 
           </div>
 
@@ -104,23 +176,261 @@
 
           <input type="search" placeholder="Search something here">
 
-          <img src="img/settings.png">
+          <img src="img/settings.png" class="search__filter">
 
         </div>
 
         <div class="icon-menu">
 
-          <span> <img src="img/heart.png"> </span>
+          <span id="icon-menu__wishlist">
+            <img src="img/heart.png">
+            <div class="header__icon-menu--wishlist" id="header__icon-menu--wishlist" style="display: none;">
+              <div>
+                <img src="img/close.png" alt="" style="margin-bottom: 40px;" id="icon-menu--wishlist__close">
+                <p id="icon-menu--wishlist__write-num">3 items in wishlist</p>
+              </div>
+              <div style="margin-bottom: 50px;">
+                <div>
+                  <img src="img/close.png" alt="">
+                  <img src="img/car1.png" alt="" class="icon-menu--wishlist__img">
+                  <div>
+                    <div>
+                      <span class="icon-menu--wishlist__name">Koenigsess</span>
+                    </div>
+                    <div>
+                      <span class="icon-menu--wishlist__number">1 x</span>
+                      <span class="icon-menu--wishlist__price">$99.00</span>
+                    </div>
+                    <div>
+                      <span>In: </span>
+                      <span>Wishlist</span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <img src="img/close.png" alt="">
+                  <img src="img/car2.png" alt="" class="icon-menu--wishlist__img">
+                  <div>
+                    <div>
+                      <span class="icon-menu--wishlist__name">Nisasn GT-R</span>
+                    </div>
+                    <div>
+                      <span class="icon-menu--wishlist__number">1 x</span>
+                      <del>$100.00</del>
+                      <span class="icon-menu--wishlist__price">$80.00</span>
+                    </div>
+                    <div>
+                      <span>In: </span>
+                      <span>Wishlist</span>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <img src="img/close.png" alt="">
+                  <img src="img/car3.png" alt="" class="icon-menu--wishlist__img">
+                  <div>
+                    <div>
+                      <span class="icon-menu--wishlist__name">Rolls-Roycs</span>
+                    </div>
+                    <div>
+                      <span class="icon-menu--wishlist__number">1 x</span>
+                      <span class="icon-menu--wishlist__price">$96.00</span>
+                    </div>
+                    <div>
+                      <span>In: </span>
+                      <span>Wishlist</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div style="margin-bottom: 30px;">
+                <a href="#">
+                  View your wishlist
+                  <span>&rsaquo;</span>
+                </a>
+              </div>
+              <button id="icon-menu--wishlist__add-cart">ADD ALL TO CARD</button>
+              <div class="header__shop-menu--empty" id="wishlistEmpty" style="display: none;">
+                <img src="img/heart.png" alt="">
+                <p>Your wishlist is empty! </p>
+                <a href="shop.html">Click here to see products</a>
+              </div>
+            </div>
+          </span>
 
-          <span> <img src="img/bell.png">
+          <span id="icon-menu__notifs--but"> <img src="img/bell.png">
 
             <li></li>
 
+            <div class="icon-menu__notifs" id="icon-menu__notifs" style="transform: scale(0);">
+              <div class="icon-menu__notifs--close">
+                <img src="img/close.png" alt="Close" id="icon-menu__notifs--close">
+              </div>
+              <div class="icon-menu__notifs--title">
+                <p id="icon-menu__notifs--title">Project success</p>
+              </div>
+              <div class="icon-menu__notifs--txt" style="display: none;" id="icon-menu__notifs--txt">
+                <p>Malesuada tellus tincidunt fringilla enim, id
+                  mauris. Id etiam nibh
+                  suscipit aliquam dolor.</p>
+                <button id="notifs--txt__read-more">Read more</button>
+              </div>
+            </div>
+
           </span>
 
-          <span> <img src="img/settings1.png"></span>
+          <span id="icon-menu__setting-button">
+            <img src="img/settings1.png">
+            <form class="icon-menu__setting" style="display: none; max-height: calc(100vh - 100px); overflow: scroll;"
+              id="icon-menu__setting">
+              <div class="icon-menu__setting--title">
+                <div>
+                  <div class="setting--title__title">
+                    <span>Your information</span>
+                  </div>
+                  <div class="setting--title__close close-setting">
+                    <img src="img/close.png" alt="Close">
+                  </div>
+                </div>
+                <div class="setting--title__discription">
+                  <span>You can change some information (not main like your name).</span>
+                </div>
+              </div>
+              <div class="icon-menu__name-info">
+                <label for="namePopup">Your name</label>
+                <input id="namePopup" type="text" name="name" disabled value=" Ameli Syuzi ">
+              </div>
+              <div class="icon-menu__payment-info">
+                <label>Payment Type</label>
+                <div>
+                  <button>
+                    <img src="img/card.svg" alt="Card">
+                    Credit/Debit Card
+                  </button>
+                  <button>
+                    <img src="img/bank.svg" alt="Bank">
+                    Bank Account
+                  </button>
+                </div>
+              </div>
+              <div id="bankAccount" style="display: none;">
+                <div class="icon-menu__iban">
+                  <label for="iban">IBAN</label>
+                  <input type="text" name="iban" id="iban">
+                </div>
+                <div class="icon-menu__bank-name">
+                  <label for="bank-name">Bank name</label>
+                  <input type="text" name="bank-name" id="bank-name">
+                </div>
+                <div class="icon-menu__swift-bic">
+                  <label for="swift-bic">SWIFT/BIC</label>
+                  <input type="text" name="swift-bic" id="swift-bic">
+                </div>
+                <div class="icon-menu__bank-owner-info">
+                  <label for="bank-owner-info">Card Holder Name</label>
+                  <input type="text" name="bank-owner-info" id="bank-owner-info">
+                </div>
+                <div class="icon-menu__confirmation">
+                  <input type="checkbox" id="bank-confirmation">
+                  <label for="bank-confirmation" style="margin-bottom: 0;">Set as default payment method</label>
+                </div>
+                <div class="icon-menu__send-cancel">
+                  <input type="submit" value="Save Payment Method" disabled>
+                  <button class="close-setting">Cancel</button>
+                </div>
+              </div>
+              <div id="cardInfo" style="display: none;">
+                <div class="icon-menu__card-num">
+                  <label>Card Number</label>
+                  <input type="text" type="card-number">
+                </div>
+                <div class="icon-menu__card-info">
+                  <div>
+                    <label for="card-date">Expiry date</label>
+                    <input type="text" name="expiry-date" id="card-date" placeholder="MM/YY">
+                  </div>
+                  <div>
+                    <label for="cvv">
+                      CVV
+                      <img src="img/question.svg" alt="?">
+                    </label>
+                    <input type="password" name="cvv" id="cvv" placeholder="***">
+                  </div>
+                </div>
+                <div class="icon-menu__card-owner-info">
+                  <label for="cardOwnerName">Card Holder Name</label>
+                  <input type="text" id="cardOwnerName">
+                </div>
+                <div class="icon-menu__confirmation">
+                  <input type="checkbox" id="confirmation">
+                  <label for="confirmation" style="margin-bottom: 0;">Set as default payment method</label>
+                </div>
+                <div class="icon-menu__send-cancel">
+                  <input type="submit" value="Save Payment Method" disabled>
+                  <button class="close-setting">Cancel</button>
+                </div>
+              </div>
+            </form>
+          </span>
 
-          <img src="img/user.svg" style="width: 50px; border-radius: 50%;">
+          <div>
+            <img src="img/user.svg" style="width: 50px; border-radius: 50%;" id="profileButton" class="user-img">
+
+            <div class="header__icon-menu--profile" style="display: none;" id="profile">
+              <div class="icon-menu--profile__close">
+                <img src="img/close.png" alt="close3" class="icon-menu--profile__close">
+              </div>
+              <div class="icon-menu--profile__info">
+                <img src="img/user.svg" alt="Your image">
+                <div>
+                  <p> Ameli Syuzi </p>
+                  <p>depese7006@exitbit.com</p>
+                </div>
+              </div>
+              <div class="icon-menu--profile__buttons">
+                <button>Setting</button>
+                <button>Orders</button>
+                <button>Log out</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="mobile-search__filters" class="search__filters"
+          style="display: none; top: 217px; width: calc(100% - 30px);left: 14px;">
+          <div>
+            <span> TYPE :</span>
+            <div>
+              <span> Sport </span>
+              <span> SUV </span>
+              <span> MPV </span>
+              <span> Sedan </span>
+              <span> Coupe </span>
+              <span> Hatchback </span>
+            </div>
+          </div>
+
+          <div>
+            <span> CAPACITY :</span>
+            <div>
+              <span> 2 people </span>
+              <span> 4 people </span>
+              <span> 6 people </span>
+              <span> 8 or More </span>
+            </div>
+          </div>
+
+          <div>
+            <span> PRICE :</span>
+            <div>
+              <div style="width: 100%;">
+                <input type="text" placeholder="From" id="mobile-search__filters--min">
+              </div>
+              <div style="width: 100%;">
+                <input type="text" placeholder="To" id="mobile-search__filters--max">
+              </div>
+            </div>
+          </div>
 
         </div>
 
@@ -130,6 +440,26 @@
 
     <!-- end header -->
 
+    <!-- Start backdrop -->
+    <div class="backdrop" id="backdrop" style="display: none;"></div>
+    <!-- End backdrop -->
+
+    <!-- Start all p -->
+    <div class="p-Parent" id="p-Parent" style="transform: scale(0);">
+      <div class="p">
+        <div class="p__close">
+          <img src="img/close.png" alt="Close" id="p__close">
+        </div>
+        <p>Malesuada tellus tincidunt fringilla enim, id mauris. Id etiam nibh suscipit aliquam dolor.Commodo eget a et
+          dignissim dignissim morbi vitae, mi. Mi aliquam sit ultrices enim cursus. Leo sapien, pretium duis est eu
+          volutpat interdum eu non. Odio eget nullam elit laoreet. Libero at felis nam at orci venenatis rutrum nunc.
+          Etiam mattis ornare pellentesque iaculis enim.Felis eu non in aliquam egestas placerat. Eget maecenas ornare
+          venenatis lacus nunc, sit arcu. Nam pharetra faucibus eget facilisis pulvinar eu sapien turpis at. Nec aliquam
+          aliquam blandit eu ipsum.</p>
+      </div>
+    </div>
+    <!-- End all p -->
+
 
 
     <!-- start rent form -->
@@ -138,7 +468,7 @@
 
       <div class="payment-rent-forms-about-car mx-width">
 
-        <div class="payment-rent-forms">
+        <form class="payment-rent-forms" id="payment-rent-forms">
 
           <div class="payment-rent-forms__rent-form" style="margin-bottom: 30px;">
 
@@ -164,7 +494,9 @@
 
                 <p> Name </p>
 
-                <input type="text" placeholder="Your name">
+                <input type="text" placeholder="Your name" id="payment-rent-form__part--name" name="name">
+
+                <p class="payment-rent-form__part--error">ⓘ Enter a real name please.</p>
 
               </div>
 
@@ -172,7 +504,10 @@
 
                 <p> Phone Number </p>
 
-                <input type="text" placeholder="Phone number">
+                <input type="text" placeholder="Phone number" id="payment-rent-form__part--phone-number"
+                  name="phone-number">
+
+                <p class="payment-rent-form__part--error">ⓘ Enter a real phone number please.</p>
 
               </div>
 
@@ -180,7 +515,9 @@
 
                 <p> Address </p>
 
-                <input type="tel" placeholder="Address">
+                <input type="text" placeholder="Address" id="payment-rent-form__part--address" name="address">
+
+                <p class="payment-rent-form__part--error">ⓘ Enter a real address please.</p>
 
               </div>
 
@@ -188,7 +525,8 @@
 
                 <p> Town/city </p>
 
-                <input type="text" placeholder="Town or city">
+                <input type="text" placeholder="Town or city" id="payment-rent-form__part--city" name="city">
+                <p class="payment-rent-form__part--error">ⓘ Enter a city address please.</p>
 
               </div>
 
@@ -228,17 +566,15 @@
 
                 <p> Locations </p>
 
-                <label for="payment-rent-form__chose-menu1">
+                <div id="payment-rent-form__chose-menu1" class="form-choose">
 
-                  <span> Select your city </span>
+                  <span id="pick-up-city"> Select your city </span>
 
                   <img src="img/Arrow-down2.png">
 
-                </label>
+                </div>
 
-                <input type="checkbox" id="payment-rent-form__chose-menu1">
-
-                <div class="payment-rent-form__chose-menu">
+                <div class="payment-rent-form__chose-menu form-choose-menu" id="pick-up-city-selction">
 
                   <ul>
 
@@ -251,6 +587,7 @@
                   </ul>
 
                 </div>
+                <p class="payment-rent-form__part--error">ⓘ Enter a city please.</p>
 
               </div>
 
@@ -258,17 +595,15 @@
 
                 <p> Date </p>
 
-                <label for="payment-rent-form__chose-menu2">
+                <div id="payment-rent-form__chose-menu2" class="form-choose">
 
-                  <span> Select your date </span>
+                  <span id="pick-up-date"> Select your date </span>
 
                   <img src="img/Arrow-down2.png">
 
-                </label>
+                </div>
 
-                <input type="checkbox" id="payment-rent-form__chose-menu2">
-
-                <div class="payment-rent-form__chose-menu">
+                <div class="payment-rent-form__chose-menu form-choose-menu" id="pick-up-date-selction">
 
                   <ul>
 
@@ -282,23 +617,25 @@
 
                 </div>
 
+                <p class="payment-rent-form__part--error">ⓘ Enter a data please.</p>
+
               </div>
 
               <div class="payment-rent-form__part">
 
                 <p> Time </p>
 
-                <label for="payment-rent-form__chose-menu3">
+                <div for="payment-rent-form__chose-menu3" class="form-choose">
 
-                  <span> Select your time </span>
+                  <span id="pick-up-time"> Select your time </span>
 
                   <img src="img/Arrow-down2.png">
 
-                </label>
+                </div>
 
                 <input type="checkbox" id="payment-rent-form__chose-menu3">
 
-                <div class="payment-rent-form__chose-menu">
+                <div class="payment-rent-form__chose-menu form-choose-menu" id="pick-up-time-selction">
 
                   <ul>
 
@@ -311,6 +648,8 @@
                   </ul>
 
                 </div>
+
+                <p class="payment-rent-form__part--error">ⓘ Enter a time please.</p>
 
               </div>
 
@@ -334,17 +673,17 @@
 
                 <p> Locations </p>
 
-                <label for="payment-rent-form__chose-menu4">
+                <div for="payment-rent-form__chose-menu4" class="form-choose">
 
-                  <span> Select your city </span>
+                  <span id="drop-off-city"> Select your city </span>
 
                   <img src="img/Arrow-down2.png">
 
-                </label>
+                </div>
 
                 <input type="checkbox" id="payment-rent-form__chose-menu4">
 
-                <div class="payment-rent-form__chose-menu">
+                <div class="payment-rent-form__chose-menu form-choose-menu" id="drop-off-city-selction">
 
                   <ul>
 
@@ -358,23 +697,26 @@
 
                 </div>
 
+                <p class="payment-rent-form__part--error">ⓘ Enter a city please.</p>
+
+
               </div>
 
               <div class="payment-rent-form__part">
 
                 <p> Date </p>
 
-                <label for="payment-rent-form__chose-menu5">
+                <div for="payment-rent-form__chose-menu5" class="form-choose">
 
-                  <span> Select your date </span>
+                  <span id="drop-off-date"> Select your date </span>
 
                   <img src="img/Arrow-down2.png">
 
-                </label>
+                </div>
 
                 <input type="checkbox" id="payment-rent-form__chose-menu5">
 
-                <div class="payment-rent-form__chose-menu">
+                <div class="payment-rent-form__chose-menu form-choose-menu" id="drop-off-date-selction">
 
                   <ul>
 
@@ -388,23 +730,26 @@
 
                 </div>
 
+                <p class="payment-rent-form__part--error">ⓘ Enter a data please.</p>
+
+
               </div>
 
               <div class="payment-rent-form__part">
 
                 <p> Time </p>
 
-                <label for="payment-rent-form__chose-menu6">
+                <div for="payment-rent-form__chose-menu6" class="form-choose">
 
-                  <span> Select your time </span>
+                  <span id="drop-off-time"> Select your time </span>
 
                   <img src="img/Arrow-down2.png">
 
-                </label>
+                </div>
 
                 <input type="checkbox" id="payment-rent-form__chose-menu6">
 
-                <div class="payment-rent-form__chose-menu">
+                <div class="payment-rent-form__chose-menu form-choose-menu" id="drop-off-time-selction">
 
                   <ul>
 
@@ -417,6 +762,8 @@
                   </ul>
 
                 </div>
+
+                <p class="payment-rent-form__part--error">ⓘ Enter a time please.</p>
 
               </div>
 
@@ -444,7 +791,7 @@
 
             <div class="payment-rent-form__payment-form">
 
-              <div class="payment-rent-form__all-title">
+              <div class="payment-rent-form__all-title choose-method" style="display: flex;">
 
                 <div class="payment-rent-form__title--2" style="padding: 0;">
 
@@ -461,16 +808,34 @@
                   <img src="img/visa-logo.svg">
 
                 </div>
-
               </div>
+              <label class="payment-rent-form__platform" style="display: none;">
 
-              <div class="payment-rent-form__all-part">
+                <label class="payment-rent-form__platform--chose">
+
+                  <span> &nbsp; &nbsp; &nbsp; </span>
+
+                  <p> Credit Card </p>
+
+                </label>
+
+                <div class="payment-rent-form__platform--logo">
+
+                  <img src="img/Visa-logo-text.svg" style="width: 35px !important;">
+
+                  <img src="img/visa-logo.svg" style="width: 30px !important;">
+                </div>
+
+              </label>
+
+              <div class="payment-rent-form__all-part methodForm" style="display: flex;">
 
                 <div class="payment-rent-form__part">
 
                   <p> Card Number </p>
 
-                  <input type="text" placeholder="Card number">
+                  <input type="text" placeholder="Card number" id="payment-rent-form__part--card-num">
+                  <p class="payment-rent-form__part--error">ⓘ Enter a real card number please.</p>
 
                 </div>
 
@@ -478,7 +843,8 @@
 
                   <p> Expration Date </p>
 
-                  <input type="text" placeholder="DD/MM/YY">
+                  <input type="text" placeholder="DD/MM/YY" id="payment-rent-form__part--expration-date">
+                  <p class="payment-rent-form__part--error">ⓘ Enter a real date please.</p>
 
                 </div>
 
@@ -486,7 +852,9 @@
 
                   <p> Card Holder </p>
 
-                  <input type="text" placeholder="Card holder">
+                  <input type="text" placeholder="Card holder" id="payment-rent-form__part--card-holder-name"
+                    name="name">
+                  <p class="payment-rent-form__part--error">ⓘ Enter a real name please.</p>
 
                 </div>
 
@@ -494,7 +862,9 @@
 
                   <p> CVC </p>
 
-                  <input type="text" placeholder="CVC">
+                  <input type="text" placeholder="CVC" id="payment-rent-form__part--cvc">
+                  <p class="payment-rent-form__part--error">ⓘ Enter a real CVC please.</p>
+
 
                 </div>
 
@@ -504,43 +874,96 @@
 
             <div class="payment-rent-form__payment-type">
 
-              <label class="payment-rent-form__platform">
+              <div class="payment-rent-form__payment-form">
+                <div class="payment-rent-form__all-title choose-method" style="display: none;">
 
-                <label class="payment-rent-form__platform--chose">
+                  <div class="payment-rent-form__title--2" style="padding: 0;">
 
-                  <input type="checkbox">
+                    <img src="img/circle1.png">
 
-                  <span> &nbsp; &nbsp; &nbsp; </span>
+                    <span style="padding-left: 1px;"> PayPal </span>
 
-                  <p> PayPal </p>
+                  </div>
+
+                  <div class="payment-rent-form__pick-title--2">
+
+                    <img src="img/payPal-logo.svg" style="width: 80px;">
+
+                  </div>
+                </div>
+
+                <label class="payment-rent-form__platform">
+
+                  <label class="payment-rent-form__platform--chose">
+
+                    <span> &nbsp; &nbsp; &nbsp; </span>
+
+                    <p> PayPal </p>
+
+                  </label>
+
+                  <div class="payment-rent-form__platform--logo">
+
+                    <img src="img/payPal-logo.svg">
+
+                  </div>
 
                 </label>
 
-                <div class="payment-rent-form__platform--logo">
+                <div class="payment-rent-form__all-part methodForm">
 
-                  <img src="img/payPal-logo.svg">
+                  <div class="payment-rent-form__part" style="width: 100%;">
+                    <input type="email" name="email" id="payment-rent-form__part--paypal-email"
+                      placeholder="PayPal email" style="background-color: #fff;">
+                    <p class="payment-rent-form__part--error">ⓘ Enter a real gmail please.</p>
 
+                  </div>
                 </div>
 
-              </label>
+              </div>
+              <div class="payment-rent-form__payment-form">
+                <div class="payment-rent-form__all-title choose-method" style="display: none;">
 
-              <label class="payment-rent-form__platform" style="margin: 0;">
+                  <div class="payment-rent-form__title--2" style="padding: 0;">
 
-                <label class="payment-rent-form__platform--chose">
+                    <img src="img/circle1.png">
 
-                  <input type="checkbox">
+                    <span style="padding-left: 1px;"> Bitcoin </span>
 
-                  <span> &nbsp; &nbsp; &nbsp; </span>
+                  </div>
 
-                  <p> Bitcoin </p>
+                  <div class="payment-rent-form__pick-title--2">
 
+                    <img src="img/bitcoin-logo.svg" style="width: 80px;">
+
+                  </div>
+                </div>
+                <label class="payment-rent-form__platform" style="margin: 0;">
+
+                  <label class="payment-rent-form__platform--chose">
+
+                    <span> &nbsp; &nbsp; &nbsp; </span>
+
+                    <p> Bitcoin </p>
+
+                  </label>
+
+                  <div class="payment-rent-form__platform--logo">
+
+                    <img src="img/bitcoin-logo.svg">
+
+                  </div>
                 </label>
+                <div class="payment-rent-form__all-part methodForm">
 
-                <div class="payment-rent-form__platform--logo">
-
-                  <img src="img/bitcoin-logo.svg">
-
+                  <div class="payment-rent-form__part" style="width: 100%;">
+                    <input type="text" id="payment-rent-form__part--TxID" placeholder="TxID"
+                      style="background-color: #fff;">
+                    <p class="payment-rent-form__part--error">ⓘ TxID is invalid.</p>
+                  </div>
                 </div>
+              </div>
+
 
             </div>
 
@@ -564,25 +987,32 @@
 
             </div>
 
-            <label class="payment-rent-form__confirm" style="margin-top: 30px;">
+            <div>
+              <label class="payment-rent-form__confirm" style="margin-top: 30px;">
 
-              <input type="checkbox">
+                <input type="checkbox" id="payment-rent-form__confirm1">
 
-              <span> &nbsp; &nbsp; &nbsp; </span>
+                <span> &nbsp; &nbsp; &nbsp; </span>
 
-              <p> I agree with sending an Marketing and newsletter emails.No spam,promissesd! </p>
+                <p> I agree with sending an Marketing and newsletter emails.No spam,promissesd! </p>
 
-            </label>
+              </label>
+              <p class="payment-rent-form__part--error">ⓘ Enter a agrremnt first.</p>
+            </div>
 
-            <label class="payment-rent-form__confirm">
+            <div>
+              <label class="payment-rent-form__confirm">
 
-              <input type="checkbox">
+                <input type="checkbox" id="payment-rent-form__confirm2">
 
-              <span> &nbsp; &nbsp; &nbsp; </span>
+                <span> &nbsp; &nbsp; &nbsp; </span>
 
-              <p> I agree with our terms and conditions and privacy policy. </p>
+                <p> I agree with our terms and conditions and privacy policy. </p>
 
-            </label>
+              </label>
+              <p class="payment-rent-form__part--error">ⓘ Enter a agrremnt first.</p>
+
+            </div>
 
             <div class="payment-rent-form__button">
 
@@ -606,7 +1036,7 @@
 
           </div>
 
-        </div>
+        </form>
 
         <!-- end rent form -->
 
@@ -632,7 +1062,7 @@
 
             <div class="about-car__img">
 
-              <img src="img/car2.png">
+              <img src="img/car2.png" id="about-car__img">
 
             </div>
 
@@ -640,7 +1070,7 @@
 
               <div class="about-car__name">
 
-                <h1> Nissan GT-R </h1>
+                <h1 id="about-car__name"> Nissan GT-R </h1>
 
               </div>
 
@@ -686,9 +1116,14 @@
 
           <div class="about-car__discount">
 
-            <input type="text" placeholder="Apply promo code">
+            <input type="text" placeholder="For example enter morent" id="discountIn">
 
-            <span> Apply now </span>
+            <span id="discountButton"> Apply now </span>
+
+            <div>
+              <span style="opacity: 0;" id="discountRes">Your discounting code
+                applied</span>
+            </div>
 
           </div>
 
@@ -704,7 +1139,7 @@
 
             <div>
 
-              <h5> $80.00 </h5>
+              <h5 id="about-car__total-sums"> $80.00 </h5>
 
             </div>
 
@@ -718,122 +1153,199 @@
 
     <!-- end about car -->
 
+    <!-- Start loading -->
+    <div class="w-100 loading" id="loading" style="display: none;">
+      <img src="img/loading.gif" alt="Loading" style="width: 100px;">
+    </div>
+    <!-- End loading -->
 
-
-       <!-- start footer-->
-
-       <div class="w-100-footer">
-
-        <footer class="footer mx-width">
-
-          <div class="footer__our-logo">
-
-            <h1> MORENT </h1>
-
-            <p> Our vision to provide convenience and help increase your sales business. </p>
-
+    <!--Start bill -->
+    <div class="w-100 bill-parent" style="display: none;" id="bill-parent">
+      <div class="bill mx-width">
+        <div class="bill__close">
+          <img src="img/close.svg" alt="" id="bill__close">
+        </div>
+        <div class="bill__status-img">
+          <img src="img/check.svg" alt="">
+        </div>
+        <div class="bill__status">
+          <p>Payment Success!</p>
+        </div>
+        <div class="bill__product-price" id="bill__product-price">
+          <p> Rs.250,000.00 </p>
+        </div>
+        <div class="bill__info">
+          <div>
+            <span>Ref Number</span>
+            <span>000085752257</span>
           </div>
-
-          <div class="footer__our-call">
-
-            <div class="footer__our-about">
-
-              <h6> About </h6>
-
-              <p> How is work </p>
-
-              <p> Featured </p>
-
-              <p> Partnership</p>
-
-              <p> Bussiness Relation </p>
-
-            </div>
-
-            <div class="foter__our-community">
-
-              <h6> Community </h6>
-
-              <p> Events </p>
-
-              <p> Blog </p>
-
-              <p> Podcast </p>
-
-              <p> Invite a friend </p>
-
-            </div>
-
-            <div class="foter__our-socials">
-
-              <h6> socials </h6>
-
-              <p> Discord </p>
-
-              <p> Instagram </p>
-
-              <p> Twitter </p>
-
-              <p> Facebook </p>
-
-            </div>
-
+          <div>
+            <span>Payment Time</span>
+            <span class="bill__info--date" id="bill__info--date"></span>
           </div>
-
-        </footer>
-
+          <div>
+            <span>Payment Method</span>
+            <span id="bill__info--payment-methode">Bank Transfer</span>
+          </div>
+          <div>
+            <span>Sender Name</span>
+            <span> Ameli Syuzi </span>
+          </div>
+        </div>
+        <div class="bill__total">
+          <div>
+            <span>Amount</span>
+            <span id="bill__total--total"> Rs.250,000.00 </span>
+          </div>
+          <div>
+            <span>Admin Fee</span>
+            <span>Rs.0</span>
+          </div>
+        </div>
       </div>
+    </div>
+    <!-- End bill -->
 
-      <!-- end footer -->
+    <!-- Start diconnecting error -->
+    <div class="dis-error-parent" id="dis-error">
+      <div class="mx-width dis-error">
+        <div class="dis-error__close">
+          <img src="img/close.svg" alt="close" id="dis-error__close">
+        </div>
+        <div class="dis-error__error-type">
+          <img src="img/exclamation-mark.svg" alt="Error">
+          <span>Error</span>
+        </div>
+        <div class="dis-error__error-text">
+          <span>Something went wrong!</span>
+        </div>
+        <div class="dis-error__timer">
+          <svg width="300" height="4" viewBox="0 0 300 2" xmlns="http://www.w3.org/2000/svg">
+            <line x1="0" y1="1" x2="300" y2="1" stroke="var(--tj-theme-primery)" stroke-width="4"
+              id="dis-error__timer" />
+          </svg>
+        </div>
+      </div>
+    </div>
+    <!-- End diconnecting error -->
 
-  
+    <!-- start footer-->
 
-      <!--- start about designer-->
+    <div class="w-100-footer">
 
-      <div class="w-100-about-designer">
+      <footer class="footer mx-width">
 
-        <div class="about-designer mx-width">
+        <div class="footer__our-logo">
 
-          <div class="about-designer__date">
+          <h1> MORENT </h1>
 
-            <p> &copy;2024 MORENT. All rights reserved </p>
+          <p> Our vision to provide convenience and help increase your sales business. </p>
+
+        </div>
+
+        <div class="footer__our-call">
+
+          <div class="footer__our-about">
+
+            <h6> About </h6>
+
+            <a href="#"> How is work </a>
+
+            <a href="#"> Featured </a>
+
+            <a href="#"> Partnership</a>
+
+            <a href="#"> Bussiness Relation </a>
 
           </div>
 
-          <div class="about-designer__work">
+          <div class="footer__our-community">
 
-            <span> Privacy & Policy </span>
+            <h6> Community </h6>
 
-            <span> Terms & Condition </span>
+            <a href="#"> Events </a>
+
+            <a href="#"> Blog </a>
+
+            <a href="#"> Podcast </a>
+
+            <a href="#"> Invite a friend </a>
+
+          </div>
+
+          <div class="footer__our-socials">
+
+            <h6> socials </h6>
+
+            <a href="#"> Discord </a>
+
+            <a href="#"> Instagram </a>
+
+            <a href="#"> Twitter </a>
+
+            <a href="#"> Facebook </a>
 
           </div>
 
         </div>
 
-        <div class="about-designer-mobile mx-width">
+      </footer>
 
-          <div class="about-designer__work">
+    </div>
 
-            <span> Privacy & Policy </span>
+    <!-- end footer -->
 
-            <span> Terms & Condition </span>
 
-          </div>
 
-          <div class="about-designer__date">
+    <!--- start about designer-->
 
-            <p> &copy;2024 MORENT. All rights reserved </p>
+    <div class="w-100-about-designer">
 
-          </div>
+      <div class="about-designer mx-width">
+
+        <div class="about-designer__date">
+
+          <p> &copy;2024 MORENT. All rights reserved </p>
+
+        </div>
+
+        <div class="about-designer__work">
+
+          <a href="#"> Privacy & Policy </a>
+
+          <a href="#"> Terms & Condition </a>
 
         </div>
 
       </div>
 
-      <!--- end about designer-->
+      <div class="about-designer-mobile mx-width">
+
+        <div class="about-designer__work">
+
+          <span> Privacy & Policy </span>
+
+          <span> Terms & Condition </span>
+
+        </div>
+
+        <div class="about-designer__date">
+
+          <p> &copy;2024 MORENT. All rights reserved </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!--- end about designer-->
 
   </div>
-
+  <script src="js/script.js"></script>
+  <script type="module" src="js/header.js"></script>
+  <script type="module" src="js/selection.js"></script>
+  <script src="js/pay.js" type="module"></script>
 </body>
 
 
