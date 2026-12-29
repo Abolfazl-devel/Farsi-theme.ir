@@ -1,0 +1,1 @@
+"use strict";const n=document.getElementById("mobile-menu-but");const o=document.getElementById("mobile-menu");const c=document.getElementById("mobile-menu__close");n.onclick=function(n){n.stopPropagation();o.style.right=0};c.onclick=function(){o.style.right="-655px"};window.addEventListener("click",function(){o.style.right="-655px"});

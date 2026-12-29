@@ -37,7 +37,8 @@
           <div class="error__content--timer">
             <svg viewBox="0 0 200 200">
               <circle class="error__content--timer--background" cx="100" cy="100" r="90"></circle>
-              <circle class="error__content--timer--work" id="error__content--timer--work" cx="100" cy="100" r="90"></circle>
+              <circle class="error__content--timer--work" id="error__content--timer--work" cx="100" cy="100" r="90">
+              </circle>
             </svg>
             <p id="error__content--timer--number">4</p>
           </div>
@@ -55,25 +56,23 @@
 
       <header class="header mx-width">
 
-        <label for="mobile-menu">
+        <div class="mobile-menu-but" id="mobile-menu-but">
 
           <img src="img/menu.png" alt="منو">
 
-        </label>
+        </div>
 
-        <input type="checkbox" id="mobile-menu">
+        <div class="mobile-menu" id="mobile-menu">
 
-        <div class="mobile-menu">
-
-          <label for="mobile-menu" class="mobile-menu__close">
+          <div class="mobile-menu__close" id="mobile-menu__close">
 
             <img src="img/close.png" alt="بستن">
 
-          </label>
+          </div>
 
-          <a href="calculator.html"> ماشین حساب </a>
+          <a href="#"> ماشین حساب </a>
 
-          <a href="compound-interest.html"> سود مرکب </a>
+          <a href="#"> سود مرکب </a>
 
           <a href="#"> حل معادله </a>
 
@@ -91,9 +90,9 @@
 
         <div class="header__menu">
 
-          <a href="calculator.html"> ماشین حساب </a>
+          <a href="#"> ماشین حساب </a>
 
-          <a href="compound-interest.html"> سود مرکب </a>
+          <a href="#"> سود مرکب </a>
 
           <a href="#"> حل معادله </a>
 
@@ -143,37 +142,37 @@
 
           </span>
 
-          <span class="calculator__key--button" id="calculator__key--percent">%</span>
+          <span class="calculator__key--button writing-keys">%</span>
 
-          <span class="calculator__key--button" id="calculator__key--division">÷</span>
+          <span class="calculator__key--button writing-keys">÷</span>
 
-          <span class="calculator__key--number" id="calculator__key--7">7</span>
+          <span class="calculator__key--number writing-keys">7</span>
 
-          <span class="calculator__key--number" id="calculator__key--8">8</span>
+          <span class="calculator__key--number writing-keys">8</span>
 
-          <span class="calculator__key--number" id="calculator__key--9">9</span>
+          <span class="calculator__key--number writing-keys">9</span>
 
-          <span class="calculator__key--button" id="calculator__key--multiplication">×</span>
+          <span class="calculator__key--button writing-keys">×</span>
 
-          <span class="calculator__key--number" id="calculator__key--4">4</span>
+          <span class="calculator__key--number writing-keys">4</span>
 
-          <span class="calculator__key--number" id="calculator__key--5">5</span>
+          <span class="calculator__key--number writing-keys">5</span>
 
-          <span class="calculator__key--number" id="calculator__key--6">6</span>
+          <span class="calculator__key--number writing-keys">6</span>
 
-          <span class="calculator__key--button" id="calculator__key--negative">-</span>
+          <span class="calculator__key--button writing-keys">-</span>
 
-          <span class="calculator__key--number" id="calculator__key--1">1</span>
+          <span class="calculator__key--number writing-keys">1</span>
 
-          <span class="calculator__key--number" id="calculator__key--2">2</span>
+          <span class="calculator__key--number writing-keys">2</span>
 
-          <span class="calculator__key--number" id="calculator__key--3">3</span>
+          <span class="calculator__key--number writing-keys">3</span>
 
-          <span class="calculator__key--button" id="calculator__key--plus">+</span>
+          <span class="calculator__key--button writing-keys">+</span>
 
-          <span class="calculator__key--special" id="calculator__key--point">.</span>
+          <span class="calculator__key--special writing-keys">.</span>
 
-          <span class="calculator__key--number" id="calculator__key--0">0</span>
+          <span class="calculator__key--number writing-keys">0</span>
 
           <span class="calculator__key--button" id="calculator__key--equal">=</span>
 
@@ -305,9 +304,9 @@
 
           <div class="footer__info--c-right">
 
-            <p> Copyright &copy; 2024 farsi-theme.ir </p>
+            <p> Copyright &copy; 2024 themes-fa.ir </p>
 
-            <p> تمامی حقوق متعلق به سایت فارسی تم <br> (farsi-theme.ir) و هرگونه کپی برداری از سایت مجاز نمی باشد.</p>
+            <p> تمامی حقوق متعلق به سایت تمزفا بوده <br> (themes-fa.ir) و هرگونه کپی برداری از سایت مجاز نمی باشد.</p>
 
           </div>
 
@@ -353,9 +352,9 @@
 
           <p>دیگر صفحات ما</p>
 
-          <a href="compound-interest.html">سود مرکب</a>
+          <a href="#">سود مرکب</a>
 
-          <a href="calculator.html">ماشین حساب</a>
+          <a href="#">ماشین حساب</a>
 
           <a href="#">فاصله بین شهر ها</a>
 
@@ -392,6 +391,7 @@
   </div>
 
   <script src="js/calculator.js"></script>
+  <script src="js/script.js"></script>
 
 </body>
 
